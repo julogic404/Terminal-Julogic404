@@ -12,7 +12,7 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-name: Synchronize ZIP Project
+name: Sincronização 404.zip
 
 # SO corre manualmente: aba Actions > Synchronize ZIP Project > Run workflow.
 on:
