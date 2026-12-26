@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Para mudar as cores num projeto, redefinir os mesmos nomes na app. -->
+<resources>
+    <color name="jlt_fundo">#FF0A0E13</color>
+    <color name="jlt_barra">#FF0D1117</color>
+    <color name="jlt_borda">#FF30363D</color>
+    <color name="jlt_tecla">#FFC9D1D9</color>
+    <color name="jlt_texto_suave">#FF8B949E</color>
+    <color name="jlt_destaque">#FF4ADE80</color>
+    <color name="jlt_erro">#FFF85149</color>
+    <color name="jlt_notificacao">#FF22C55E</color>
+</resources>

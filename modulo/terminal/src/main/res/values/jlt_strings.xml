@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="jlt_titulo">Terminal</string>
+    <string name="jlt_voltar">Voltar</string>
+    <string name="jlt_nova_sessao">Nova sessão</string>
+    <string name="jlt_sessoes">Sessões</string>
+    <string name="jlt_mais">Mais opções</string>
+    <string name="jlt_teclado">Teclado</string>
+    <string name="jlt_colar">Colar</string>
+    <string name="jlt_escolher_url">Escolher ligação</string>
+    <string name="jlt_partilhar">Partilhar saída</string>
+    <string name="jlt_caixa_texto">Caixa de texto</string>
+    <string name="jlt_renomear">Mudar nome</string>
+    <string name="jlt_reiniciar">Reiniciar terminal</string>
+    <string name="jlt_fechar_sessao">Fechar sessão</string>
+    <string name="jlt_fechar_pergunta">Terminar o que está a correr nesta sessão?</string>
+    <string name="jlt_ecra_ligado">Manter ecrã ligado</string>
+    <string name="jlt_ecra_ligado_sim">O ecrã fica ligado</string>
+    <string name="jlt_ecra_ligado_nao">O ecrã volta a apagar-se</string>
+    <string name="jlt_ajuda">Ajuda</string>
+    <string name="jlt_texto_dica">Escreva um comando e envie</string>
+    <string name="jlt_limite_sessoes">Limite de sessões atingido</string>
+    <string name="jlt_sem_urls">Não há ligações no terminal</string>
+    <string name="jlt_copiado">Ligação copiada</string>
+    <string name="jlt_a_instalar">A preparar o ambiente do terminal…</string>
+    <string name="jlt_instalacao_falhou">Falha ao preparar o ambiente: %1$s</string>
+    <string name="jlt_requer_android7">O terminal requer Android 7.0 ou superior.</string>
+</resources>

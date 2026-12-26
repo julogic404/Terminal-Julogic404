@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/jlt_fundo"
+    android:orientation="vertical">
+
+    <!-- Sessões -->
+    <LinearLayout
+        android:id="@+id/jlt_barra"
+        android:layout_width="match_parent"
+        android:layout_height="38dp"
+        android:background="@color/jlt_barra"
+        android:orientation="horizontal">
+
+        <HorizontalScrollView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:id="@+id/jlt_separadores"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:orientation="horizontal" />
+        </HorizontalScrollView>
+
+        <TextView
+            android:id="@+id/jlt_nova"
+            android:layout_width="44dp"
+            android:layout_height="match_parent"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/jlt_nova_sessao"
+            android:gravity="center"
+            android:text="+"
+            android:textColor="@color/jlt_tecla"
+            android:textSize="22sp" />
+
+        <TextView
+            android:id="@+id/jlt_menu"
+            android:layout_width="40dp"
+            android:layout_height="match_parent"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/jlt_mais"
+            android:gravity="center"
+            android:text="⋮"
+            android:textColor="@color/jlt_tecla"
+            android:textSize="20sp" />
+    </LinearLayout>
+
+    <com.termux.view.TerminalView
+        android:id="@+id/jlt_vista"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:importantForAutofill="no"
+        android:paddingStart="4dp"
+        android:paddingEnd="4dp" />
+
+    <EditText
+        android:id="@+id/jlt_texto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:autofillHints=""
+        android:hint="@string/jlt_texto_dica"
+        android:imeOptions="actionSend|flagNoExtractUi"
+        android:inputType="text"
+        android:textColor="@color/jlt_tecla"
+        android:textColorHint="@color/jlt_texto_suave"
+        android:textSize="14sp"
+        android:visibility="gone" />
+
+    <ao.julogic.terminal.ui.TeclasExtra
+        android:id="@+id/jlt_teclas"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+</LinearLayout>
