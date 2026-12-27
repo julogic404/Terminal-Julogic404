@@ -123,7 +123,9 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/logs"; exec > >(tee "$RUNNER_TEMP/logs/3-biblioteca.log") 2>&1
           set -euo pipefail
-          bash bootstrap/build.sh "$RUNNER_TEMP/saida/bootstrap-$ARCH.zip" "$ARCH" dist
+          # Só o necessário para correr; as ferramentas de compilação ficam apenas no apt
+          python3 scripts/reduzir.py "$RUNNER_TEMP/saida/bootstrap-$ARCH.zip" "$RUNNER_TEMP/reduzido.zip" "$EXTRAS"
+          bash bootstrap/build.sh "$RUNNER_TEMP/reduzido.zip" "$ARCH" dist
           echo "$APP_ID"   > dist/pacote.txt
           echo "$URL_REPO" > dist/repositorio.txt
           cp "$RUNNER_TEMP/saida/termux-commit.txt" dist/
@@ -155,11 +157,18 @@ jobs:
 
       - name: Publicar a release
         env:
-          GH_TOKEN: ${{ github.token }}
+          # O autor da release é o dono do token. Sem RELEASE_TOKEN fica "github-actions".
+          GH_TOKEN: ${{ secrets.RELEASE_TOKEN || github.token }}
+          TOKEN_PROPRIO: ${{ secrets.RELEASE_TOKEN != '' }}
         run: |
           mkdir -p "$RUNNER_TEMP/logs"; exec > >(tee "$RUNNER_TEMP/logs/5-release.log") 2>&1
           set -euo pipefail
           tag="bootstrap-$APP_ID-$ARCH"
+          # O autor não se altera: recriar as releases antigas feitas pelo bot
+          autor=$(gh release view "$tag" --json author -q .author.login 2>/dev/null || true)
+          if [ "$TOKEN_PROPRIO" = "true" ] && [[ "$autor" == github-actions* ]]; then
+            gh release delete "$tag" --yes
+          fi
           gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" \
             --title "JuLogic Terminal · $APP_ID ($ARCH)" \
             --notes "Compilado a partir de termux/termux-packages (commit em termux-commit.txt)."
