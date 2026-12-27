@@ -151,6 +151,16 @@ jobs:
           fi
           bash scripts/publicar_repo.sh "$RUNNER_TEMP/saida" "$site/$APP_ID"
           touch "$site/.nojekyll"
+          # Página inicial: sem ela o endereço principal responde 404
+          {
+            echo '<!doctype html><meta charset="utf-8"><title>JuLogic Terminal</title>'
+            echo '<h1>JuLogic404 · Terminal</h1><p>Repositórios de pacotes (apt):</p><ul>'
+            for d in "$site"/*/; do
+              app=$(basename "$d")
+              [ -f "$d/dists/stable/Release" ] && echo "<li><a href=\"$app/dists/stable/Release\">$app</a></li>"
+            done
+            echo '</ul>'
+          } > "$site/index.html"
           git -C "$site" add -A
           git -C "$site" diff --cached --quiet || git -C "$site" commit -qm "Pacotes $APP_ID ($ARCH)"
           git -C "$site" push origin HEAD:gh-pages
