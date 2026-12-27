@@ -10,3 +10,10 @@ Java_ao_julogic_terminal_ambiente_Bootstrap_zip(JNIEnv *env, jobject obj) {
     if (r) (*env)->SetByteArrayRegion(env, r, 0, n, (const jbyte *) jl_zip);
     return r;
 }
+
+/* Acesso direto aos dados da biblioteca, sem os copiar para a memória Java. */
+JNIEXPORT jobject JNICALL
+Java_ao_julogic_terminal_ambiente_Bootstrap_buffer(JNIEnv *env, jobject obj) {
+    (void) obj;
+    return (*env)->NewDirectByteBuffer(env, (void *) jl_zip, (jlong) (jl_zip_fim - jl_zip));
+}

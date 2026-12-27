@@ -16,7 +16,9 @@ startActivity(Intent(this, ao.julogic.terminal.ui.TerminalActivity::class.java))
 ```
 
 O workflow copia o módulo para `terminal/` (substitui a versão anterior), edita o Gradle e o
-manifesto, traz os binários, compila e só grava se a compilação passar.
+manifesto, compila e só grava se a compilação passar. Os binários (mais de 100 MB, o limite do
+GitHub) não vão para o git: o Gradle descarrega-os da release ao compilar, por isso a primeira
+compilação precisa de rede.
 
 Atenção: `targetSdk 28` é necessário para executar pacotes e impede publicar na Play Store.
 Com `applicationIdSuffix` no build que instalar, o pacote muda e os binários não servem.

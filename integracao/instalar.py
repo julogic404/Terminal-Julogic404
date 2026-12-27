@@ -13,6 +13,8 @@ a.add_argument("origem", type=Path)
 a.add_argument("projeto", type=Path)
 a.add_argument("--modulo-app", default="app")
 a.add_argument("--sem-ajustar-sdk", action="store_true")
+a.add_argument("--repo", default="")
+a.add_argument("--app-id", default="")
 args = a.parse_args()
 
 
@@ -101,5 +103,21 @@ if not re.search(r"(?m)^android\.useAndroidX\s*=\s*true", texto):
     texto = re.sub(r"(?m)^android\.useAndroidX\s*=.*\n?", "", texto)
     props.write_text(texto.rstrip() + "\nandroid.useAndroidX=true\n")
     print("gradle.properties: AndroidX")
+
+# 7. De onde o Gradle descarrega os binários
+ident = args.app_id
+if not ident:
+    achado = re.search(r"""(?m)^\s*applicationId[\s=(]+["']([^"']+)["']""", app.read_text())
+    ident = achado.group(1) if achado else ""
+if args.repo and ident:
+    texto = re.sub(r"(?m)^julogic\.terminal\.(repo|appId)=.*\n?", "", props.read_text() if props.exists() else "")
+    props.write_text(texto.rstrip() + f"\njulogic.terminal.repo={args.repo}\njulogic.terminal.appId={ident}\n")
+else:
+    print("::warning::Sem --repo ou applicationId: a app compila sem pkg.")
+
+# Binários copiados por versões anteriores (ficariam desatualizados)
+for f in app_dir.glob("src/main/jniLibs/*/libtermux-bootstrap.so"):
+    f.unlink()
+shutil.rmtree(app_dir / "src/main/assets/julogic-terminal", ignore_errors=True)
 
 print("Terminal ligado ao projeto.")

@@ -6,7 +6,6 @@ import android.os.Looper
 import android.system.Os
 import android.util.Log
 import ao.julogic.terminal.R
-import java.io.ByteArrayInputStream
 import java.io.File
 import java.util.zip.ZipInputStream
 
@@ -82,7 +81,7 @@ internal object Ambiente {
             return f
         }
 
-        ZipInputStream(ByteArrayInputStream(Bootstrap.zip())).use { zip ->
+        ZipInputStream(Bootstrap.abrir()).use { zip ->
             while (true) {
                 val entrada = zip.nextEntry ?: break
                 val nome = entrada.name
