@@ -1,27 +1,27 @@
 Architectures: aarch64 arm 
 Codename: stable
 Components: main
-Date: Sun, 27 Dec 2026 05:34:43 +0000
+Date: Sun, 27 Dec 2026 05:52:55 +0000
 Label: JuLogic Terminal
 Origin: JuLogic
 Suite: stable
 MD5Sum:
- f5d56d18cf10ef2dd6ab3c73c60f7ca0           121099 main/binary-aarch64/Packages
- fd21d27e5d52e721b09becee34120ecf            46954 main/binary-aarch64/Packages.gz
- 87a2d35d0e159f708dd4089b46014d05           119609 main/binary-arm/Packages
- 2b0e629ccb20d7bb63845520f1149281            46889 main/binary-arm/Packages.gz
+ 45c7c9fe623f302619d69f7e95000be6           121099 main/binary-aarch64/Packages
+ 6cd863a5570d58eab8d7b802779a3c98            46962 main/binary-aarch64/Packages.gz
+ 160d8c52a56c52b623afd5c341087391           119609 main/binary-arm/Packages
+ 6ba128999efe36e2490bb1493ceef666            46892 main/binary-arm/Packages.gz
 SHA1:
- e72695ee8f2c7e450febac26a3f32d03c0897012           121099 main/binary-aarch64/Packages
- f1fbff98fda31e74cf91dd10af7d2fa5727bed77            46954 main/binary-aarch64/Packages.gz
- 27508da7e1e104907c33197981710375f970d572           119609 main/binary-arm/Packages
- 2ce79a46166f3f845e1b43baafb7c1769f8556fd            46889 main/binary-arm/Packages.gz
+ d26339df11325b9f661c34ff1b4f47bdb5547f59           121099 main/binary-aarch64/Packages
+ e8ca8ae3da584d72fd7b4a338372e8c092145f27            46962 main/binary-aarch64/Packages.gz
+ 8d7b74c30c368ba2a1e46a45e9d80f6020b05f77           119609 main/binary-arm/Packages
+ a55c58f705d07073f155e48ba31692909518b860            46892 main/binary-arm/Packages.gz
 SHA256:
- f17c2f8c3b1beff9d0a45601be4a14aedb4e3e0b1e5b9e03dffc72adc41c6749           121099 main/binary-aarch64/Packages
- e264547c18de75f88eac2d4fa8a62cd9e6fa716ea36db99431d24b00d9521f0a            46954 main/binary-aarch64/Packages.gz
- 03e267c1a355fcf3a41ad87b9f780131fb7a4df9c674857798db9d7e37116b5a           119609 main/binary-arm/Packages
- 759ee574917339b16a6441a3f72570b7ac28a3213513273ca052c51dc33e9773            46889 main/binary-arm/Packages.gz
+ 71859217ff2fd71c6cbe601901aa405a455ac7f4d109f68c7de7b5380ad76d81           121099 main/binary-aarch64/Packages
+ 1d8137af5f5fcc368178a39027387cc069341d1e1974e1b4c0d2979d7843e143            46962 main/binary-aarch64/Packages.gz
+ b00d86f3174f28888b8eda427d9076d32ffcd550479b815c7f8bc951ca57dcf0           119609 main/binary-arm/Packages
+ d474fb141f268454aa13e613e21547b8cd74c435c5e6d9c5ab1cf8659678635d            46892 main/binary-arm/Packages.gz
 SHA512:
- b54858ab63235f2112901d285a9c62de8178aa7b6f8710ef4377698f27f13d44b82f3b475282da69c9547c5523dda478bc167504fb42345a0c4f88ecc546d63c           121099 main/binary-aarch64/Packages
- ee68897cad60e0d29edd28aee9531f10dea3ab3ed300a165b6faf65c65dabe79f00f84613427acc888355f2714b665a66c71bb34016d41df85bf2d07c8927608            46954 main/binary-aarch64/Packages.gz
- 3ed1d992ed711d885425ed8434b1f537c9444fd00eb62554771152aee2859b496d82a8bbf73de3edc527ca2f7e3f91b2b6c05a9e9c37185e3fa8bc20c8a26a6c           119609 main/binary-arm/Packages
- ccda1ff407cb343418e115a940bbfa09a6b01129d0bdd369612bf69b7d5a70b96aad87c6558d1fa5298f28a244c021f5776f80703a53514bd98f1b9a8ebef455            46889 main/binary-arm/Packages.gz
+ dbd66002d996e8162aea3d2633654a735028cd89ed2c8d5bc7939355423f2adcfc3324489062390369099ae38c84c529fccb95c61a109c57d1a4b718d1be1346           121099 main/binary-aarch64/Packages
+ 3333b9abcd784b8285fef8195cde114c12ed56deadbb11327f5bcbe414580998db130a6674bda76876af7e3a398e907c9e78df0ed6c307b82ca153d3080d5f2e            46962 main/binary-aarch64/Packages.gz
+ 0b2f614f87b95dec83dd778705658c83496cb0b9b22fe165b4887322e32eab6bd54edb80d1b7db6a0c66e31a3e43cd789a057a65b8cfc774e51283575d9d1e7e           119609 main/binary-arm/Packages
+ ba40390e1766bce8a6021d9750ddd02e9df97e688966bd5ea156304a2ab084fc2701d7769ff32a940a97ae5dcaf14cc4d93bf666d80346aafa31d4cf2c83fe36            46892 main/binary-arm/Packages.gz
