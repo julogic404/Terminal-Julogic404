@@ -27,8 +27,12 @@ internal object AmbienteShell {
         val rc = File(etc, "rc.sh").apply { writeText(base + comandos) }
         val nativo = Ambiente.instalado(ctx)
         if (nativo) Ambiente.configurar(ctx)
-        val pacotes = if (!nativo) "" else "\n\nPacotes:\n  pkg install <nome>   do repositório próprio\n" +
+        val pacotes = if (!nativo) {
+            "\nÉ o sh do Android: ls, cd, cp, mv, grep, sed… Não traz gestor de pacotes.\n"
+        } else {
+            "\n\nPacotes:\n  pkg install <nome>   do repositório próprio\n" +
             "  jl-offline <nome>    reinstalar sem rede\n  jl-oficial           repositório oficial (com PRoot)\n"
+        }
         val ajuda = File(etc, "ajuda.txt").apply { writeText(Textos.ajuda(config) + pacotes) }
 
         val sistema = System.getenv()

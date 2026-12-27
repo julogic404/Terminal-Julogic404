@@ -70,6 +70,5 @@ internal object Textos {
         append("Volume -  funciona como CTRL.\n")
         append("Atalhos com teclado físico (Ctrl+Alt): C nova, N/P mudar, R nome,\n")
         append("          K teclado, V colar, +/- texto.\n")
-        append("\nÉ o sh do Android: ls, cd, cp, mv, grep, sed… Não traz gestor de pacotes.\n")
     }
 }
