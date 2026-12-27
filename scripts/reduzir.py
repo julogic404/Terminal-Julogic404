@@ -4,7 +4,10 @@
 O build-bootstraps.sh do Termux inclui todos os .deb compilados. Aqui ficam apenas os pacotes
 base, os extra pedidos e as dependências de execução. Os .deb continuam no repositório apt.
 
-Uso: reduzir.py <entrada.zip> <saída.zip> [extras separados por vírgula]
+Também troca /data/data/com.termux pelo caminho da app nos ficheiros de texto: o termux-tools
+fica com o caminho do Termux quando é compilado para outro pacote.
+
+Uso: reduzir.py <entrada.zip> <saída.zip> <extras separados por vírgula> <applicationId>
 """
 import re
 import sys
@@ -16,6 +19,7 @@ procps psmisc sed tar termux-core termux-exec termux-keyring termux-tools util-l
 debianutils dos2unix inetutils lsof nano net-tools patch unzip libmount""".split()
 
 entrada, saida = sys.argv[1:3]
+app_id = sys.argv[4]
 extras = [p for p in (sys.argv[3] if len(sys.argv) > 3 else "").replace(" ", "").split(",") if p]
 
 z = zipfile.ZipFile(entrada)
@@ -84,6 +88,8 @@ with zipfile.ZipFile(saida, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as novo:
             dados = "".join(
                 l + "\n" for l in linhas if l.split("←")[-1].removeprefix("./") not in removidos
             ).encode()
+        if not item.is_dir() and b"\0" not in dados:
+            dados = dados.replace(b"/data/data/com.termux/", f"/data/data/{app_id}/".encode())
         novo.writestr(item, dados, compress_type=zipfile.ZIP_DEFLATED, compresslevel=9)
 
 print(f"{len(fica)} pacotes ficam, {len(pacotes) - len(fica)} saem: {' '.join(sorted(set(pacotes) - fica))}")

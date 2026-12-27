@@ -5,12 +5,31 @@
 set -euo pipefail
 debs=$(cd "$1" && pwd); mkdir -p "$2"; repo=$(cd "$2" && pwd)
 mkdir -p "$repo/pool"
+
+# Troca o caminho do Termux pelo da app nos ficheiros de texto do pacote
+corrigir() {
+    local t ficheiros
+    t=$(mktemp -d)
+    dpkg-deb -R "$1" "$t/p"
+    ficheiros=$(grep -rIl "/data/data/com.termux/" "$t/p" || true)
+    if [ -n "$ficheiros" ]; then
+        while IFS= read -r f; do
+            sed -i "s|/data/data/com\.termux/|/data/data/$APP_ID/|g" "$f"
+        done <<< "$ficheiros"
+        if [ -f "$t/p/DEBIAN/md5sums" ]; then
+            (cd "$t/p" && find . -path ./DEBIAN -prune -o -type f -printf '%P\0' | xargs -0 -r md5sum > DEBIAN/md5sums)
+        fi
+        dpkg-deb --root-owner-group -Zxz -b "$t/p" "$1" >/dev/null
+    fi
+    rm -rf "$t"
+}
 for deb in "$debs"/*.deb; do
     # O GitHub recusa ficheiros com 100 MB ou mais
     if [ "$(stat -c%s "$deb")" -ge 99000000 ]; then
         echo "::warning::Ignorado (demasiado grande): $(basename "$deb")"; continue
     fi
     cp -f "$deb" "$repo/pool/"
+    [ -n "${APP_ID:-}" ] && corrigir "$repo/pool/$(basename "$deb")"
 done
 cd "$repo"
 archs=$(ls pool | sed -n 's/.*_\(aarch64\|arm\|i686\|x86_64\)\.deb$/\1/p' | sort -u | tr '\n' ' ')
