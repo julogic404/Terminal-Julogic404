@@ -1,0 +1,19 @@
+Architectures: arm 
+Codename: stable
+Components: main
+Date: Sun, 27 Dec 2026 00:20:44 +0000
+Label: JuLogic Terminal
+Origin: JuLogic
+Suite: stable
+MD5Sum:
+ 87a2d35d0e159f708dd4089b46014d05           119609 main/binary-arm/Packages
+ e405bca036eabab147c27bad5c808281            46889 main/binary-arm/Packages.gz
+SHA1:
+ 27508da7e1e104907c33197981710375f970d572           119609 main/binary-arm/Packages
+ dc8d2efd775f55ddea4e38b2ce045c6195f961c9            46889 main/binary-arm/Packages.gz
+SHA256:
+ 03e267c1a355fcf3a41ad87b9f780131fb7a4df9c674857798db9d7e37116b5a           119609 main/binary-arm/Packages
+ 5c886a200233d7a3c275d3bbf42fd7e017e9ef3422899518e97d162a5f94ec3f            46889 main/binary-arm/Packages.gz
+SHA512:
+ 3ed1d992ed711d885425ed8434b1f537c9444fd00eb62554771152aee2859b496d82a8bbf73de3edc527ca2f7e3f91b2b6c05a9e9c37185e3fa8bc20c8a26a6c           119609 main/binary-arm/Packages
+ 53c09264ff0f7d12e51f3ec6feffef8308d3b14fb9bfc08bee895f10f58e9910406a12b6589f4e1a2030e9077a4a678f7e51d3d6a18227e9e0eed763a757318b            46889 main/binary-arm/Packages.gz

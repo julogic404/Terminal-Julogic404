@@ -1,0 +1,3078 @@
+Package: apt-ftparchive
+Architecture: arm
+Version: 2.8.4
+Maintainer: @termux
+Installed-Size: 232
+Depends: libdb, apt (= 2.8.4)
+Filename: pool/apt-ftparchive_2.8.4_arm.deb
+Size: 88636
+MD5sum: a4d0a53aaa42e2f5b1685073aec976f3
+SHA1: 2b3207d2afcb671e30fd3f7843b6b17057ee3f33
+SHA256: a38e07cbcccc8a240b8b17aa93f1253fed28bcfca8f1c9a6bcccb9d5ea8040fa
+SHA512: b355e244a9acf455ef33f4df9005c9ffbd928ff7cd8fabf04f4148e4fbdee128b85e96a3e5a951d41f4723b04412f13a48287863dc3f06879317c701a1d5dbc2
+Homepage: https://packages.debian.org/apt
+Description: apt-ftparchive is the command line tool that generates the index files that APT uses to access a distribution source
+
+Package: apt-transport-tor
+Architecture: all
+Version: 2.8.4
+Maintainer: @termux
+Installed-Size: 44
+Depends: tor, apt (= 2.8.4)
+Filename: pool/apt-transport-tor_2.8.4_all.deb
+Size: 932
+MD5sum: 3caf98a19c8bdaf06a24bb99ee133c67
+SHA1: 3bf111db6dc20a5b36da0db3cad4b3c96274d3ab
+SHA256: 7eba119a95090b71661b4f31ad322b80a93e55108be809cfcdc47901a9d3e9f3
+SHA512: 728c55656fa60cd99e8c83ff62c6dcfc14de13e5deece1c675ecdbb6a766755e8577e2fa90349874d3dbbfa56c1c16b90ce06adb64bcc5f9b80c72705c3cb5a5
+Homepage: https://packages.debian.org/apt
+Description: APT transport for anonymous package downloads via Tor
+
+Package: apt
+Architecture: arm
+Version: 2.8.4
+Essential: yes
+Maintainer: @termux
+Installed-Size: 2856
+Provides: unstable-repo, game-repo, science-repo
+Depends: coreutils, dpkg, findutils, gpgv, grep, libandroid-glob, libbz2, libc++ (>= 30), libiconv, libgcrypt, libgnutls, liblz4, liblzma, sed, termux-keyring, termux-licenses, xxhash, zlib, zstd
+Suggests: gnupg
+Conflicts: apt-transport-https, libapt-pkg, unstable-repo, game-repo, science-repo
+Replaces: apt-transport-https, libapt-pkg, unstable-repo, game-repo, science-repo
+Filename: pool/apt_2.8.4_arm.deb
+Size: 1012264
+MD5sum: a0ffac2cead954b76cfb884cb9f56482
+SHA1: f2234573983847742d0508b2cdc0b1928912dbb6
+SHA256: 2cc6852bf3de701fabe4fd49642e814e4dd5dd0a44889a3f2984663bac949453
+SHA512: 31c6eb98ed3e90f30c8b2d167f2c89dbd6a9bf81351315b39ef69dd12829a93755661e6d803fa3bf6c15f7ccccac6225786cd89be12fed70e4cda2c85902ef2a
+Homepage: https://packages.debian.org/apt
+Description: Front-end for the dpkg package manager
+
+Package: attr-static
+Architecture: arm
+Version: 2.6.0
+Maintainer: @termux
+Installed-Size: 52
+Depends: attr (= 2.6.0)
+Filename: pool/attr-static_2.6.0_arm.deb
+Size: 6464
+MD5sum: 3254be24882ffb0fd92aab3870a35611
+SHA1: 33ba7bdb34970253d3094ac50ef6681980345d8a
+SHA256: 769e532063d7bbb8ae1236cca1a5babd14bf59e5d184f8d19ef6f820a37036cc
+SHA512: a7dce7c638a8934ee66efb357d2480c98203fa3938b302042ecf0a7e86ef35839aed99d5c23a4bd719bc286e3d8c64cd64cde74fd6c9f4fc5608620188554173
+Homepage: http://savannah.nongnu.org/projects/attr/
+Description: Static libraries for attr
+
+Package: attr
+Architecture: arm
+Version: 2.6.0
+Maintainer: @termux
+Installed-Size: 244
+Breaks: attr-dev
+Replaces: attr-dev
+Filename: pool/attr_2.6.0_arm.deb
+Size: 54480
+MD5sum: ff68280a8441a7fb98decf946e77a874
+SHA1: 5a3620a4f9a3ba6470f5f2a0e628eb6def8e63a3
+SHA256: 57749432cf8ef839934fe69eed20f617d7441a36117d89331ebe5877befdc3b8
+SHA512: 1f0310ddbbd4e4b2701f566cef18f420c6dff8b1ab034cbae5af9cef46bc2af5aa224e00f9e85040d0990d89ce446218a03144bb6b44501c09e2209673c74c16
+Homepage: http://savannah.nongnu.org/projects/attr/
+Description: Utilities for manipulating filesystem extended attributes
+
+Package: bash-completion
+Architecture: all
+Version: 2.19.0
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 2764
+Depends: bash
+Filename: pool/bash-completion_2.19.0_all.deb
+Size: 196952
+MD5sum: 57454e121ff601a0e6e24bf4f72b6f4e
+SHA1: f04c8d03ecf6818011bbd7ac4f78fae8e20056c8
+SHA256: a35681f086c661e60f17c166575d00a112b858a239700a50a9e042ca4cbdab33
+SHA512: 8171fc1e1a57fc2147a99c72b84ac67c66c2592329b25770a91f103a9dd1101cafc766b831d36243569a4f9e7b56e71b79ce44dc7881a52794bb65c9bb03c5a3
+Homepage: https://github.com/scop/bash-completion
+Description: Programmable completion for the bash shell
+
+Package: bash
+Architecture: arm
+Version: 5.3.20
+Essential: yes
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 4368
+Depends: libandroid-support, libiconv, readline (>= 8.3), termux-tools
+Recommends: command-not-found, bash-completion
+Breaks: bash-dev
+Replaces: bash-dev
+Filename: pool/bash_5.3.20_arm.deb
+Size: 929764
+MD5sum: 4fe7240badb11fc5f928fb7b89555b95
+SHA1: e0b40283c73d95297cdb1943c3b1be282a5d282b
+SHA256: e2ebf08725f8ac14820599695f158fa92479f30e52d6b7b96eb913d7c40fed97
+SHA512: 22c7674c7c1a13f6f080844de9229895fabe4ec667f7e31199a2369c8eb823392a82ecefe6b31fa6d574072c31ef55a92ee14a175318becaf8501e0d3c3f416f
+Homepage: https://www.gnu.org/software/bash/
+Description: A sh-compatible shell that incorporates useful features from the Korn shell (ksh) and C shell (csh)
+
+Package: blk-utils
+Architecture: arm
+Version: 2.42.4
+Maintainer: @termux
+Installed-Size: 664
+Depends: libblkid, libmount, libsmartcols, libuuid
+Breaks: util-linux (<< 2.38.1-1)
+Replaces: util-linux (<< 2.38.1-1)
+Filename: pool/blk-utils_2.42.4_arm.deb
+Size: 165716
+MD5sum: 1a8ec45b73d88fd738bbcd96df6895a0
+SHA1: b8aa96b651cad4f3f62bb5d69f2c11be2d41c06a
+SHA256: b3f1441e64abb91674463dfe1d27097cbaae889b9c34c54101759ac86768f5d4
+SHA512: d86d26f376e20aabc3f6e0990057deace17fafc90996747944abc774a6328542d6e884f124e8567e541493a4be7123f285531d901e4a96db9e0b1f252efa66a9
+Homepage: https://en.wikipedia.org/wiki/Util-linux
+Description: Utilities for handling block device attributes
+
+Package: brotli
+Architecture: arm
+Version: 1.2.1
+Maintainer: @termux
+Installed-Size: 916
+Breaks: brotli-dev
+Replaces: brotli-dev
+Filename: pool/brotli_1.2.1_arm.deb
+Size: 329916
+MD5sum: 2fa6e8675586368be2c4b02f13c26cf9
+SHA1: 5c0ecbf0d1a60ce6fb9d1ff9aacb9086b9f23a64
+SHA256: 1997b2e7f3836ff4e5c1318a792adf72b17971119c1594a70284c6b5ccffb3ea
+SHA512: ea4676d1eb1c0514fd17e0a9df2143177658034a9ad7aaa0262dca58f42858ac9719235a417ebf9d9b2ca70dc18d6e0bea3d2ff8a5bebebe67678c0e7719a060
+Homepage: https://github.com/google/brotli
+Description: lossless compression algorithm and format (command line utility)
+
+Package: bzip2
+Architecture: arm
+Version: 1.0.8-8
+Essential: yes
+Maintainer: @termux
+Installed-Size: 116
+Depends: libbz2 (= 1.0.8-8)
+Filename: pool/bzip2_1.0.8-8_arm.deb
+Size: 25960
+MD5sum: d33f3c74c38f1ad1e726ea197c01aef4
+SHA1: a415f90898948a049519b45f85e800ad7b926e00
+SHA256: 20782fdeb76ef0bd726caf04589245fccbf622989e9e1dca7e63c696803ce6b8
+SHA512: 0a635c7ce3caa6c05ccf4dd0e595cf4cc028b889b93f0440029d38b878a6eec307d0b8ae6769e3129cb3c86d23ba31deae9dc95fcbf6ae3fe67dda37b8a6790b
+Homepage: http://www.bzip.org/
+Description: Tools for working with bzip2 compression
+
+Package: ca-certificates-java
+Architecture: all
+Version: 1:2026.12.03
+Maintainer: @termux
+Installed-Size: 168
+Depends: ca-certificates (= 1:2026.12.03)
+Filename: pool/ca-certificates-java_1:2026.12.03_all.deb
+Size: 89288
+MD5sum: 6dcbba0e1c84377b4c2efd0136eb7b9d
+SHA1: 69c012041e7796c44855c5870b2995d1a7d88647
+SHA256: 3a5b741b91c33d299fd8030fdb2044a0e085fadc21754b14d5fd95d59c1e4629
+SHA512: e4331d94e02931dab174104f4b4f84fad47b737f31117b5355dd0febb63c37551b65ed4da7fb7b44c89fd536b73990b3a130078801ae0fae66ef971a8a2803a3
+Homepage: https://curl.se/docs/caextract.html
+Description: Common CA certificates (java keystore format)
+
+Package: ca-certificates
+Architecture: all
+Version: 1:2026.12.03
+Maintainer: @termux
+Installed-Size: 232
+Filename: pool/ca-certificates_1:2026.12.03_all.deb
+Size: 103940
+MD5sum: 500b25fa45587da0bbcc8692e212737a
+SHA1: 7db8234799b6bb0898f5a47889671723f4b6fbb5
+SHA256: 491bcfd66adcccbc0920a4ead660c2330f7a80e37c0b027ab2b26bc6135cb7b2
+SHA512: 45cc1f5917ee912aba09bffd9919595c9aa1cc68a1fee8de2404135fa8bb83f59858afcdd0f95cbac61cb0b52faf392cd61d5d6415165def60fad82b4a060c14
+Homepage: https://curl.se/docs/caextract.html
+Description: Common CA certificates
+
+Package: command-not-found
+Architecture: arm
+Version: 3.5.0-24
+Maintainer: Yaksh Bariya <thunder-coding@termux.dev>
+Installed-Size: 60
+Depends: libc++
+Filename: pool/command-not-found_3.5.0-24_arm.deb
+Size: 7392
+MD5sum: e5aa6d1057b7acb1dd6bedf6b1766261
+SHA1: ca190f3c8ac08be9f0865454f30d748d2da1449b
+SHA256: fb3d645a70d303606426d43d2f5f6af36aa4d941ed164445a65290657b48a2b4
+SHA512: 82450a6ed011c53cdb0141b9c92cacbfdb9cd1f6d39bbc979fda00ebd24fd065217944c6d11e2e09882873ec3dab1433769fd1ad2319b2f4c70a3ac401bc6579
+Homepage: https://github.com/termux/command-not-found
+Description: Suggest installation of packages in interactive shell sessions
+
+Package: coreutils
+Architecture: arm
+Version: 9.12-1
+Essential: yes
+Maintainer: @termux
+Installed-Size: 2488
+Pre-Depends: openssl (>= 1:4.1.1)
+Depends: libandroid-selinux, libandroid-support, libgmp, libiconv, openssl (>= 1:4.1.1)
+Breaks: chroot, busybox (<< 1.30.1-4)
+Replaces: chroot, busybox (<< 1.30.1-4)
+Filename: pool/coreutils_9.12-1_arm.deb
+Size: 800876
+MD5sum: 2811ddf302005e90714aee09fa2098ec
+SHA1: eb50802ad7783e43ca348c12f404f3679beee79c
+SHA256: 1e17a0f80307509efb6c268e127b30fa32a124db656b5c41a5fdcd48ad34f0b2
+SHA512: 6d3f0921a42c42677bb3af27bb460a9d5107145cbfc41220925948d7bc3c58381dc469c048d6ddf0ef2124cb3171cda3fefdf2c720f77ff729b2062ef0c7df43
+Homepage: https://www.gnu.org/software/coreutils/
+Description: Basic file, shell and text manipulation utilities from the GNU project
+
+Package: curl
+Architecture: arm
+Version: 8.24.0-1
+Essential: yes
+Maintainer: @termux
+Installed-Size: 360
+Depends: libcurl (= 8.24.0-1)
+Filename: pool/curl_8.24.0-1_arm.deb
+Size: 246312
+MD5sum: f9d12d20dd4fb35520935e46dd050679
+SHA1: 051f7f24a632267ce8cab04f1ffd85a1bc9c1ada
+SHA256: 4b7ceed005dd1a720beb7be2954f02978116600c99929f70935d9c4af9259492
+SHA512: ad92740443416f525ded130465866b4e9f68624dc6f1eb45bdb4d486f7cb2991dde9cb47db6868d96f056b70f47282f739ba73d59153fa9a1488185d9792c38b
+Homepage: https://curl.se/
+Description: Command line tool for transferring data with URL syntax
+
+Package: dash
+Architecture: arm
+Version: 0.5.13.6
+Essential: yes
+Maintainer: @termux
+Installed-Size: 148
+Filename: pool/dash_0.5.13.6_arm.deb
+Size: 65672
+MD5sum: 925a95d69e64ce3303de19391388fded
+SHA1: dbeab0c4a92634adeffb6d702971da7fd61ada49
+SHA256: 68cd3fd311135bc0f3c6a7b776ee1e182160a97db5732a521b7342dc0f4a5f2a
+SHA512: 4de3d18135f211839843fa091d38a8281a3ca3b59b1f57c8cc15d457b266c5397d2234c3b165e879f0e56b0cce510cdd32363efc540b7fb5fa89347f6c80be7c
+Homepage: http://gondor.apana.org.au/~herbert/dash/
+Description: Small POSIX-compliant implementation of /bin/sh
+
+Package: db
+Architecture: arm
+Version: 18.1.40-6
+Maintainer: @termux
+Installed-Size: 200
+Depends: libdb (= 18.1.40-6)
+Filename: pool/db_18.1.40-6_arm.deb
+Size: 35856
+MD5sum: 4e78c554072c8c8a196772c96544bbfd
+SHA1: 1b44ce438456d54fb914a14efcea397caa73d97b
+SHA256: 89d788481f21011ede8fe93d0dc40625220e3b073de28844d3271113ce4308d9
+SHA512: dffc412c85fb5af426a08145e84e5add463971c721f721152d4eeb52a42df6773a29b2dd41838d1b1c692c9c6d77d399c0ee6ab24a6745bfa8fbb7193fddfe5e
+Homepage: https://www.oracle.com/database/berkeley-db
+Description: The Berkeley DB embedded database system
+
+Package: debianutils
+Architecture: arm
+Version: 5.25
+Maintainer: @termux
+Installed-Size: 108
+Filename: pool/debianutils_5.25_arm.deb
+Size: 16340
+MD5sum: f0948ca8bd1b48437bb1201a27a917db
+SHA1: 60f4a0514c3f63e662b50e7d58ea3429ec577218
+SHA256: 9b8e6538b60907cdee7870a9e7c5b631df151d404e3da964382dff960f8190ab
+SHA512: d79e9828c57ce7edbaf1a1536df815ed64aa86fa16bbc50ed02e02783e22bf5226fc11dd703f18492d0fc015f49e19aced1a2e39610f4a26072e0269d9c39fe5
+Homepage: https://packages.debian.org/debianutils
+Description: Small utilities which are used primarily by the installation scripts of Debian packages
+
+Package: dialog-static
+Architecture: arm
+Version: 1.3-20260721-0
+Maintainer: @termux
+Installed-Size: 288
+Depends: dialog (= 1.3-20260721-0)
+Filename: pool/dialog-static_1.3-20260721-0_arm.deb
+Size: 85184
+MD5sum: a22a7b181851446faa4707745b817f6f
+SHA1: fa94c9cc23b0a1ce194ec15311b647c69210195c
+SHA256: 859c96b0b1acf1bcd35eac45399a6b07e25dc150a730b2fcee81fcad779f50fd
+SHA512: cf41b075baacb42354882b83996877f0e79b9cd2828bba6c93a64ddf6ca8348ff000b4babfd178ecd6b014958475752009dac40ff1a7e7c2ec0d983b74d6d5cd
+Homepage: https://invisible-island.net/dialog/
+Description: Static libraries for dialog
+
+Package: dialog
+Architecture: arm
+Version: 1.3-20260721-0
+Maintainer: @termux
+Installed-Size: 204
+Depends: libandroid-support, ncurses
+Filename: pool/dialog_1.3-20260721-0_arm.deb
+Size: 93288
+MD5sum: a488d15c3872e3fed101727b1f21347b
+SHA1: f83dbda935ca60d78860fe8f2753ef93777b1914
+SHA256: eb5f7be125e7c320faf19a486ae7f53dd68ee1fb7f05aeb81889ad3a95c7ea46
+SHA512: 4c2e1ceb44e5170f623d407448fabe1cf2c854b2e9e16650becb6f136c21a0a2aed318e8e2a94a6c4e47147be837984668d4cce34759ee8c1c677153b2a509bf
+Homepage: https://invisible-island.net/dialog/
+Description: Application used in shell scripts which displays text user interface widgets
+
+Package: diffutils
+Architecture: arm
+Version: 3.12-2
+Essential: yes
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 564
+Depends: libiconv
+Filename: pool/diffutils_3.12-2_arm.deb
+Size: 152388
+MD5sum: 69b203c24d823ea6ba0f754e27241cde
+SHA1: f044acd3e385900ab0faf9ac6bec92afd4317a18
+SHA256: fef5d86799e2ee3e4b5a31e7d0731187adcbe04cefcf4d1d254d1d1a82a59f2e
+SHA512: 5afaa65e29d9a707b7600bc12022f556f12f2e911676518d5cf8c9302273d6098ea3c5c47a264e3c3b16cfef3a81fd42feb79a1576e334b0698126928429cc1a
+Homepage: https://www.gnu.org/software/diffutils/
+Description: Programs (cmp, diff, diff3 and sdiff) related to finding differences between files
+
+Package: docbook-xml
+Architecture: all
+Version: 5.1-1
+Maintainer: @termux
+Installed-Size: 2412
+Depends: libxml2-utils
+Breaks: docbook-xsl (<= 1.79.2-1)
+Filename: pool/docbook-xml_5.1-1_all.deb
+Size: 78220
+MD5sum: 659b781681bb70e7a0516de2b6fc9f7a
+SHA1: 2cccd852c6d933116544241729a2d30737811417
+SHA256: 86803ced1ba2911a80ff4ebb5804fae48c8d35e1995a560da7e60039219fc347
+SHA512: d74b8dc16efeab2cd53682dbdeefe6dd3dfba83b2791bffaaf6c009dee45bc5d7ae1586654926e4cf38bf54246ac59627348d204c7d24a0017dc2ce750439bee
+Homepage: https://www.oasis-open.org/docbook/
+Description: A widely used XML scheme for writing documentation and help
+
+Package: docbook-xsl
+Architecture: all
+Version: 1.79.2-4
+Maintainer: @termux
+Installed-Size: 33404
+Depends: docbook-xml (>= 5.1), libxml2-utils, xsltproc
+Filename: pool/docbook-xsl_1.79.2-4_all.deb
+Size: 1405776
+MD5sum: 1720b6f185db137edb16cd98ca44d4d9
+SHA1: d3ab61f3949ffc0d32ec0eed8932673ff8d61a50
+SHA256: 961998285c42427f44ea0259d175e54f3dee185deb1fa7cb5d26499977541c86
+SHA512: 800c6cd99ccdc54b48b168940b526c24c3e1c42198b184d73c066efb15376c06dde430cfaf2c552c47fb7bcc485552116f91b9d757028147807c0f8c2f8a8795
+Homepage: https://docbook.org/
+Description: XML stylesheets for Docbook-xml transformations
+
+Package: dos2unix
+Architecture: arm
+Version: 7.5.8
+Maintainer: @termux
+Installed-Size: 332
+Depends: libandroid-support
+Filename: pool/dos2unix_7.5.8_arm.deb
+Size: 64300
+MD5sum: a0e6ce281838ddfe8992d80cae1368ca
+SHA1: d5b8dff8567822c7c3514d6f1a738de80ca90330
+SHA256: e084796350d1872d9d3ec724c4706c9c1e204cb5002cefd3f706002eb1b3f9ea
+SHA512: 8ac7168617cbc49d3f66053ed0241caf463c5fb54b53cefc9af93966ef8d4320312c14ae9315c3735c2301645a6afc3492b2488e233bd004b3da03d79f52249e
+Homepage: https://waterlander.net/dos2unix/
+Description: Converts between DOS and Unix text files
+
+Package: doxygen
+Architecture: arm
+Version: 1.18.0
+Maintainer: @termux
+Installed-Size: 39540
+Depends: libc++, libiconv
+Filename: pool/doxygen_1.18.0_arm.deb
+Size: 10727312
+MD5sum: 649b4253ec2b16aab3f96e66fcd4906a
+SHA1: 36a2225cf1c20bc92b7efc284adfe23ff10d5e2b
+SHA256: 4353afc1932312f9dc4aaaa392a4598dbbc2dfe896a0ae80b9cbd7549a3e8dab
+SHA512: 9e13ac4797f28b02fce4d5c3a9ad40cd845a8a64e2f0554697e56af696b7194f231c23fe21d294a44c1dc476e86ccd5e4299bf0b657b1241d459593dcd9f77fb
+Homepage: http://www.doxygen.org
+Description: A documentation system for C++, C, Java, IDL and PHP
+
+Package: dpkg-perl
+Architecture: all
+Version: 1.22.6-5
+Maintainer: @termux
+Installed-Size: 940
+Depends: perl, clang, make, dpkg (= 1.22.6-5)
+Filename: pool/dpkg-perl_1.22.6-5_all.deb
+Size: 126296
+MD5sum: 680b654ae7849ad3a36786e552669616
+SHA1: 446ce6543c430d96ce122249477b5f78bade8915
+SHA256: 4a54899e541cf0e5a4f6504d967523fda3ecb62ab2fb52e91fe3e833c34731b5
+SHA512: 9de76f6d7888a5f3b1a1553d5b59b989c7084e8ccea814abd965cdb4b040f229c3dc0b185473bf5a16cc0ce47de86c4fe85ee1606ce79d76e6761aec442d782f
+Homepage: https://packages.debian.org/dpkg
+Description: Perl modules for dpkg
+
+Package: dpkg-scanpackages
+Architecture: all
+Version: 1.22.6-5
+Maintainer: @termux
+Installed-Size: 56
+Depends: dpkg-perl, dpkg (= 1.22.6-5)
+Filename: pool/dpkg-scanpackages_1.22.6-5_all.deb
+Size: 6524
+MD5sum: 1ffadcae623376b34a267440597d3299
+SHA1: 86b2a87ba50c1beb191d4214401399931590f9a5
+SHA256: a498bba1ba1699c18161d173729ceb5b436234510d9cd83b5e637611ef05ab81
+SHA512: a059e63f297369f557f0c481232fe1c8adffa43951710ac64d30a7d71f8d18b3bfce14b961f9a0f1a35d0f87f500344bb2dd03b3b287e5c1b895d480959cfa1c
+Homepage: https://packages.debian.org/dpkg
+Description: Creates Packages index files
+
+Package: dpkg
+Architecture: arm
+Version: 1.22.6-5
+Essential: yes
+Maintainer: @termux
+Installed-Size: 1148
+Depends: bzip2, coreutils, diffutils, gzip, less, libbz2, liblzma, libmd, tar, xz-utils, zlib, zstd
+Breaks: dpkg-dev
+Replaces: dpkg-dev
+Filename: pool/dpkg_1.22.6-5_arm.deb
+Size: 357656
+MD5sum: fd07e9f66e5ada94d86d0bc42469691e
+SHA1: 21abfc5d1590ed018347a5bf83123895d91b8918
+SHA256: 5c5554dbae548890294310ddfd718596121f89dd1dac3b0b1ce2947e14cd2196
+SHA512: d44d1f0e26d04305bda29d2f4cc0357db4bc6ec5ac599ffac03d335eba17ae8633bbb4ec6a2961f1198999a69ed0cde5e529c3175dd62848fe70e442000b2cbc
+Homepage: https://packages.debian.org/dpkg
+Description: Debian package management system
+
+Package: ed
+Architecture: arm
+Version: 1.22.6
+Maintainer: Oliver Schmidhauser @Neo-Oli
+Installed-Size: 164
+Filename: pool/ed_1.22.6_arm.deb
+Size: 40804
+MD5sum: f2e8bdc06a6bdb05727bddd324313306
+SHA1: d2f3185fa96d510a4660cc5db7f788d4528d5fe1
+SHA256: ffc8394fc17a85eee607c29ad340007632fbc317020766438762f1233dbefccf
+SHA512: 792ffbf830bf6f3d4679f588783c4c2f98b4b28ac5671bb11c1112a7651bd8603a38adafe3febf796e68e7612ccfee481eab00c65ebd7eae4dc4f2a8c717d7cc
+Homepage: https://www.gnu.org/software/ed/
+Description: Classic UNIX line editor
+
+Package: fdisk
+Architecture: arm
+Version: 2.42.4
+Maintainer: @termux
+Installed-Size: 344
+Depends: libfdisk, libmount, ncurses, readline, libsmartcols
+Filename: pool/fdisk_2.42.4_arm.deb
+Size: 107560
+MD5sum: 6e0eb96ccbb470e033c48f7bc8fcc4df
+SHA1: c89c2df7010241f1044bbbfad5616c745286f952
+SHA256: 7abffef190d9655a2bc373812cfdb5b96d0f063d7009ed63e6eea849f57785be
+SHA512: c22e44121d2cb8409ea947607f048ed1c0487ee1353bf307e698dde7ff4f4c042c642ab3b2538ae883c199eef35730dab655ec1ec593d87036612a4e945e74b5
+Homepage: https://en.wikipedia.org/wiki/Util-linux
+Description: Utilities to manipulate disk partition tables
+
+Package: file
+Architecture: arm
+Version: 5.48-3
+Maintainer: @termux
+Installed-Size: 68
+Depends: libmagic (= 5.48-3)
+Breaks: file-dev
+Replaces: file-dev
+Filename: pool/file_5.48-3_arm.deb
+Size: 16860
+MD5sum: 0796373b5898f99f532883a22019fb58
+SHA1: 87b0e20bcbaab56f6fc6f504cfa8eb9d7011050b
+SHA256: 2a86a1c0a39c4de9ae9559e46b0eece180c3dc8c5b39d2eeb1aa9aead28b4474
+SHA512: 2fda7769d2550b57388ab745cb1903709509752322d6c379d88d8fd50ad84862a0497d31a1f90ae2af0fb26961369553775157f95e6789bfa8c588dffeb39e6e
+Homepage: https://darwinsys.com/file/
+Description: Command-line tool that tells you in words what kind of data a file contains
+
+Package: findutils
+Architecture: arm
+Version: 4.11.0
+Essential: yes
+Maintainer: @termux
+Installed-Size: 844
+Depends: libandroid-support
+Filename: pool/findutils_4.11.0_arm.deb
+Size: 248376
+MD5sum: efcf07bf06890c62159568c1d328921f
+SHA1: bfc9d95ab8fc46b7472f5bc353d33a770b8873f0
+SHA256: f5304094ab59208aed2cfac146e40dbbadf6cce9e1a6ed3da4d4eaace48522f1
+SHA512: fbe85b718c093fc7893fd81c8aff38fed53c24243ca2c1199822a80eb721d37595ec3a21dccce40bdf723c259c59a798c3454e9448ebd5af8946b3f6cfc898d8
+Homepage: https://www.gnu.org/software/findutils/
+Description: Utilities to find files meeting specified criteria and perform various actions on the files which are found
+
+Package: gawk-static
+Architecture: arm
+Version: 5.4.2
+Maintainer: @termux
+Installed-Size: 136
+Depends: gawk (= 5.4.2)
+Filename: pool/gawk-static_5.4.2_arm.deb
+Size: 24380
+MD5sum: 6e9861dc45f451464f93dba071fe539e
+SHA1: d055fbc2cf4d677a94aafa2b31822bf8e6fe7f4a
+SHA256: 7cd7032c02e40695bd04c340faa4438dd3a44199db57f1af61588def23af9f23
+SHA512: 91d92c2c0757b4fec6f4ddbe9215dce6efab871da9fe73ec4dde4d031e49d8e098d2eb9cd4c0f6c707bbdc852c44a45d0756c91b98e7ccffa3efd9fe9775f024
+Homepage: https://www.gnu.org/software/gawk/
+Description: Static libraries for gawk
+
+Package: gawk
+Architecture: arm
+Version: 5.4.2
+Essential: yes
+Maintainer: @termux
+Installed-Size: 3620
+Depends: libandroid-support, libgmp, libmpfr, readline
+Breaks: gawk-dev
+Replaces: gawk-dev
+Filename: pool/gawk_5.4.2_arm.deb
+Size: 908644
+MD5sum: 563143dce6aa05dece2b1b244655dd9c
+SHA1: c29e4f48f89e9b658d338e9eed5f45adbb997853
+SHA256: 46ae5abedc5c34d51ddd5761c528057a6ad285cbec7f484909f302cc47805cd6
+SHA512: 227deb558d09d0d2411ddb5638caec508b57f956a09d2118f1cacbadb7683fdcb524b7e61e5e9ec57b9a5e89b8bdad82d7799abd1e62241e6889f0d2099c00a5
+Homepage: https://www.gnu.org/software/gawk/
+Description: Programming language designed for text processing
+
+Package: gdbm-static
+Architecture: arm
+Version: 1.26-1
+Maintainer: @termux
+Installed-Size: 140
+Depends: gdbm (= 1.26-1)
+Filename: pool/gdbm-static_1.26-1_arm.deb
+Size: 29756
+MD5sum: 13f6f3562290016759c554e3b4f35ad8
+SHA1: 768e926bb87308cde66796ce00d2b41604496611
+SHA256: c7ed97683562be7b50a2845a809f4941e8ba4bf1c3c67bb8eb5e2c0c9926b13f
+SHA512: 5e6cc4c8ec66af745b31248550370b8a5216573fbce94532ba0952d1e084a9523c5e90f233aff133c10025ad75a363fb6ed902d7a388fb33565da98c8a2c9d86
+Homepage: https://www.gnu.org.ua/software/gdbm/
+Description: Static libraries for gdbm
+
+Package: gdbm
+Architecture: arm
+Version: 1.26-1
+Maintainer: @termux
+Installed-Size: 500
+Depends: readline
+Breaks: gdbm-dev
+Replaces: gdbm-dev
+Filename: pool/gdbm_1.26-1_arm.deb
+Size: 141752
+MD5sum: 089de17a5a924b4e65d751c1c2a43c4d
+SHA1: d494a1465b51f6d9a377d925cbcac3833fb7b806
+SHA256: 920e7b20f9c1df39a6a7f61fef637646575650b8a92ea11e91e4093ffbe2d046
+SHA512: 9f09bb490e5f86154d98463a1b442be36faa34d43a32cead15b7094ff52900dc9f9f4eabda02905480ef55cf131b1cfa0c80033f386a52b0d87d57c1b0258ded
+Homepage: https://www.gnu.org.ua/software/gdbm/
+Description: Library of database functions that use extensible hashing
+
+Package: gnupg
+Architecture: arm
+Version: 2.5.25
+Maintainer: @termux
+Installed-Size: 4192
+Depends: libassuan, libbz2, libgcrypt, libgnutls, libgpg-error, libksba, libnpth, libsqlite, readline, pinentry, resolv-conf, zlib
+Suggests: scdaemon
+Conflicts: gnupg2 (<< 2.2.9-1), dirmngr (<< 2.2.17-1)
+Replaces: gnupg2 (<< 2.2.9-1), dirmngr (<< 2.2.17-1)
+Filename: pool/gnupg_2.5.25_arm.deb
+Size: 1327652
+MD5sum: b0ad20bbab690879217215d1bf5e9ad7
+SHA1: a076d0fe9ab0dc27938defb7083b319aa571fdc2
+SHA256: 86e6bd77b802e51b3d7e729a8392437359640430d2ccb0cbefcea1adb8c1548e
+SHA512: f22bb671c6b07b137c3d806e11d62bdf717655ee3ca144f1f0c9be359a924f1ee803bccc02e01da4cf95853e6df723b3e1f8aec70717fda407eb000d8a818866
+Homepage: https://www.gnupg.org/
+Description: Implementation of the OpenPGP standard for encrypting and signing data and communication
+
+Package: gnutls
+Architecture: arm
+Version: 3.8.14
+Maintainer: @termux
+Installed-Size: 848
+Depends: libgnutls (= 3.8.14)
+Filename: pool/gnutls_3.8.14_arm.deb
+Size: 171780
+MD5sum: d707417fc0ddc6c4f40acc73721da6a3
+SHA1: 5c560d54f3b4c4a15980f6884c8ad0f64f43e77d
+SHA256: 06c3dd301f5ea36e2bb874eaf712fd26bcaf996d2ceea4d5d7fefd9f87fd8101
+SHA512: 2893add51ab34a947921b3ecb0df9ad7bdff1d66ef003accc7105c59e30d128c131b0742dc152183c43197406ffb0ad598d284c6386a5657e3b6906fd92ca07e
+Homepage: https://www.gnutls.org/
+Description: Commandline utilities for interfacing with the gnutls library
+
+Package: gpgv
+Architecture: arm
+Version: 2.5.25
+Maintainer: @termux
+Installed-Size: 372
+Depends: libassuan, libbz2, libgcrypt, libgpg-error, libnpth, zlib
+Filename: pool/gpgv_2.5.25_arm.deb
+Size: 182432
+MD5sum: 441aa17fdb6ccb4c0f16e790ddc2a6d7
+SHA1: 27b3d3c5fbd818ae88e3c13147912d4779a14225
+SHA256: b8654439fa8018bf5033afccc8684efd689bd37962b90ef14b166a17ba4d602c
+SHA512: d9f6fd2bc9ec2b4da15e245d8f75f6c8cf4e2ba44567ea267840f6df524a0e2864b22492d83505373a3921a76e90192e7bd623239c259ef12f5b43cbfee11099
+Homepage: https://www.gnupg.org/
+Description: GNU privacy guard - signature verification tool
+
+Package: grep
+Architecture: arm
+Version: 3.12-3
+Essential: yes
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 392
+Depends: libandroid-support, pcre2
+Filename: pool/grep_3.12-3_arm.deb
+Size: 121064
+MD5sum: ed8efb670d4a1b48b50e223e381882aa
+SHA1: f51fd66659f0660fafa187383176bfabf3dafb39
+SHA256: d9266ba507fac8362435ec5dfafe7487ced608e3af41ecb314cfe92c31c03c60
+SHA512: 7cb101bb17c7e5da767ee93270ccadfc6b49ff3a7f9b5d0561467060339ab45504f945da62feb128ca9d87aa5c6b37b6202b9728a6dec6e53b7bc573cc29307a
+Homepage: https://www.gnu.org/software/grep/
+Description: Command which searches one or more input files for lines containing a match to a specified pattern
+
+Package: gzip
+Architecture: arm
+Version: 1.15
+Essential: yes
+Maintainer: @termux
+Installed-Size: 276
+Filename: pool/gzip_1.15_arm.deb
+Size: 71872
+MD5sum: a18c7a46612f8801218e13dc7500c0c9
+SHA1: e1d02987474fb772dc4d8502c19925b6c250f0be
+SHA256: 2ef70cba11c0622f918abfae26960b9862f599ac423a6a49aba2d46ed4bdeb8a
+SHA512: 1459c8bfa91cb058bd2b63d8a7284c51fd46aa02da705faa27321c005b23ad7dc08c5d10466598394651d93e73770ec0dd8808cba32a412205ebd4edeb2552a1
+Homepage: https://www.gnu.org/software/gzip/
+Description: Standard GNU file compression utilities
+
+Package: iconv
+Architecture: arm
+Version: 1.19.1
+Maintainer: @termux
+Installed-Size: 52
+Depends: libiconv (= 1.19.1)
+Filename: pool/iconv_1.19.1_arm.deb
+Size: 9064
+MD5sum: f474683478344a8c7a267c0bf28061ed
+SHA1: 3e20eaf648f387a7224c2bab28e0861e05ebd3a8
+SHA256: 152f49afb8a170c8e528c0a20a584a773462f7cb1f6cb8d200d57c7c373df667
+SHA512: 48e23fd776d51c53af22059b633cf9537be7548a0d4634715137fa1b7831008c7a383f70dfbaebce8b136f77d1cde405bfbaf98a933c1cb8ae24275562ee4ece
+Homepage: https://www.gnu.org/software/libiconv/
+Description: Utility converting between different character encodings
+
+Package: inetutils
+Architecture: arm
+Version: 2.8-1
+Maintainer: @termux
+Installed-Size: 856
+Depends: readline
+Suggests: whois
+Filename: pool/inetutils_2.8-1_arm.deb
+Size: 211260
+MD5sum: 687d77b9d682f064367502ac7f06eef6
+SHA1: 28b664b6de37b46ebc23d04c74c4372e56f69fc1
+SHA256: e97cb2faf0a427397e3ecc23388a3ea89160bee93d49f876c31bd46a11b81ead
+SHA512: 39a9083c4aff31e7725017b8ae622e93195fe2c896052a5b98992c54a61903b30d78c912956e1299776fbff313737b6311d05a9fdb17bc9c61f74d984afd5673
+Homepage: https://www.gnu.org/software/inetutils/
+Description: Collection of common network programs
+
+Package: less
+Architecture: arm
+Version: 710
+Essential: yes
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 328
+Depends: ncurses, pcre2
+Replaces: lazyread
+Filename: pool/less_710_arm.deb
+Size: 139004
+MD5sum: 97806a44f87c9ccc028add1e3f25bc1b
+SHA1: 6f70fcdceefa2c9f3898747fb3b0a927579f99a4
+SHA256: d7d098c193681c1c60dd58111b6094890562da568caecf96b3f84adb7336c2ab
+SHA512: 1a5bdb32e38c58d6fdda88c8db0aeb189c4c077cdb51de4340045b763bc12b311e9c4d1e2c33c1278dbc6f9f820611c7e026a6775e9e6067307fdbba6f9b0f7f
+Homepage: https://www.greenwoodsoftware.com/less/
+Description: Terminal pager program used to view the contents of a text file one screen at a time
+
+Package: libacl-static
+Architecture: arm
+Version: 2.4.0
+Maintainer: @termux
+Installed-Size: 128
+Depends: libacl (= 2.4.0)
+Filename: pool/libacl-static_2.4.0_arm.deb
+Size: 17636
+MD5sum: dde63dd37b7a0c498cf1a2bfbd4884a5
+SHA1: 459c8f5be5806a5ad4e65f77a809e07a26ec4c68
+SHA256: a179c1b2dbf44212726f22795e70fb0f714af7b9d156a371574bdacf145de469
+SHA512: 4ef1ea22a902e62f6971c8affd278de68304195e2fd8f7ba3250560f53be2453298e0c0ac26f002eb65c4dc6122d57a27cb4d63716985bcb9444d4d5839b02d1
+Homepage: http://savannah.nongnu.org/projects/acl
+Description: Static libraries for libacl
+
+Package: libacl
+Architecture: arm
+Version: 2.4.0
+Maintainer: @termux
+Installed-Size: 444
+Depends: attr
+Filename: pool/libacl_2.4.0_arm.deb
+Size: 120144
+MD5sum: c77997def3119000409771023afeeeee
+SHA1: fdffb10a95b451610c82046e12f080101a84e9a3
+SHA256: 58789b6ef98cfe88659871a4b353309992f01139ffa26868f5951e691bdd1520
+SHA512: 59a1504bb495d012cc382c30eecd96e066cb8fd5ac7bd8d731822844b570e3c5e53c15104828433aacc88c4e15dc917ee99b5813c199225fd68178789f8d9ae5
+Homepage: http://savannah.nongnu.org/projects/acl
+Description: Access control list shared library
+
+Package: libandroid-glob-static
+Architecture: arm
+Version: 0.6-3
+Maintainer: @termux
+Installed-Size: 36
+Depends: libandroid-glob (= 0.6-3)
+Filename: pool/libandroid-glob-static_0.6-3_arm.deb
+Size: 4396
+MD5sum: fdcb6fe80ff2d2f55e0ad8aa9f4b8164
+SHA1: f499641f7b58cd9059b9aa79254a96090e09b581
+SHA256: 35ce4eb514ccdfe96af4a22d5786504f4b187e6d15a2d65053e29a4cdd1eb15c
+SHA512: bdbc356e8101d63dbed25320343b0a736a13063a6d75ef82fd2c1f4436ff331fe3e9c30a87ce809ba711c3ebc704883f8b6dfa7f8f9f391598b8e6f66ffb958b
+Homepage: https://man7.org/linux/man-pages/man3/glob.3.html
+Description: Static libraries for libandroid-glob
+
+Package: libandroid-glob
+Architecture: arm
+Version: 0.6-3
+Maintainer: @termux
+Installed-Size: 60
+Breaks: libandroid-glob-dev
+Replaces: libandroid-glob-dev
+Filename: pool/libandroid-glob_0.6-3_arm.deb
+Size: 6752
+MD5sum: f5c9a42d309442569d4329dc72aad689
+SHA1: 267af7f933bab549f5eb21c4645fc927c76c210a
+SHA256: e041fc0981f828d7bff927d0081fe342fd61df7aa5f325fc40d66279f3f04116
+SHA512: c3b560881f586d9cd716c300dda40cbaecade6fd9928edd668f0176ef5ec8144c6e4a54c8663341a0f17ff5c10daa02790a827aab3533e28a1efad02233d1df3
+Homepage: https://man7.org/linux/man-pages/man3/glob.3.html
+Description: Shared library for the glob(3) system function
+
+Package: libandroid-posix-semaphore-static
+Architecture: arm
+Version: 0.1-4
+Maintainer: @termux
+Installed-Size: 32
+Depends: libandroid-posix-semaphore (= 0.1-4)
+Filename: pool/libandroid-posix-semaphore-static_0.1-4_arm.deb
+Size: 2448
+MD5sum: d1781030aa6309dfe7deea3ca8d8fa7c
+SHA1: a3eb2d1662b7cff91b90240089e4adf7850d83e7
+SHA256: eac62885647484d739b5ff81d3db6a251f7686eee671244ed373e54fbe15a394
+SHA512: ffc6d37eb38fda9ce3a60e4b818f435c6c76b66c70539fd5c4801e67529288a75909a44e43e710bb099fb3a08c060f01daa6e97e7e2a24580f4824332bec9153
+Homepage: https://man7.org/linux/man-pages/man7/sem_overview.7.html
+Description: Static libraries for libandroid-posix-semaphore
+
+Package: libandroid-posix-semaphore
+Architecture: arm
+Version: 0.1-4
+Maintainer: @termux
+Installed-Size: 52
+Filename: pool/libandroid-posix-semaphore_0.1-4_arm.deb
+Size: 3704
+MD5sum: 3c19285e7ad5f82d1ed9407e00ffacaf
+SHA1: 903a5851038180c2fe984a94c268b21ca425f7b9
+SHA256: 78e4d9085b1f1807468e266c1a7a92f76a1a670e37631e670898ee628cc8f8b6
+SHA512: 2968fb20a74bedd7c6a01de390440c2a17e0bb5f4aecf4f996a5038372cc39cc51f9d2dd5e239cfbaa1e9601ff5f9847f4e7b391624c79ef9faec0242edf9a9b
+Homepage: https://man7.org/linux/man-pages/man7/sem_overview.7.html
+Description: Shared library for the posix semaphore system function
+
+Package: libandroid-selinux
+Architecture: arm
+Version: 14.0.0.11-2
+Maintainer: @termux
+Installed-Size: 288
+Depends: pcre2
+Filename: pool/libandroid-selinux_14.0.0.11-2_arm.deb
+Size: 54520
+MD5sum: 4c82dba1b6c39f6774e2969d07b47d35
+SHA1: 5b344e3269d1288cea71dcde9c1969e1b88b26ad
+SHA256: 0db97d3b4aee0437a2ad2c94846f3c1a13616f326dc80b49160ce388b772e1eb
+SHA512: 3baadca1e62870629516bfc73f3e51b6a25bb36a21208050e9db1d494e056504c3f8d5106b2cde0d8066f06df43ecb03110b493328f579f2d25fbad863d6ab9d
+Homepage: https://selinuxproject.org
+Description: Android fork of libselinux, an SELinux userland library
+
+Package: libandroid-shmem-static
+Architecture: arm
+Version: 0.7
+Maintainer: @termux
+Installed-Size: 40
+Depends: libandroid-shmem (= 0.7)
+Filename: pool/libandroid-shmem-static_0.7_arm.deb
+Size: 5648
+MD5sum: 774a8c7c798ad453c58378ac8f630fa2
+SHA1: b79f75f8d48f140d59895de062a7f989185a0d0a
+SHA256: c7482dbcc8338a27d4719d5bdc30f8bc44fb4953fbd9e1da2a37e5eb7427a08a
+SHA512: 00ec099298c2d2e799ce4fbd1e1debcbd7f6c6cf7db9adbc1f99512aa035027ee179987165448312434bdf6797fd296dece2f43a13cedb83f0c6cf6af68ba026
+Homepage: https://github.com/termux/libandroid-shmem
+Description: Static libraries for libandroid-shmem
+
+Package: libandroid-shmem
+Architecture: arm
+Version: 0.7
+Maintainer: @termux
+Installed-Size: 68
+Breaks: libandroid-shmem-dev
+Replaces: libandroid-shmem-dev
+Filename: pool/libandroid-shmem_0.7_arm.deb
+Size: 7036
+MD5sum: 2532eab50bd2d84a6ece347d99cc7026
+SHA1: 3bd8989eccdace9165f2a6f5177439b952bb49cb
+SHA256: c6d59c657d1922269a74149fe23bfeb34e58d3856b0614eb4997b65b5f64d8ec
+SHA512: 9275537c4c4f5c7331019d449de3dd1b404b53329ed739d8bbbd5566171dce58e10fcd25cdca5db4ba29c01b83ee2cdd9d75861241e17753e693fb6267b2f26a
+Homepage: https://github.com/termux/libandroid-shmem
+Description: System V shared memory emulation on Android using ashmem
+
+Package: libandroid-support-static
+Architecture: arm
+Version: 29-1
+Maintainer: @termux
+Installed-Size: 64
+Depends: libandroid-support (= 29-1)
+Filename: pool/libandroid-support-static_29-1_arm.deb
+Size: 8160
+MD5sum: f22050401f6494f5298bbc19cccfcdda
+SHA1: ab9b264eb07342ff88bf0e428015723b64a90c80
+SHA256: f8df4c50d00f560a32a21a622a537254b6b4659ae665d5bbf571b38e75fc9e1f
+SHA512: d32417edd47d35b54f2340197251f794ea55c957c89808117ffbd6d12fc485364e0c24b2d70a7034b9b56069d2d876847312d332fbd24eb92e65203b9ec91e73
+Homepage: https://github.com/termux/libandroid-support
+Description: Static libraries for libandroid-support
+
+Package: libandroid-support
+Architecture: arm
+Version: 29-1
+Essential: yes
+Maintainer: @termux
+Installed-Size: 72
+Filename: pool/libandroid-support_29-1_arm.deb
+Size: 10424
+MD5sum: 8d1bd2f740a6a19df509411c703b76a7
+SHA1: 629338d30b28e80ca26768ad5f25fe2d88a94d92
+SHA256: f342c1a9e5c5891cab388b95a0437ffc18f5498dab9947dbc3d6d54adbb5cdaf
+SHA512: d4a3844ed6beebeca215ae9fe06541c26d684b6b95deb00e76a6c0785b3bf520f555eb98cfa816e5c7eae8e176d5de400153523b65bbfa7d207d8cb2eb5336d5
+Homepage: https://github.com/termux/libandroid-support
+Description: Library extending the Android C library (Bionic) for additional multibyte, locale and math support
+
+Package: libandroid-utimes-static
+Architecture: arm
+Version: 0.4
+Maintainer: @termux
+Installed-Size: 32
+Depends: libandroid-utimes (= 0.4)
+Filename: pool/libandroid-utimes-static_0.4_arm.deb
+Size: 1672
+MD5sum: f5861bd686528fc047cea907f57493ad
+SHA1: ca5107e1ce6244dce0c4179f6479446db83e0fd8
+SHA256: 7afd87462b861f6178fcf12cd39997575e4b166e2ed002acfaa87a87b1d5f412
+SHA512: 49da84e5488a7af7e72ce0f0efa1934a7fb19249dd89b159fb9499f293810086514421144d7e816f09b0929e73e2a3695e06a61cb784264fb16ff13722bf79c8
+Homepage: https://github.com/termux/libandroid-utimes
+Description: Static libraries for libandroid-utimes
+
+Package: libandroid-utimes
+Architecture: arm
+Version: 0.4
+Maintainer: @termux
+Installed-Size: 48
+Filename: pool/libandroid-utimes_0.4_arm.deb
+Size: 3020
+MD5sum: 7bb3df95a691a91b549d00d0d586a9a6
+SHA1: 024d23d49a4ef4891ca1a1ebc09ac33a01767c1b
+SHA256: aece8d6132fb4feaa4f0641322dfe67f62bcb1b8af3e67d02dbd4ceb0b7013b7
+SHA512: da8da09281d3bd27754956cfa219afcf03805bd57fa4e883d4f80047127e9f9e4a3c487673403494e00ed083c021631760c45927d97141a35c25003abdcb461f
+Homepage: https://github.com/termux/libandroid-utimes
+Description: futimes, futimesat and lutimes from bionic
+
+Package: libassuan-static
+Architecture: arm
+Version: 3.0.2-1
+Maintainer: @termux
+Installed-Size: 128
+Depends: libassuan (= 3.0.2-1)
+Filename: pool/libassuan-static_3.0.2-1_arm.deb
+Size: 30388
+MD5sum: f8f344736016c884c3e9aa5df04ad217
+SHA1: 64062d56717b8550fad9d3070026c5daaddf3541
+SHA256: 033a38304191e3743e6551c85731c5d76f48691f07617044333294b68def1606
+SHA512: 65b0c44ec679a65de5c9c54c74be9c79df96d9a931797b24f02e84698bb1999187571e7c3b1550a68a67d648a25d4c17d027488581ba1f5962088d276d435e99
+Homepage: https://www.gnupg.org/related_software/libassuan/
+Description: Static libraries for libassuan
+
+Package: libassuan
+Architecture: arm
+Version: 3.0.2-1
+Maintainer: @termux
+Installed-Size: 308
+Depends: libgpg-error
+Breaks: gnupg (<< 2.4.5-3), gpgv (<< 2.4.5-3), gpgme (<< 1.23.2-3), pinentry (<< 1.3.1-1), pinentry-gtk (<< 1.3.1), profanity (<< 0.14.0-3)
+Replaces: libassuan-dev
+Filename: pool/libassuan_3.0.2-1_arm.deb
+Size: 70676
+MD5sum: 34f3c42291a655e2077d94720922d234
+SHA1: c41010321e913dcb6cf5c747f41cb4bc00c5f8b8
+SHA256: 01130f3bd730bca932dc39645fe4712df3823f8a4c9d4bd1e21739d3f404539e
+SHA512: c6bca22977dd97185a5829a60a4752d2bc267d2838bddbea8402a2c022038001b31dd5c3f3dcd88157534f44cd0a96915ba0be56053e9f7c5f5c27f32a59633e
+Homepage: https://www.gnupg.org/related_software/libassuan/
+Description: Library implementing the Assuan IPC protocol used between most newer GnuPG components
+
+Package: libblkid
+Architecture: arm
+Version: 2.42.4
+Maintainer: @termux
+Installed-Size: 300
+Depends: libandroid-posix-semaphore
+Breaks: util-linux (<< 2.38.1-1)
+Replaces: util-linux (<< 2.38.1-1)
+Filename: pool/libblkid_2.42.4_arm.deb
+Size: 122012
+MD5sum: 7d3011dd85e29c58f4b585b0ee7a2589
+SHA1: ecb1e2d0b9d4b8ab5b0c1c4fff07a671dea55204
+SHA256: 30f85354c3ab8922a799020087b4a7342c8f2a3753217b8044c60f77d637dbfa
+SHA512: 3ba9ec8c1d2847e9266e2ad9a819c52e049fffcedf2b91e5986154554c9391b59480c0427b5d748476c6744ee3a24d3fb3d5aeb42411631f0c0d04f2c1c3ed38
+Homepage: https://en.wikipedia.org/wiki/Util-linux
+Description: Block device identification library
+
+Package: libbz2
+Architecture: arm
+Version: 1.0.8-8
+Essential: yes
+Maintainer: @termux
+Installed-Size: 96
+Breaks: libbz2-dev
+Replaces: libbz2-dev
+Filename: pool/libbz2_1.0.8-8_arm.deb
+Size: 24136
+MD5sum: d2e6247c9da329fca31f9ec1c4504cb2
+SHA1: afc330e5fc7bba6b0673cafc4ff13a329c9af553
+SHA256: 9be1437d306fadef48c77d053a0e0336af64434150293705d05a8ded2e0d2be5
+SHA512: 43e9f58579fe5c4a55f3d7b9d602d068fc653265778db4b5784be7c8b3312b197781d3624f7c4bf0ab56a11308b73279dc228e2fb9bb2aaf43b0b6186087f102
+Homepage: http://www.bzip.org/
+Description: BZ2 format compression library
+
+Package: libc++
+Architecture: arm
+Version: 30
+Essential: yes
+Maintainer: @termux
+Installed-Size: 1012
+Filename: pool/libc++_30_arm.deb
+Size: 329000
+MD5sum: 7c5de111e8ba37678a5c9b2819237c67
+SHA1: 7e10cb8caffe89b77505d529d200b6badf83beeb
+SHA256: 476c5fae5441b41e1c252017a592fb24d2e6464c9722a4233d40d3827a927665
+SHA512: 2e390e7780a94cd69dc746fa96f451e02257166b425501c79e0e178619e670be4197fef686b53824934725ba1ce41ed7149274bae02c8865596bb19479be24e8
+Homepage: https://libcxx.llvm.org/
+Description: C++ Standard Library
+
+Package: libcap-ng-static
+Architecture: arm
+Version: 2:1.0
+Maintainer: @termux
+Installed-Size: 60
+Depends: libcap-ng (= 2:1.0)
+Filename: pool/libcap-ng-static_2:1.0_arm.deb
+Size: 9488
+MD5sum: e95e066ba1f7d86c4ca33a5984e92984
+SHA1: 55d3debbf611f1d6552b2b4f291f8a4ba1be8eda
+SHA256: 07c62fae046141591544264fdb8706193eb40a3649a30fd2d8b1d5c55b464516
+SHA512: 192841ba748638deeace0aec36414827c32e5cde8b1b3b53dad6b95b25f4b0d2a8a4ac4c72b9b67b101a02af9891501468696c709428b98b622c94827d57c492
+Homepage: https://people.redhat.com/sgrubb/libcap-ng/
+Description: Static libraries for libcap-ng
+
+Package: libcap-ng
+Architecture: arm
+Version: 2:1.0
+Maintainer: @termux
+Installed-Size: 296
+Filename: pool/libcap-ng_2:1.0_arm.deb
+Size: 59276
+MD5sum: f14ef4e379d6c9ae4ab0f8de419a4ea9
+SHA1: 64b705b9bcf94662cb657b16c3773be828cf6238
+SHA256: ff7c2ab6422dc26edcd96ca54d69aab08ece99782a1d093f72af765b5f215135
+SHA512: 1d9ed31394316dad6738b855c6d40055230ace10a393b5fc289835baf493fa69acefdf57d7f87f91e5869e78c2e94463fa14dcb809ab5de0bb80374f80828fa2
+Homepage: https://people.redhat.com/sgrubb/libcap-ng/
+Description: Library making programming with POSIX capabilities easier than traditional libcap
+
+Package: libcrypt
+Architecture: arm
+Version: 0.2-7
+Maintainer: @termux
+Installed-Size: 68
+Pre-Depends: openssl (>= 1:4.1.1)
+Depends: openssl (>= 1:4.1.1)
+Breaks: libcrypt-dev
+Replaces: libcrypt-dev
+Filename: pool/libcrypt_0.2-7_arm.deb
+Size: 8316
+MD5sum: 754ffc9a69de71fbcd5ba0fc747b3d92
+SHA1: 1007febe54dec641f5efa853ff43dd6236b2e66b
+SHA256: a829bc14f0e4fd4285f188af7886d3cf54434bb98977df20a7e1bfc8e443173f
+SHA512: 977fdc82007da237f0c874b31bf54b19974a54785de7840b9e5f354d0aab3e7cefe5f3daa2d65a0d33ef1571ca1ed503fdd4b966568ddcd4ce3c4ca509b6dd9d
+Homepage: http://michael.dipperstein.com/crypt/
+Description: A crypt(3) implementation
+
+Package: libcurl-static
+Architecture: arm
+Version: 8.24.0-1
+Maintainer: @termux
+Installed-Size: 1404
+Depends: libcurl (= 8.24.0-1)
+Filename: pool/libcurl-static_8.24.0-1_arm.deb
+Size: 455232
+MD5sum: cd59e650dc9a5bdf9889b7c707b0dae1
+SHA1: 07cb58351d9bf5359ce94d721871f9ba607f0c30
+SHA256: a88b6129eb3061ec4f5a92e0fa0cd50c9fb08b994ccf02d9f8cec7e5d4d3e44a
+SHA512: 68b5e12cb6515790e742372fa33aed79b11a6310c61a2a58453553712554f972c3990a0b13099a0aeeabf09602a8fca16643e561c11806e004de15b6a5a5d392
+Homepage: https://curl.se/
+Description: Static libraries for libcurl
+
+Package: libcurl
+Architecture: arm
+Version: 8.24.0-1
+Essential: yes
+Maintainer: @termux
+Installed-Size: 3256
+Pre-Depends: openssl (>= 1:4.1.1)
+Depends: libnghttp2, libnghttp3, libngtcp2 (>= 1.26.0-1), libssh2, openssl (>= 1:4.1.1), zlib, zstd
+Conflicts: apt (<< 1.4.8-8)
+Breaks: libcurl-dev
+Replaces: libcurl-dev
+Filename: pool/libcurl_8.24.0-1_arm.deb
+Size: 1054080
+MD5sum: a75c3c46a3b1a8ef294542f0852814d1
+SHA1: 08ce9866572e7eee83d34323bbd0a42429775e2f
+SHA256: f927a1a0b5c4be2cc817f2cd0f80b3fd9c88cc586267ebf0281bd951ea4a53f5
+SHA512: fb2ead3117800defc35c80d7a69df5e6e5c4997b09f713d9a1d90410e798a75baf502fc50bcdb51dad95153d0d6be14cb0e1bcef43b314acf11cca662a6d56ba
+Homepage: https://curl.se/
+Description: Easy-to-use client-side URL transfer library
+
+Package: libdb-static
+Architecture: arm
+Version: 18.1.40-6
+Maintainer: @termux
+Installed-Size: 5860
+Depends: libdb (= 18.1.40-6)
+Filename: pool/libdb-static_18.1.40-6_arm.deb
+Size: 445628
+MD5sum: 8797ac96657e736341d3ed58c7ca4549
+SHA1: 29248cad0765f5c6fd97b724f31f766528ab8842
+SHA256: d2c6a2c98517ec9c9c2a670907b8c150e9e27e9fd7074131c6d51409d9f4d758
+SHA512: 37e68fde2347c13c308b600a497cc52b6556bd0c7eeb4a6d3b9761081eac3bab2ab66285b871ae07e4d5389e7a96801224b664a6342b5847534b72a19e3f5b8f
+Homepage: https://www.oracle.com/database/berkeley-db
+Description: Static libraries for libdb
+
+Package: libdb
+Architecture: arm
+Version: 18.1.40-6
+Maintainer: @termux
+Installed-Size: 1612
+Depends: libc++
+Breaks: libdb-dev
+Replaces: libdb-dev
+Filename: pool/libdb_18.1.40-6_arm.deb
+Size: 449304
+MD5sum: 367f3a65165fe65612eb6cea643e6088
+SHA1: f88ebd740eb0fec5890be94463fa98090c4428a0
+SHA256: 92cad1ec9431295fe55d9814d5e9c1e755d4da72eaf73cb77886126e11c2e2dd
+SHA512: 8a768357daf5d26e20cdd9c5c445ebe672b345a134732ad338383ddc3de6168fea175dfd3534d5050fc93e90c5dcbba4a8875ca56786f0699113bcdd1825943c
+Homepage: https://www.oracle.com/database/berkeley-db
+Description: The Berkeley DB embedded database system (library)
+
+Package: libevent
+Architecture: arm
+Version: 2.1.13
+Maintainer: @termux
+Installed-Size: 944
+Breaks: libevent-dev
+Replaces: libevent-dev
+Filename: pool/libevent_2.1.13_arm.deb
+Size: 190116
+MD5sum: ed8c3755ba681d8a40a14c3240599968
+SHA1: 35ea24171fb1129bd09e595564414ef6b23dc89d
+SHA256: f682091760974f8c1b243eb8942624bb2b688205e307f60343389786d09b827c
+SHA512: 7d4cb41d002ad5762fa354c8cbb9bd5842374f57c3128c4fbf659085c0dbd096f4b40e599984800ea12002cceaafd478d6c594cb26e128d2e75f7b9a8ffb6837
+Homepage: https://libevent.org/
+Description: Library that provides asynchronous event notification
+
+Package: libexpat-static
+Architecture: arm
+Version: 2.11.0
+Maintainer: @termux
+Installed-Size: 180
+Depends: libexpat (= 2.11.0)
+Filename: pool/libexpat-static_2.11.0_arm.deb
+Size: 57484
+MD5sum: 42ce2141d7065e8425c6864da3bcebec
+SHA1: 9e298859471a9c56ce877836652914b0cbeb3937
+SHA256: 37b2e1355d4f5e3b382b77c662932607f788498601cb854292acdb90002ece38
+SHA512: 729d18e44f6665e4f41b697a184d869ecc4e08e62b3c48f754ba532e52cede1d4d4c0c2f6b4e2e19ae691767360052765005926e4d973737022a24f074386774
+Homepage: https://libexpat.github.io/
+Description: Static libraries for libexpat
+
+Package: libexpat
+Architecture: arm
+Version: 2.11.0
+Maintainer: @termux
+Installed-Size: 392
+Breaks: libexpat-dev
+Replaces: libexpat-dev
+Filename: pool/libexpat_2.11.0_arm.deb
+Size: 99732
+MD5sum: bc111a41f98a7b74d1d5a845f45722cc
+SHA1: c2e932e5beab51c5e821c80d4f98803f7530464d
+SHA256: c88cb20323eadfce35813999a7836ddfa593567d50f6f0812040daccfc64ed08
+SHA512: fdcb756f63427dfa3b7509c5bbb44825f68d6675f0662ef1504c931cd970a8bdaedbb4b3dd9d320bbf4ae126dc93e3269ad7792b3032bd62cd56a32726be955b
+Homepage: https://libexpat.github.io/
+Description: XML parsing C library
+
+Package: libfdisk
+Architecture: arm
+Version: 2.42.4
+Maintainer: @termux
+Installed-Size: 384
+Depends: libblkid, libuuid
+Filename: pool/libfdisk_2.42.4_arm.deb
+Size: 155744
+MD5sum: 3eee8ff549df3c31edcbcb0b3227b1fd
+SHA1: 955c1e45ee443148b9ba41f1a7de252c8b7bd163
+SHA256: c833433eb79bea3750469369ee6c35a9d5ed18cf559b6ea89805f68c64ba29bb
+SHA512: e01ec825766bf37bfdfe132ebb2b9eaeeb0478b19391a5ced8b82b2f4562d0a75abe681319072f7c3f29ec340a62625f03493fab74b5e4818ce8e642e892ee01
+Homepage: https://en.wikipedia.org/wiki/Util-linux
+Description: Library for manipulating disk partition tables
+
+Package: libffi-static
+Architecture: arm
+Version: 3.8.3
+Maintainer: @termux
+Installed-Size: 84
+Depends: libffi (= 3.8.3)
+Filename: pool/libffi-static_3.8.3_arm.deb
+Size: 17148
+MD5sum: 85d78d7d0dbdea682b6a908ed1963f30
+SHA1: 385061ead5048d6286d64369f59bac6383b61295
+SHA256: 9e4b4c43dee71ad9016518776305c68dd6e4d7622a9837813dc35b52efb86517
+SHA512: 3d974cc7ce2ada4cf57ec801ae00c4ba105814cc4fe20ca089e1f70dfd0c50a1bbbfb796126fb553b29c1c9562ef75f283d268e5a78f632daf71557bda7e7cf8
+Homepage: https://sourceware.org/libffi/
+Description: Static libraries for libffi
+
+Package: libffi
+Architecture: arm
+Version: 3.8.3
+Maintainer: @termux
+Installed-Size: 192
+Breaks: libffi-dev
+Replaces: libffi-dev
+Filename: pool/libffi_3.8.3_arm.deb
+Size: 34980
+MD5sum: 1d36de9489ca673d034d4b73d5322692
+SHA1: 99e2ac9f1911cf1d3c97f8c0a4f8557e63e9ee8e
+SHA256: 4838bdf7b689a4fe0cbcf1ac067a0ad58b90afa544fd2fe9d9108835bf86e021
+SHA512: 21b1c1b1bfd430fe2d83eeaf2d454dbb7eff48905f94a0028df012a2b44abbd29d3aa3e626a0988ec56834d8512d96449f222e91a39cb3e1ebb3df6766ab4658
+Homepage: https://sourceware.org/libffi/
+Description: Library providing a portable, high level programming interface to various calling conventions
+
+Package: libgcrypt-static
+Architecture: arm
+Version: 1.12.5
+Maintainer: @termux
+Installed-Size: 1300
+Depends: libgcrypt (= 1.12.5)
+Filename: pool/libgcrypt-static_1.12.5_arm.deb
+Size: 445852
+MD5sum: 9191f49761b0d4ec1185e1cd656acae7
+SHA1: b7671356ae86dafc663cbebc78cdccd831f80b03
+SHA256: 8392c8c8734761bfdc21e3a8ffbc0b622d059aeb488895fea6efc892d232be36
+SHA512: cf555f0bd173169a2e138203d21889f57cd6e79db47aebc0c9acb963838e46bd73a323d89e18b26befed6767a7c5cb2a683a837e67a7ac3b0826c4beb895e8d5
+Homepage: https://www.gnu.org/software/libgcrypt/
+Description: Static libraries for libgcrypt
+
+Package: libgcrypt
+Architecture: arm
+Version: 1.12.5
+Maintainer: @termux
+Installed-Size: 1424
+Depends: libgpg-error
+Breaks: libgcrypt-dev
+Replaces: libgcrypt-dev
+Filename: pool/libgcrypt_1.12.5_arm.deb
+Size: 479660
+MD5sum: fb301ba99fb24d16565153bc2a86824c
+SHA1: 8db444356ca9b6dacc7711de61419b1e2cdd973e
+SHA256: fb78dda095de4a13e0cc292fc4f83b75bc3e270312e62282de4023ed30c65049
+SHA512: a23f92d316c605f31bb8af0ab9fdcdc32bb3a4838f973adea418e4eb43693c5de5ab976e05976f320f8dcb0c0b76633a633843537ec902f097469293f1991593
+Homepage: https://www.gnu.org/software/libgcrypt/
+Description: General purpose cryptographic library based on the code from GnuPG
+
+Package: libgmp-static
+Architecture: arm
+Version: 6.3.0-2
+Maintainer: @termux
+Installed-Size: 948
+Depends: libgmp (= 6.3.0-2)
+Filename: pool/libgmp-static_6.3.0-2_arm.deb
+Size: 202980
+MD5sum: 2b92d1ed3ee98fbbfe6537426cac686f
+SHA1: 5f48d2048657957dfe252116cea00221664e1c15
+SHA256: 6e951e99e0372d26b4cf54f9a8141ca600297a623319657f25320280a14a4329
+SHA512: 9b7e62f9c3e2479c9f5e0f92efee65ff19c04cbe831a9ce064cda02139852736f134caa7a751334380ab62b8d3893dac9f0e5af8d1c5a952c396694a2fc7a02c
+Homepage: https://gmplib.org/
+Description: Static libraries for libgmp
+
+Package: libgmp
+Architecture: arm
+Version: 6.3.0-2
+Maintainer: @termux
+Installed-Size: 1084
+Depends: libc++
+Breaks: libgmp-dev
+Replaces: libgmp-dev
+Filename: pool/libgmp_6.3.0-2_arm.deb
+Size: 299684
+MD5sum: 1b586f2386546d9751a2780f53526ff0
+SHA1: 09f899a3c08d0bbbd43cc9f0cc60772967692d88
+SHA256: 4671f893053aa73b62f959f47ed0342b43739ad1d2ccb30662faf08e00640ba7
+SHA512: ff30a2ab16e437a41c0232b329286a2861c74debcef284bf54a8a3d8876e85564ed9c6c3b948a3f74a5867b2146d6722da114e5c99c141d937a9d5fc5d2f30df
+Homepage: https://gmplib.org/
+Description: Library for arbitrary precision arithmetic
+
+Package: libgnutls-static
+Architecture: arm
+Version: 3.8.14
+Maintainer: @termux
+Installed-Size: 3016
+Depends: libgnutls (= 3.8.14)
+Filename: pool/libgnutls-static_3.8.14_arm.deb
+Size: 817792
+MD5sum: fa75ada92f2bc2ba330be08a997992df
+SHA1: 6f130d6e1ec92701537c892c1903b59b59c70028
+SHA256: b864ef3f9f5008965765bfdec5f3a7cf34533c9419228dc1b9d9e57172e92d65
+SHA512: 17be413d84651810488e3f0b023d1ab0406e8f8e275cfd0720fe619e7e07d32d170f10cac5538949b4e2d940f32cbf0ecff445358bf0567d4709e5d0a71d380a
+Homepage: https://www.gnutls.org/
+Description: Static libraries for libgnutls
+
+Package: libgnutls
+Architecture: arm
+Version: 3.8.14
+Maintainer: @termux
+Installed-Size: 2136
+Depends: libc++, libgmp, libnettle, ca-certificates, libidn2, libtasn1, libunbound, libunistring, p11-kit, zlib
+Breaks: libgnutls-dev
+Replaces: libgnutls-dev
+Filename: pool/libgnutls_3.8.14_arm.deb
+Size: 744348
+MD5sum: 3cab3d6d29ad6d5e5a68cd323d53157b
+SHA1: aa171be179918b050933f66e1c39e77285f608dc
+SHA256: e188c672a745c11564bb44182346fa51d44b675a407253599d5b2473fa30fef2
+SHA512: 782dc054196e1018e0de4c2ff2afb4075f947951cb8ffc606d7cd79627998755433d06491436ee1e2a15919e59cb523195a221faa85d09f9a529386ca3e38887
+Homepage: https://www.gnutls.org/
+Description: Secure communications library implementing the SSL, TLS and DTLS protocols and technologies around them
+
+Package: libgpg-error-static
+Architecture: arm
+Version: 1.61
+Maintainer: @termux
+Installed-Size: 204
+Depends: libgpg-error (= 1.61)
+Filename: pool/libgpg-error-static_1.61_arm.deb
+Size: 59076
+MD5sum: a95e3ca971d414c91ac2d686259d1fe7
+SHA1: 46369b13962f68d2d147fdf8228713ad7509da80
+SHA256: 4134eb7c76d02ead1d41f315bca901ee2e2d4dba8c940d12cd9c3eaf3f653596
+SHA512: 8437a971d77953a349821ded4990b3e1ff7e2a8abb529c0f7a8e80f64854f578ae94594f094986a59a365f08f1683b0437f9159ab3592c6263fb6c02903d847f
+Homepage: https://www.gnupg.org/related_software/libgpg-error/
+Description: Static libraries for libgpg-error
+
+Package: libgpg-error
+Architecture: arm
+Version: 1.61
+Maintainer: @termux
+Installed-Size: 536
+Breaks: libgpg-error-dev
+Replaces: libgpg-error-dev
+Filename: pool/libgpg-error_1.61_arm.deb
+Size: 112796
+MD5sum: ef6eba612d3c2fe3e88b21639c963e58
+SHA1: 0b90ae3b3f1a8029abe872508882541beb4f45bd
+SHA256: 25e3983d9533618f599c93966346f16e7b4832d3705d52051dcca19fae409dcf
+SHA512: 29b68b348bd9ce1735eb3512b5715be72ab34bbe8f36d3be2fd4d359e473a53c3f17507dd2634dc0fe3b5e276f37886b978b1fa7730b7c9dc7b506adbe062b17
+Homepage: https://www.gnupg.org/related_software/libgpg-error/
+Description: Small library that defines common error values for all GnuPG components
+
+Package: libiconv-static
+Architecture: arm
+Version: 1.19.1
+Maintainer: @termux
+Installed-Size: 1128
+Depends: libiconv (= 1.19.1)
+Filename: pool/libiconv-static_1.19.1_arm.deb
+Size: 550136
+MD5sum: 89a4f150803ab27763450c8792826285
+SHA1: c9864153014bf36895a5f07f131d1162a1223ab7
+SHA256: c23195e6ad809ed9b04b0627e620d672b77da3dcdf275af4522029bcb79dd8cf
+SHA512: b2cb74c7de33c8f8bf4759500d8a0c80d6c5df34d0c38fddb3d0c90788d6363978ac8d16a7ac5bd299290a32e2891ba05731f4685f261b6b6e4884c861626153
+Homepage: https://www.gnu.org/software/libiconv/
+Description: Static libraries for libiconv
+
+Package: libiconv
+Architecture: arm
+Version: 1.19.1
+Maintainer: @termux
+Installed-Size: 1172
+Breaks: libandroid-support (<= 24), libiconv-dev, libandroid-support-dev
+Replaces: libandroid-support (<= 24), libiconv-dev, libandroid-support-dev
+Filename: pool/libiconv_1.19.1_arm.deb
+Size: 557176
+MD5sum: e0c3a2450da3e00d4a94892692ac8782
+SHA1: 3fd89eb141bed5767f3ab387306f74a5c6a0cf0a
+SHA256: ac1121fc6bcfa16d7dbd37731be8274ff0a6ff80234e1b358d981102e57ae47d
+SHA512: 3bc0ee5af0c8867b479cdf1051ca7a5522be8796f5cef0d742d4a283df758f2f26969855569ef49920d9c59de7b83bd8c9003e20590eb75a44e771c6a9fdafd8
+Homepage: https://www.gnu.org/software/libiconv/
+Description: An implementation of iconv()
+
+Package: libidn2-static
+Architecture: arm
+Version: 2.3.8-1
+Maintainer: @termux
+Installed-Size: 260
+Depends: libidn2 (= 2.3.8-1)
+Filename: pool/libidn2-static_2.3.8-1_arm.deb
+Size: 70404
+MD5sum: c3c7fe2c0ef19482eb3533c31e20d7c4
+SHA1: dfeb589f2cbfd436645197d61519fce43e3cbeaa
+SHA256: 4470444c51f97b6e07da24194b0b790a1a9b853c063a375c844d49f7ef572318
+SHA512: 6957a301a9c5a6254d100618309aff7e04e929cf6b16a6730fa5e9f1a50e6bba7168c7c853ed7c60c98df42e5f4c30fb35b9d9e46a82f05040610557395c13b1
+Homepage: https://www.gnu.org/software/libidn/#libidn2
+Description: Static libraries for libidn2
+
+Package: libidn2
+Architecture: arm
+Version: 2.3.8-1
+Maintainer: @termux
+Installed-Size: 404
+Depends: libandroid-support, libiconv, libunistring
+Breaks: libidn2-dev
+Replaces: libidn2-dev
+Filename: pool/libidn2_2.3.8-1_arm.deb
+Size: 101872
+MD5sum: 18d7c30e293a019282f2a09b557cbb97
+SHA1: 4ddb00aa55ee1f71b2df489269563a25818ec3d6
+SHA256: 33782ff6365626b52fbe5290c2594923916b4cd81d09e79200215377817616aa
+SHA512: 574a2cbcd65fa44c4cc7f4e4297daf5c25eb6c2203cea79fefac038deb9e2c61bc469b6bff246db8e173d3f733b885db5ee7c11f77ed5c889fd3f11d806de65f
+Homepage: https://www.gnu.org/software/libidn/#libidn2
+Description: Free software implementation of IDNA2008, Punycode and TR46
+
+Package: libksba-static
+Architecture: arm
+Version: 1.9.2
+Maintainer: @termux
+Installed-Size: 320
+Depends: libksba (= 1.9.2)
+Filename: pool/libksba-static_1.9.2_arm.deb
+Size: 97428
+MD5sum: f55d42901d8eb0d25f37207a52cdcfa4
+SHA1: b9bf7150815cbbff358f64856aaa45df509a5cee
+SHA256: 9d4c0a0f9632b28eb72fb2b2d28102252ad5ad4f9e4ed7b862a7e555edafc252
+SHA512: 89f6d7660bf156900288a8e40717c8ac12085b49b04185a18ca9ad5c200631da4d22da7a86361513a68800dcba3d6a963bca1cd2819c334c5d8766ce080a1632
+Homepage: https://gnupg.org/related_software/libksba/
+Description: Static libraries for libksba
+
+Package: libksba
+Architecture: arm
+Version: 1.9.2
+Maintainer: @termux
+Installed-Size: 360
+Depends: libgpg-error
+Breaks: libksba-dev
+Replaces: libksba-dev
+Filename: pool/libksba_1.9.2_arm.deb
+Size: 109028
+MD5sum: 44d999c4a818a542cf4a5ba0a78f28dc
+SHA1: d9cf0e68ea1845093bf2d84bf44fecbe83b9a02f
+SHA256: 4d697bb5d820d369bf434aee8d1cf59cc40c2c4377034c7ba37a13269eaea1b7
+SHA512: b5407cbe7ad73413ab6a1575be1a45f0c93a20e4b17672d005216a91b1fd082d669df39229f5a19a90d471190e16275e9a4b148a5e3a8ee89b8158304c8e28f4
+Homepage: https://gnupg.org/related_software/libksba/
+Description: Library for using X.509 certificates and CMS (Cryptographic Message Syntax) easily accessible
+
+Package: liblz4
+Architecture: arm
+Version: 1.12.0
+Maintainer: @termux
+Installed-Size: 344
+Breaks: liblz4-dev
+Replaces: liblz4-dev
+Filename: pool/liblz4_1.12.0_arm.deb
+Size: 108424
+MD5sum: 97dc2d6da56520f7548be59681e7d618
+SHA1: ddfe639094ef60d3389bfffb32955bcda161740c
+SHA256: b7c879e25f840b9383c02bdc00f10aef6c3514d5889bc6618634964d4042e0bd
+SHA512: 9dfeaa2d46de44703455b51866bd60241879b1b3ff2a2e7eac785207925926be1ec3b2a2350a01acdad585fbb08d520c808fa5049abdde127811c298540307c8
+Homepage: https://lz4.github.io/lz4/
+Description: Fast LZ compression algorithm library
+
+Package: liblzma-static
+Architecture: arm
+Version: 5.8.5
+Maintainer: @termux
+Installed-Size: 276
+Depends: liblzma (= 5.8.5)
+Filename: pool/liblzma-static_5.8.5_arm.deb
+Size: 87720
+MD5sum: 2fa72ce3fd5aaa5763f054bc97272306
+SHA1: 8d5f7fa33c2fc6fb9caf4569922649f3a2e7ecde
+SHA256: 519bc7bd6f8d913fce99eab189b697dd096690ed4ea10d26fd51a06ee683e1af
+SHA512: 62cd94ebee99d90e54cd36c0dbde90f9ae7c756548480b2e3fdd48e9038363ac28b3d3343ae14969daf4f17300e1927b055d46112b318f460ddaea561da06d97
+Homepage: https://tukaani.org/xz/
+Description: Static libraries for liblzma
+
+Package: liblzma
+Architecture: arm
+Version: 5.8.5
+Essential: yes
+Maintainer: @termux
+Installed-Size: 844
+Breaks: liblzma-dev
+Replaces: liblzma-dev
+Filename: pool/liblzma_5.8.5_arm.deb
+Size: 195332
+MD5sum: 68666661342aa0983e8ea5691c05a43b
+SHA1: 083980f696c79fbd462694121ddb531007c39f28
+SHA256: f0e19be8cd0bdfa707023a79254f592c54a842736e22401d1a4bdc0cb8c7fbec
+SHA512: 15bd002207e1378769037686e7f35850bd1bea4a9939f9f0cde93cc1567e1d271d54f3658df06042f87b5e3f3b925100debc6679c5fea2c295243dc4e950f872
+Homepage: https://tukaani.org/xz/
+Description: XZ-format compression library
+
+Package: libmagic-static
+Architecture: arm
+Version: 5.48-3
+Maintainer: @termux
+Installed-Size: 200
+Depends: libmagic (= 5.48-3)
+Filename: pool/libmagic-static_5.48-3_arm.deb
+Size: 66400
+MD5sum: 70ea0ec520291072029fd2833aa53920
+SHA1: aa1d016a47f8ba86daf3394f2a9af5981ded4607
+SHA256: 08e0310d13631dcc3ba496ff9dc1ce6629957a4b1e8322c0effb6d15894eea99
+SHA512: 71c9472d49dd38e47e14e8153202db17afac165095056d0228e6474bfa1db48151f8048e0b1dbddfde1990a16bfb5290462bf8a692c8e70f9d1b70dbae6be9b8
+Homepage: https://darwinsys.com/file/
+Description: Static libraries for libmagic
+
+Package: libmagic
+Architecture: arm
+Version: 5.48-3
+Maintainer: @termux
+Installed-Size: 10740
+Depends: zlib
+Breaks: file (<< 5.48-2)
+Replaces: file (<< 5.48-2)
+Filename: pool/libmagic_5.48-3_arm.deb
+Size: 393132
+MD5sum: b529e1c466a39cc371ec5d14c22fc7c9
+SHA1: 859fda6f4fec0f8683a67b25f83ef6debcfd3051
+SHA256: faf914e96e9ba58fd10ab12dd181bbb616d792a23c2f154d68a814c410bab271
+SHA512: 8f908ed41f80c72f8c348e18062b5e50f9ec57fd0c4c42134c8a6dd59977b22ca6fd9ae678a81f57472510ed483501bbb4cd77098798751e57f4b09219b61990
+Homepage: https://darwinsys.com/file/
+Description: File type identification library
+
+Package: libmd-static
+Architecture: arm
+Version: 1.3.0
+Maintainer: @termux
+Installed-Size: 104
+Depends: libmd (= 1.3.0)
+Filename: pool/libmd-static_1.3.0_arm.deb
+Size: 21768
+MD5sum: fcbd8b1dd64bd5dcf853c1130ffbe96d
+SHA1: 330436339423b77e7bfea958cacc6e40335d4549
+SHA256: 5b7bb9f0079daa57ca4cc27a029110050c8991f802e8836dec707655c792b0c2
+SHA512: 65944608425993a3c48a15ecf33d3d0f426b3fe45b9578585b9b465a5eeca184103965a48074008f594f3f48b3cce628d81c561561a8e2b1c4c17f51d6e3eca4
+Homepage: https://www.hadrons.org/software/libmd/
+Description: Static libraries for libmd
+
+Package: libmd
+Architecture: arm
+Version: 1.3.0
+Maintainer: @termux
+Installed-Size: 208
+Filename: pool/libmd_1.3.0_arm.deb
+Size: 49744
+MD5sum: ff253bab4e6a3508283a71848740012b
+SHA1: 85481d5464aea0b79849e6b3b08b05c45250d037
+SHA256: 0fb816590c36ba3b82a3aea67836657572ae47ef1e274d58900c15f3f561eaac
+SHA512: bab15560e2675637855f28d98943429ffaf132dafd0c8357cc187a2caa5ddcf04df119de76db73f7f0238c6649745a1df183cf2685f2470e8e551530dd578797
+Homepage: https://www.hadrons.org/software/libmd/
+Description: Message Digest functions from BSD systems
+
+Package: libmount
+Architecture: arm
+Version: 2.42.4
+Maintainer: @termux
+Installed-Size: 376
+Depends: libblkid, libsmartcols
+Filename: pool/libmount_2.42.4_arm.deb
+Size: 151748
+MD5sum: b15666faf33cea028d18fdb7a2e9a528
+SHA1: e5ec8f361ea17ddac5f9841dcbce9a4235e72cdf
+SHA256: 04cfd47806e35aa90de393e6bc17929bfc80ea2c1d85b6143c94d19b731e3b6f
+SHA512: b0455db3dc0f317af6b86d3eed4840f921d4d954e2ac6999931c3abb5681f1de49481c168e50b4f606e6d32d925618ee643101794188acccee8cc455a790681f
+Homepage: https://en.wikipedia.org/wiki/Util-linux
+Description: Library for (un)mounting filesystems
+
+Package: libmpfr-static
+Architecture: arm
+Version: 4.2.2
+Maintainer: @termux
+Installed-Size: 744
+Depends: libmpfr (= 4.2.2)
+Filename: pool/libmpfr-static_4.2.2_arm.deb
+Size: 193792
+MD5sum: 8c877917c1ddf7d7945266f161cdbcef
+SHA1: 5998b7daaa7a6eb4b4ca65e072f8f25578083cf5
+SHA256: 5f6f7c7f417ae938bcb496b6f541b0500568a24e4cf2e801eeb885921b642d6a
+SHA512: fb9dcba15ebdda454cefdff84e86fa3cc17334b8b157c3d63ff2187192a580109bcd398f0e213ca312a3395ff7c41e04b51570ad1f8bd09224e77559620a14f4
+Homepage: https://www.mpfr.org/
+Description: Static libraries for libmpfr
+
+Package: libmpfr
+Architecture: arm
+Version: 4.2.2
+Maintainer: @termux
+Installed-Size: 876
+Depends: libgmp
+Breaks: libmpfr-dev
+Replaces: libmpfr-dev
+Filename: pool/libmpfr_4.2.2_arm.deb
+Size: 265260
+MD5sum: 5fe5069f87a1a124574c474fcf065aae
+SHA1: 4e777e476f5de360c259d37ff847edcfd22be50f
+SHA256: 361d07233c94416bc9b9514163c681044620283bf91371b0c3408fa4a2ab32c5
+SHA512: d46ccb16835ca64e390a0c92d442be8c894dffd1d5322abc566818d52596231bd16f25547a7bd49d0fb7ac483fbbbd7d6c6494e180e03f2b4abe8efc2074b5de
+Homepage: https://www.mpfr.org/
+Description: C library for multiple-precision floating-point computations with correct rounding
+
+Package: libnettle-static
+Architecture: arm
+Version: 4.0+really3.10.2
+Maintainer: @termux
+Installed-Size: 2624
+Depends: libnettle (= 4.0+really3.10.2)
+Filename: pool/libnettle-static_4.0+really3.10.2_arm.deb
+Size: 621912
+MD5sum: b5235e1c7b5fb51f313c8397be3cf31e
+SHA1: 31f50eae9bc8adb57ea2f3b73139c54eefd852fa
+SHA256: b2deed355e312edf04cfc8bee5bab3f3044061499b09714fe3e4c3813f6c1759
+SHA512: 01f8435af9670026acbaa00693f8114f855cbee2b283ef7b361399e88bfa8294bfc2d018dd86a23b705dcfb61e21f2d7ea38ac56d095b2bc17a55d4853bf2344
+Homepage: https://www.lysator.liu.se/~nisse/nettle/
+Description: Static libraries for libnettle
+
+Package: libnettle
+Architecture: arm
+Version: 4.0+really3.10.2
+Maintainer: @termux
+Installed-Size: 1320
+Depends: libgmp
+Breaks: libnettle-dev
+Replaces: libnettle-dev
+Filename: pool/libnettle_4.0+really3.10.2_arm.deb
+Size: 399340
+MD5sum: 5cd143ac6e403901923b4e7ac4f0c2d5
+SHA1: a64aa915de4110ef00449627b737e407362991a7
+SHA256: 075334e0b7c4fa70ca7ad207a422607cce099b7e7bc2f911db95ffa4d0dace8f
+SHA512: 7748d2378fedfc95dd76d702e3f900094950e24123c07e1d88c1397b916fd1255e70174b0a87e48be3d590d0625b6bfa28c64219b133ffb3501541a5ce672c76
+Homepage: https://www.lysator.liu.se/~nisse/nettle/
+Description: Cryptographic library that is designed to fit easily in more or less any context
+
+Package: libnghttp2-static
+Architecture: arm
+Version: 1.72.0
+Maintainer: @termux
+Installed-Size: 240
+Depends: libnghttp2 (= 1.72.0)
+Filename: pool/libnghttp2-static_1.72.0_arm.deb
+Size: 61276
+MD5sum: f63a49c06caf3d7f795bf6f937facb50
+SHA1: c8dadf1e098f3123c312406495c77891699c051d
+SHA256: f560b698e9a7df3f445163a501210f7c5c790b43509cc32b70e810f4f3843e0d
+SHA512: 11520c7428963f68dfa2060ba3c8a95d9301479453fdc87c9ec34af3ef3258d4d2a6c703be9cbfcc04e74163e7367bca3d019a9302e5832107e326773e392087
+Homepage: https://nghttp2.org/
+Description: Static libraries for libnghttp2
+
+Package: libnghttp2
+Architecture: arm
+Version: 1.72.0
+Maintainer: @termux
+Installed-Size: 472
+Breaks: libnghttp2-dev
+Replaces: libnghttp2-dev
+Filename: pool/libnghttp2_1.72.0_arm.deb
+Size: 92428
+MD5sum: 34ad0d9785f817f128ef959f75619f7c
+SHA1: 8bd94d389a13ffc4da77b2453fbc6f7b36368747
+SHA256: ef334ea7840d470c270982583233df81ffc9184a1942f0c68ff103feb29b91f1
+SHA512: d2575acfd3f673dd90f4623f671608c97ea9107ff2859a927dcd0db9668b27486d003503f4ae930c8011d8e209a22873671b73d3a446fddc749f358a9a0471cf
+Homepage: https://nghttp2.org/
+Description: nghttp HTTP 2.0 library
+
+Package: libnghttp3-static
+Architecture: arm
+Version: 1.20.0
+Maintainer: @termux
+Installed-Size: 260
+Depends: libnghttp3 (= 1.20.0)
+Filename: pool/libnghttp3-static_1.20.0_arm.deb
+Size: 66288
+MD5sum: aa4abac29315d2ffc6f84cc7899b8685
+SHA1: 178ab1173aff525ac834bd82eb3c9c442628bd3f
+SHA256: 0d1c0cb9f04d51e648f662b3165c59e65769d8ab6dc6b9a46aad04060a1674d7
+SHA512: b327b5eddb132c07d4a2e5ea6e2b3851eb3819b3c8b29b29a2c3ab9c59b33cbfc6da36d34629b5ce2fd4f225ea64dcd7a41b330a1c61a90f578916aa3d40bf53
+Homepage: https://nghttp2.org/nghttp3/
+Description: Static libraries for libnghttp3
+
+Package: libnghttp3
+Architecture: arm
+Version: 1.20.0
+Essential: yes
+Maintainer: @termux
+Installed-Size: 316
+Filename: pool/libnghttp3_1.20.0_arm.deb
+Size: 71016
+MD5sum: 8262c82d0cda8e1dca600d7fef4495b9
+SHA1: ec79e908c5d94cd08ac4ec0ca8646292642be09c
+SHA256: cd0be2ec857e67c54a9ed4aefc940e6fcb4bef88623aacd50d6fd21e0db6ccd7
+SHA512: 7eab450f396fbd06136e0388a61336331be9df9b884958f483135e032445aac929f51f8dccede949ca984ca6c79958d62c59d86ab1548b4faa7bd81ee294974e
+Homepage: https://nghttp2.org/nghttp3/
+Description: HTTP/3 library written in C
+
+Package: libngtcp2-static
+Architecture: arm
+Version: 1.27.0
+Maintainer: @termux
+Installed-Size: 584
+Depends: libngtcp2 (= 1.27.0)
+Filename: pool/libngtcp2-static_1.27.0_arm.deb
+Size: 181096
+MD5sum: 60e90b75a6652ef29b81a176d042e7c2
+SHA1: 90e70c30d38b994ff79f654e64be1fea6c47cfa4
+SHA256: 9074eb3ba737fe8fa33e738ec4daeeabf7dde0ba7ff598c81e79955f9b9b9d67
+SHA512: c4d69202bdc81d14303363ee81464504554b38487b76b57e00142c1ffb6c4b797df8ac036dd1873ad3d68623a3e2f7ca30e441233541b3f7eab24828c5b54aa6
+Homepage: https://github.com/ngtcp2/ngtcp2
+Description: Static libraries for libngtcp2
+
+Package: libngtcp2
+Architecture: arm
+Version: 1.27.0
+Maintainer: @termux
+Installed-Size: 728
+Pre-Depends: openssl (>= 1:4.1.1)
+Depends: openssl (>= 1:4.1.1)
+Breaks: libcurl (<< 8.24.0-1), libunbound (<< 1.26.3-1)
+Filename: pool/libngtcp2_1.27.0_arm.deb
+Size: 197820
+MD5sum: dd744fadb45a62966a8eb623b8a798b5
+SHA1: eea1411b81dfb70f7f713e39375c0439671e46e6
+SHA256: 09d42dc1728bd80f520f7771966859357ddaf4b4a3ce5201295ef12116acc702
+SHA512: 75e48d2e2bdd2b786eb79861641cf437ba315aa0b88eef9153f578d52be91ae5e9c6a5eae54f9aa03174312b0805399f8bcdef32f3c3ce2891dd15041d24a44b
+Homepage: https://github.com/ngtcp2/ngtcp2
+Description: Implementation of IETF QUIC protocol
+
+Package: libnpth-static
+Architecture: arm
+Version: 1.8
+Maintainer: @termux
+Installed-Size: 44
+Depends: libnpth (= 1.8)
+Filename: pool/libnpth-static_1.8_arm.deb
+Size: 4532
+MD5sum: 70c4b208a8186e87c68b474fb16ae7fd
+SHA1: 58d60b0210478be7f92cb41dc724753c7c70122c
+SHA256: 099b89c6597bc6a4e19ff721aa85a3319a4ae14cd8b078afb2cdab6b47a2032b
+SHA512: a5742cae4aec399793efd2fd59a6e36fc64c66b7cb5e557d6dffeead108c8c4369d5d83d61bf2a6c6644a3a313ab1904072e095f7ac03a0c8b54e151df04706e
+Homepage: https://www.gnupg.org/related_software/npth/
+Description: Static libraries for libnpth
+
+Package: libnpth
+Architecture: arm
+Version: 1.8
+Maintainer: @termux
+Installed-Size: 92
+Breaks: libnpth-dev
+Replaces: libnpth-dev
+Filename: pool/libnpth_1.8_arm.deb
+Size: 10636
+MD5sum: 885a1b85b08e7a0040218fa8b8e3be4d
+SHA1: 3356ec182aeeac72b3ed2b5447f566262daab19f
+SHA256: 495e14a5261eca05770046034ccb3015ca00840ee011b6e3a3a50d23cf370db7
+SHA512: 9e7bb753fa1ba00b0dbb8c00e9dbfd23326c9117dbbc2e599b0369e6d36fb7610db51b13adca225155380eb8a0c7fb85c8da33ecabd7a7647a7936fb8c437660
+Homepage: https://www.gnupg.org/related_software/npth/
+Description: New GNU Portable Threads Library
+
+Package: libsmartcols
+Architecture: arm
+Version: 2.42.4
+Maintainer: @termux
+Installed-Size: 244
+Depends: libandroid-posix-semaphore
+Breaks: util-linux (<< 2.38.1-1)
+Replaces: util-linux (<< 2.38.1-1)
+Filename: pool/libsmartcols_2.42.4_arm.deb
+Size: 93700
+MD5sum: d31597f5f6771b5ba7fdd675951e136b
+SHA1: 4c42a931875c3fb3e9a582ae337424f3b1b8b603
+SHA256: d228f8a7121c2abd704cc914c1a3c7b2a5dc83ff6713e74b43d09d5b26210bc4
+SHA512: 8fd34bf24f946826a2ac56f6b1576f92b3675c3e438391625d654269e9eb679e9d1afcf8cf8b00f322d7f2df93872034d99dffd82fdfeea87eb59b6ba4d83e2c
+Homepage: https://en.wikipedia.org/wiki/Util-linux
+Description: Library for smart adaptive formatting of tabular data
+
+Package: libsqlite-static
+Architecture: arm
+Version: 3.55.0
+Maintainer: @termux
+Installed-Size: 1152
+Depends: libsqlite (= 3.55.0)
+Filename: pool/libsqlite-static_3.55.0_arm.deb
+Size: 558540
+MD5sum: 9cebbf5ae00b90a864e0475df768d8e1
+SHA1: 5ff38ce30223c0bdfd7da5fe24ea7d7baa53bce6
+SHA256: 32b685e4241fa5ad26a411c479f6229c5cffe9424077d96d5f6c15d126ce9104
+SHA512: 2531ac15980fda3fcf76123b7c4760418fb5d474bd8b94486848d371e18a4b05a4427293a2dcc7e1c329702fd8131513b60d8b17706842e7f766661af20414d8
+Homepage: https://www.sqlite.org
+Description: Static libraries for libsqlite
+
+Package: libsqlite-tcl
+Architecture: arm
+Version: 3.55.0
+Maintainer: @termux
+Installed-Size: 920
+Depends: tcl, libsqlite (= 3.55.0)
+Breaks: sqlcipher (<< 4.4.2-1), tcl (<< 9.1.0)
+Filename: pool/libsqlite-tcl_3.55.0_arm.deb
+Size: 530332
+MD5sum: 604f69013693245e7405423b19c40847
+SHA1: 3d72261d7258740762708d2ed1a3694bb57254cb
+SHA256: aea394d6c0d54b7cdeca4c502b3c7340a66453a2daec9dba9c8838e33a1d0d5f
+SHA512: 061f67f8a1aa873f4e6e5c3bfa64bd45cd0243a00b1b9bca8785a30d096361021b991ebb2b270d9cb938dc36587cbef639de4be2665bbe79b43aaf27742e8f39
+Homepage: https://www.sqlite.org
+Description: tcl bindings for SQLite
+
+Package: libsqlite
+Architecture: arm
+Version: 3.55.0
+Maintainer: @termux
+Installed-Size: 1612
+Depends: zlib
+Breaks: libsqlite-dev
+Replaces: libsqlite-dev
+Filename: pool/libsqlite_3.55.0_arm.deb
+Size: 653432
+MD5sum: 1ffed2ab39cd8d4bca607db08cae791a
+SHA1: 88b93d75f02143338719207bfe79fca0983f5fdc
+SHA256: 394397547093c90157b583313c0e4fad9a3be8d80c73eef03accc1900b2837c1
+SHA512: a781a05d0513c10c685cc8a14dcc9d0ee3fa2b1914441f246bb3ce703c4d452ca4b17b6df69d5ff363c3011e95ff4d40b9e5ee840ab280cbb0da338f21cb2c07
+Homepage: https://www.sqlite.org
+Description: Library implementing a self-contained and transactional SQL database engine
+
+Package: libssh2-static
+Architecture: arm
+Version: 1.11.1-3
+Maintainer: @termux
+Installed-Size: 320
+Depends: libssh2 (= 1.11.1-3)
+Filename: pool/libssh2-static_1.11.1-3_arm.deb
+Size: 102844
+MD5sum: 4ef5c8e9a437cf8d277a0a243011a8e4
+SHA1: 940e8f5318969ecf2d7e9fc052969fbc037a7deb
+SHA256: 861462d238cdf9f792d139b5f4a079d411c438219f953e3fd9a68b049eb7f17f
+SHA512: 20ef3f082767d3f49182274415c9d2aa417bc9567b20bf64d789d3b84859e716f029f55baa1a5860768aa1c03091f36742c65d9f671b1e5f311ec7489b23de57
+Homepage: https://www.libssh2.org
+Description: Static libraries for libssh2
+
+Package: libssh2
+Architecture: arm
+Version: 1.11.1-3
+Maintainer: @termux
+Installed-Size: 1076
+Pre-Depends: openssl (>= 1:4.1.1)
+Depends: openssl (>= 1:4.1.1), zlib
+Breaks: libssh2-dev
+Replaces: libssh2-dev
+Filename: pool/libssh2_1.11.1-3_arm.deb
+Size: 210752
+MD5sum: 7fb73dd51a38ad8252780bfc13b41c69
+SHA1: 0ca48fcc16be9cd5eac10b2114f55cd12425903f
+SHA256: abd6ffe4e55840bb359f44fa27b0253b2b07c65312221b1785b4302288ce3615
+SHA512: 9fe9fce7e167e95c6ac20b6f5beb1d22eaf6903f9837b787161c3147a955e50cffde3aa025b58d4a0d475ceebc7b549bd54561d0ddc5d4c5f6a999fb7a3a6f61
+Homepage: https://www.libssh2.org
+Description: Client-side library implementing the SSH2 protocol
+
+Package: libtalloc-static
+Architecture: arm
+Version: 2.6.0
+Maintainer: @termux
+Installed-Size: 76
+Depends: libtalloc (= 2.6.0)
+Filename: pool/libtalloc-static_2.6.0_arm.deb
+Size: 10304
+MD5sum: 3e306cc81b2c67843f469317c5d48d29
+SHA1: c2809ab71a6e57dd317489235274a023e2fc877f
+SHA256: 4c5b7b9018fb59651a771f7a4930eb693112bc5b5533056ed2584ed7fa13eec4
+SHA512: 07bf295209ef0dd1bc9a98efce04292b059b77f66a2849b4aadba2e36796e865e91e1047f4604c2b56ac6202e2dbf1e28e90581c9becb49b2783abfeae6fb6ec
+Homepage: https://talloc.samba.org/talloc/doc/html/index.html
+Description: Static libraries for libtalloc
+
+Package: libtalloc
+Architecture: arm
+Version: 2.6.0
+Maintainer: @termux
+Installed-Size: 164
+Breaks: libtalloc-dev
+Replaces: libtalloc-dev
+Filename: pool/libtalloc_2.6.0_arm.deb
+Size: 32544
+MD5sum: fe874784fff7e6759055f84b651952f9
+SHA1: aff9e7f294613b4034d29e91b6cf11d3fb0c82c5
+SHA256: 51c9da4c0c4b067de6e1c495005f2e3b8bfbdc4cdc8474584ecf5ffa20657c12
+SHA512: 6fe1777aad7e1a8b5120ec9410dff1af7cf190d07f7e8848ce33e83819f67d39a6318fe9703723a560e651d630110d3de4dc02e328964eb6d33931c731ffad98
+Homepage: https://talloc.samba.org/talloc/doc/html/index.html
+Description: Hierarchical, reference counted memory pool system with destructors
+
+Package: libtasn1-static
+Architecture: arm
+Version: 4.21.0
+Maintainer: @termux
+Installed-Size: 108
+Depends: libtasn1 (= 4.21.0)
+Filename: pool/libtasn1-static_4.21.0_arm.deb
+Size: 29600
+MD5sum: 85da5ce0e79418e91a687a0e2a6a419c
+SHA1: 72496b4419d540ab44dc5dc1b4ce59b73710c52e
+SHA256: 05011dbe9972d33e1e1fa48db1b47b3d3920a7dde3d37b52f186e591fbe345bb
+SHA512: dc980fbca317ff9b12f3ba0830dddb97a2ff4d021ec0ecd6f310a1115983ad789e35662cb48198ad8a63c354066cd4928ec1dfc0172cbf955d248ae20649de50
+Homepage: https://www.gnu.org/software/libtasn1/
+Description: Static libraries for libtasn1
+
+Package: libtasn1
+Architecture: arm
+Version: 4.21.0
+Maintainer: @termux
+Installed-Size: 440
+Filename: pool/libtasn1_4.21.0_arm.deb
+Size: 98056
+MD5sum: 6075cc33ccb12ccf034506206fe334da
+SHA1: dd38455bbc4f332ce7f7d581a431d3137e345204
+SHA256: c3d3f3ed38d2b921d8fdd9a335bbedebaa3a1980215b6f71da9591e876a38ddb
+SHA512: 374e0e9c7e540c1241c695e16cb72512bf19fac29efb30deaf971dc56ac683e03c64b5197f4b56409682ee20c11ca74b7d833037a7d00ef126c5c28cd795a302
+Homepage: https://www.gnu.org/software/libtasn1/
+Description: This is GNU Libtasn1, a small ASN.1 library
+
+Package: libtirpc-static
+Architecture: arm
+Version: 1.3.8
+Maintainer: @termux
+Installed-Size: 252
+Depends: libtirpc (= 1.3.8)
+Filename: pool/libtirpc-static_1.3.8_arm.deb
+Size: 62260
+MD5sum: 58cdb9c469b3ba4c393dca32aded749a
+SHA1: 82acaf095a2cdef207a4212c810e2d03cc052026
+SHA256: b45a05003d8e579037845e29d9fae874acf0a90b675bd50686aeb13c21b5a480
+SHA512: 518d75881bdc3d35230a70fd2bca2591b97e7f5560446831c0163dde2b4accb10826bf2c1cfb0cd6a017ce30a5f32cda7a901d57ba477e3997a3cf97bdb811ca
+Homepage: http://git.linux-nfs.org/?p=steved/libtirpc.git
+Description: Static libraries for libtirpc
+
+Package: libtirpc
+Architecture: arm
+Version: 1.3.8
+Maintainer: @termux
+Installed-Size: 496
+Filename: pool/libtirpc_1.3.8_arm.deb
+Size: 117816
+MD5sum: 45a2fcf2c8a1f2ad0d9809dc1a1ed55a
+SHA1: 67c3e0bdd278d69fc188620bf3cb2dab4f8ae40e
+SHA256: 5208d7d0fe5c1b3cfcd54cc71673eb8164bcfd58f143460158db50340f61ad94
+SHA512: 54d4da6f83544d28d5034a10e4ab163d12cd3a51d8d89a92053ea8bfb3c48edd9e71a98c1398f72d2b0ec827754a09a8fac05500decc09cc6e5dc08ecc256b2e
+Homepage: http://git.linux-nfs.org/?p=steved/libtirpc.git
+Description: Transport Independent RPC library
+
+Package: libunbound-static
+Architecture: arm
+Version: 1.26.3-1
+Maintainer: @termux
+Installed-Size: 1444
+Depends: libunbound (= 1.26.3-1)
+Filename: pool/libunbound-static_1.26.3-1_arm.deb
+Size: 454228
+MD5sum: 4114dae178c959fe40d7e2edc433edc9
+SHA1: c3cdf45f16aceef48441375c247313414413bc40
+SHA256: 22b988ae50e0518144febde1c767a4ae04662c62bdb7534c02b35dada8bd3fe5
+SHA512: e7fb3d07d30c1542390ec6caaa13f28c7a6a9e8616233668f2f5a538546458b3cdd2123c1628b160749bd0e107d3641de95e5f3a6d37f78d256892ed94f48966
+Homepage: https://unbound.net/
+Description: Static libraries for libunbound
+
+Package: libunbound
+Architecture: arm
+Version: 1.26.3-1
+Maintainer: @termux
+Installed-Size: 988
+Pre-Depends: openssl (>= 1:4.1.1)
+Depends: libevent, libnghttp2, libngtcp2 (>= 1.26.0-1), openssl (>= 1:4.1.1), resolv-conf
+Breaks: unbound (<< 1.17.1-1)
+Replaces: unbound (<< 1.17.1-1)
+Filename: pool/libunbound_1.26.3-1_arm.deb
+Size: 366436
+MD5sum: 06dfcb1291976afcb5c268532c2b974c
+SHA1: b9ba1af44f459810f3853d4e4b726b1f4b0d71e4
+SHA256: a54bc9418f1ef8d4afac13d6429c422429a850354bd93ee2d3a811866a4839db
+SHA512: e999bafca4d1778f6306ddbefa03789e1400e05c312dab851b5ac40fff12cbef1334301a23dc4d37247e983fe3c88cb8269e67336004f27a20199723039710cb
+Homepage: https://unbound.net/
+Description: A validating, recursive, caching DNS resolver
+
+Package: libunistring-static
+Architecture: arm
+Version: 1.5
+Maintainer: @termux
+Installed-Size: 2652
+Depends: libunistring (= 1.5)
+Filename: pool/libunistring-static_1.5_arm.deb
+Size: 477060
+MD5sum: e6b5319c9317c69905507368f7f8cc08
+SHA1: e82a5e288a4ea5d9bde1dfd60a7bcc700065b484
+SHA256: 99a15822c77e35ea3e0ba477f59a5f817a47c4c8f39c4895807fa23b6d71b0f7
+SHA512: dbe8b42a563955e4fb7aa9794430267010e1627e0fdf70a4bdc9c98ecf7c1735f5d670b0ec0444ced1560bd9bd1e5fb935ca53cab9a7f230acb165921365dfd3
+Homepage: https://www.gnu.org/software/libunistring/
+Description: Static libraries for libunistring
+
+Package: libunistring
+Architecture: arm
+Version: 1.5
+Maintainer: @termux
+Installed-Size: 3168
+Depends: libandroid-support, libiconv
+Breaks: libunistring-dev
+Replaces: libunistring-dev
+Filename: pool/libunistring_1.5_arm.deb
+Size: 549380
+MD5sum: bd792ff23ad84672c402e748882a6641
+SHA1: 6e2795d3bd134608c94f314a37ea972536725c48
+SHA256: 2c69827fc647d2d5b100b0ae1cc4343561cc91468d2ebc151aad1ad759b3a8aa
+SHA512: 57636e4ed14ea7227d08019843aec3f227cbea328dc5e8d7c64389f718fc510dbac8e605fc8b3bc32156842e31520fb593f8674be09b029d2b61db9f5f28d0d9
+Homepage: https://www.gnu.org/software/libunistring/
+Description: Library providing functions for manipulating Unicode strings
+
+Package: libusb-static
+Architecture: arm
+Version: 1.0.30
+Maintainer: @termux
+Installed-Size: 172
+Depends: libusb (= 1.0.30)
+Filename: pool/libusb-static_1.0.30_arm.deb
+Size: 47116
+MD5sum: 5e719e0cbf1b221ec8066848642ad778
+SHA1: 51a53be1f8f26c6fbd63b4047b21f2c180db792e
+SHA256: 7b1f766d9c67f4eb9be9e807d4d58ba74a84bbabe27f9e9293a7df6a65ea6834
+SHA512: de8d44f4c11985f696ea2b46262b814ce3de90902137cbc3a8a3545d720f65bb5bda16d41ffd4c5be54aa36c17c0c03154d770ccd2fdf356e024213fb2a9c55a
+Homepage: https://libusb.info/
+Description: Static libraries for libusb
+
+Package: libusb
+Architecture: arm
+Version: 1.0.30
+Maintainer: @termux
+Installed-Size: 220
+Breaks: libusb-dev
+Replaces: libusb-dev
+Filename: pool/libusb_1.0.30_arm.deb
+Size: 54988
+MD5sum: 6cbd82418af890fa70333a858b29f95f
+SHA1: 26c6c797df6fb0f0559fb085a98da935044e9a52
+SHA256: d48c27c2451104e164aec2219c3d9e3ea5cbb2ba4ef58b8886ba521bf8ba0874
+SHA512: 7062d7f3811fdba7e7049645f52191f27b9a1d9076946ca8b7fca776705123d1831497273fffe7cf0c3066accabcc12720fea0acc54d1e9b13d6e1cf38954666
+Homepage: https://libusb.info/
+Description: A C library that provides generic access to USB devices
+
+Package: libuuid
+Architecture: arm
+Version: 2.42.4
+Maintainer: @termux
+Installed-Size: 76
+Depends: libandroid-posix-semaphore
+Breaks: libuuid-dev
+Replaces: libuuid-dev
+Filename: pool/libuuid_2.42.4_arm.deb
+Size: 14244
+MD5sum: 1b3408c0cbf89befb015599b6899e2c4
+SHA1: ff8dbafaade680275ae21e1e7f8a0b5b3f8c7a7c
+SHA256: a54aab6381555806d376d86f18cb445a9dc753cfd57316fea6565460e6bccdb1
+SHA512: b70e1fea30556422e49e8d93dedbfc306999104512eb31026a74342abafdef51e3d43353576fce0f44b6918550af7b1c4f453deb3052b7b002e01a7be04fdbe2
+Homepage: https://en.wikipedia.org/wiki/Util-linux
+Description: Library for handling universally unique identifiers
+
+Package: libxml2-python
+Architecture: arm
+Version: 2.15.4-1
+Maintainer: @termux
+Installed-Size: 524
+Depends: python, libxml2 (= 2.15.4-1)
+Filename: pool/libxml2-python_2.15.4-1_arm.deb
+Size: 86584
+MD5sum: 9f2c91ae4acd57f16f8ced54a7239470
+SHA1: 624889b4431e9528c3c9eedddc2b3f2090b67151
+SHA256: 6097a5f7b550c5e450c58470d08b3e0451b17fdc2e9e35a8a47260adaa79d2b9
+SHA512: bdb321dfd1180d6cee95eecd020cd23d53b527af9858f60f5a2e36990c52d8c387e534e6f67f5cf796b9b8a98c6825c02e292c04b6757e3389bda0a872077741
+Homepage: https://gitlab.gnome.org/GNOME/libxml2/-/wikis/home
+Description: Python bindings for libxml2
+
+Package: libxml2-utils
+Architecture: arm
+Version: 2.15.4-1
+Maintainer: @termux
+Installed-Size: 116
+Provides: xmllint
+Depends: readline, libxml2 (= 2.15.4-1)
+Filename: pool/libxml2-utils_2.15.4-1_arm.deb
+Size: 32140
+MD5sum: a850d050d78cfd3fab1ae68639702688
+SHA1: 1605063d0b937d95aa6255d05ef11c5dc65b7ae2
+SHA256: 0abbbfdfac31fe2999ab99c3cff44a66ea067e8335e6ecbef62de81ddf7224b6
+SHA512: 2e7c78dd32d4a1867a39f8c691e85a7a91541300d11f375a1896778cc4643182e93377838cf2f4b31c53b352394c4bcc148077ece39a6fd14e3223ec27b21674
+Homepage: https://gitlab.gnome.org/GNOME/libxml2/-/wikis/home
+Description: XML utilities
+
+Package: libxml2
+Architecture: arm
+Version: 2.15.4-1
+Maintainer: @termux
+Installed-Size: 1280
+Depends: libandroid-glob, libiconv, zlib
+Breaks: libxml2-dev
+Replaces: libxml2-dev
+Filename: pool/libxml2_2.15.4-1_arm.deb
+Size: 406116
+MD5sum: b7def35dfdd44e1f09f18f0397240845
+SHA1: 0ee8b5b4937f960fd8150a203f48d62d2bfb80b7
+SHA256: dc2094754206dd5121017147f0c06db0b3578da5a970a6e4850ad0265ad3ba0b
+SHA512: 2c9e553b279dd44527b2f52d9a16286e7b71413b291034b300d3a337713e08dfee4f955ba100c4958349ce20c6654af384384d6b0160d6d34337eee30f01ff28
+Homepage: https://gitlab.gnome.org/GNOME/libxml2/-/wikis/home
+Description: Library for parsing XML documents
+
+Package: libxslt
+Architecture: arm
+Version: 1.1.45-1
+Maintainer: @termux
+Installed-Size: 1684
+Depends: libgcrypt, libgpg-error, libxml2, libandroid-glob
+Breaks: libxslt-dev
+Replaces: libxslt-dev
+Filename: pool/libxslt_1.1.45-1_arm.deb
+Size: 221212
+MD5sum: deb562afb1e2b0076284a4bc5ab92424
+SHA1: 3db2b01a9512daa5425ff2b89455fc4cb7a1201c
+SHA256: 4c1a339874765956559d9e3a17a8b11eaafa23331044ad76ce285cc7becc8695
+SHA512: 0346db03a04b7d7128f46d5d25415d1ca8a4d1e4b20e17da6a3d1635651dc08dcccd45f637d391c48b01a26f490b7c81f9eaf72fb32ef58005c548b60cecd889
+Homepage: http://xmlsoft.org/libxslt/
+Description: XSLT processing library
+
+Package: lsof-static
+Architecture: arm
+Version: 4.99.7
+Maintainer: @termux
+Installed-Size: 180
+Depends: lsof (= 4.99.7)
+Filename: pool/lsof-static_4.99.7_arm.deb
+Size: 52600
+MD5sum: 03a2cb643f7fd74d332cd7e46b0829ee
+SHA1: ffe6582fdae043fb67bd6b40d7affef18dc12e37
+SHA256: 5ae9987d3ea251ea0efb14ddf8f10c9d2cb05beb8dee827f80ae2ea328028618
+SHA512: ef6d8bb77d2b7f58b896ac55363daa448978d84af57df986b955b02d70a0be0548805248544c84a543ca3e0904816bbfd98f4a98409dba92902f74debc949e8d
+Homepage: https://github.com/lsof-org/lsof
+Description: Static libraries for lsof
+
+Package: lsof
+Architecture: arm
+Version: 4.99.7
+Maintainer: @termux
+Installed-Size: 328
+Depends: libandroid-support, libtirpc
+Filename: pool/lsof_4.99.7_arm.deb
+Size: 118028
+MD5sum: 0763c3d0b8b1bce80d32406bad4269f8
+SHA1: ad402fcd6b4f4c633c7e43a170b88eb720ff567a
+SHA256: 290b9824c9bbe7ea3f43b22809f0ce97db09454ea3d9a712a40c80501539f8b1
+SHA512: 49d64b7ce679fa4f1e391e94ac51f60b0664606b5f8d4e597d2c882cb997916393f438f22935ec3281cbf7a23a0aa26454c545297eeffa190d9f9482803c3cdf
+Homepage: https://github.com/lsof-org/lsof
+Description: Lists open files for running Unix processes
+
+Package: lz4
+Architecture: arm
+Version: 1.12.0
+Maintainer: @termux
+Installed-Size: 256
+Depends: liblz4 (= 1.12.0)
+Filename: pool/lz4_1.12.0_arm.deb
+Size: 117048
+MD5sum: 98a0ff3b2643df4fc5ab90f91b092d2d
+SHA1: 0a3c553fb5bf997ad4bcd88483ebd01438004d9d
+SHA256: ff32a86b101e33e54842b1fb5c086d7e8e862e6326bd9e6921827a9cc909de64
+SHA512: d4c6a3d4d8c7d61cd98c9b3502767bc861a30b737125b63e8247ca388f30f7c848815777a372d783b440e5bd7ddde1714144ea5bfd127c845c0149555c75e8ac
+Homepage: https://lz4.github.io/lz4/
+Description: Fast LZ compression algorithm tool
+
+Package: make
+Architecture: arm
+Version: 4.4.1-1
+Maintainer: @termux
+Installed-Size: 872
+Conflicts: make-guile
+Breaks: make-dev
+Replaces: make-dev
+Filename: pool/make_4.4.1-1_arm.deb
+Size: 235024
+MD5sum: 4a8c361e26056179156acead12babec9
+SHA1: e6384352bbd8d974bc8fc93f9a1a757de90bf201
+SHA256: 4f907ccb818b7022d9582a730917a35bc1e11f3d45f20f9ae33cb9d871a1f8d2
+SHA512: f4355e3352ce4895717ee4d9a07cc951dac63f3b25123516d323c4a3f0120669b6d5a44c36c5ce29176689409c41001737033f34ff0478148161365831241650
+Homepage: https://www.gnu.org/software/make/
+Description: Tool to control the generation of non-source files from source files
+
+Package: mount-utils
+Architecture: arm
+Version: 2.42.4
+Maintainer: @termux
+Installed-Size: 448
+Depends: libblkid, libsmartcols, libmount
+Breaks: termux-tools (<= 1.34.1)
+Filename: pool/mount-utils_2.42.4_arm.deb
+Size: 138564
+MD5sum: 6820364cfe4ea4e34eaa0c02727c815e
+SHA1: 6153916046ae5322bcf7cced34939c00f98fd552
+SHA256: 183240a99366710fc38f7d12344b05d6a9577e80ccff2128663508d26d8b4b16
+SHA512: a6a14403b19df889f1e65e9d258f01a55dec15d1abc67dc571c03892ea544843d341ff7cf8792d2da7c5635de396a4ae5057a2d1a479cb9fe7f3bbbd882af3a6
+Homepage: https://en.wikipedia.org/wiki/Util-linux
+Description: Utilities for (un)mounting filesystems
+
+Package: nano
+Architecture: arm
+Version: 9.4
+Maintainer: @termux
+Installed-Size: 932
+Depends: libandroid-support, ncurses, libmagic
+Filename: pool/nano_9.4_arm.deb
+Size: 230408
+MD5sum: 28475a2c9a7c7ac35289ae63f3d8f89b
+SHA1: a0e713db1e78037d86d7cbc3f224a75e66508d0a
+SHA256: 3eaac04e9ff293df4789bc838c1fa23dff45d078ccaed80ef4dc7bbec9310407
+SHA512: 0aea11c871c70696341b34a3c8ee6722cbc20378c54c373f41b76aea8cd8b3713c5318126caa1d495717693b565b0dcff191983a34b344625dfd9432c9268f46
+Homepage: https://www.nano-editor.org/
+Description: Small, free and friendly text editor
+
+Package: ncurses-static
+Architecture: arm
+Version: 6.6.20260307+really6.5.20250830
+Maintainer: @termux
+Installed-Size: 536
+Depends: ncurses (= 6.6.20260307+really6.5.20250830)
+Filename: pool/ncurses-static_6.6.20260307+really6.5.20250830_arm.deb
+Size: 139516
+MD5sum: 1cbe159d571914d0e14c207fc0c36712
+SHA1: f7c583389f2c8878a18ffa6ea78c71195d50de10
+SHA256: f422793f69e8a3d468ed3185f5c86932d48d20fe1b1394a3de0488dfa8e2552e
+SHA512: 519e50cb32141ac1026e0ed2d7a5f7ec5dab1b484ecce24c5e4bfabc4cd17e5a7a31f8040c9e1e902101857f3d42f279b4be48d84a917739a0efd404464a90d2
+Homepage: https://invisible-island.net/ncurses/
+Description: Static libraries for ncurses
+
+Package: ncurses-ui-libs-static
+Architecture: arm
+Version: 6.6.20260307+really6.5.20250830
+Maintainer: @termux
+Installed-Size: 188
+Depends: ncurses-ui-libs, ncurses (= 6.6.20260307+really6.5.20250830)
+Filename: pool/ncurses-ui-libs-static_6.6.20260307+really6.5.20250830_arm.deb
+Size: 34480
+MD5sum: 290bb4443c88fa3b5691740f45984842
+SHA1: aa34f357be0bb890f15bf9b1cdcd48beb90393a4
+SHA256: 39d9d650ebf01ab8941faf09f898f9f3f79f9fd91088c7af65ce8d5571bfc762
+SHA512: 9ff02759d1aed1e78c0544b58173ba93eb73bf65c67238821e82fb09604b6cfceef27646e248cdec570d051b9be8954c8e43f5aa873a3f5d6f3fe46abb817a38
+Homepage: https://invisible-island.net/ncurses/
+Description: Static libraries for terminal user interfaces based on ncurses
+
+Package: ncurses-ui-libs
+Architecture: arm
+Version: 6.6.20260307+really6.5.20250830
+Maintainer: @termux
+Installed-Size: 112
+Depends: ncurses (= 6.6.20260307+really6.5.20250830)
+Breaks: ncurses (<< 6.4)
+Replaces: ncurses (<< 6.4)
+Filename: pool/ncurses-ui-libs_6.6.20260307+really6.5.20250830_arm.deb
+Size: 28436
+MD5sum: ba63e01738a930903f2b7deb28b4ea11
+SHA1: c46cc976fb99fa519b46609c900fbfa7c998f347
+SHA256: 3826d87924e2b70b583768bf23611bd7d45e793510335dbd7d2a29e50857626e
+SHA512: 8c9f1c3581cb4017d1a9dc2c933dc18c86f3a124249701dc7479c442820f8bd715eb71e8dd3f8ea68d59fa65a38fd52bf87b4fe63989b821f7ec3ef129fb2bdf
+Homepage: https://invisible-island.net/ncurses/
+Description: Libraries for terminal user interfaces based on ncurses
+
+Package: ncurses-utils
+Architecture: arm
+Version: 6.6.20260307+really6.5.20250830
+Maintainer: @termux
+Installed-Size: 232
+Depends: ncurses (= 6.6.20260307+really6.5.20250830)
+Filename: pool/ncurses-utils_6.6.20260307+really6.5.20250830_arm.deb
+Size: 84568
+MD5sum: 1b3cf9359629f11e7a6ccb151512ab62
+SHA1: 4a601a72a62ef750342b3e7ef09dc6d86993de97
+SHA256: cbdbaace8efe253768838c32c9534ec63c378e2d364de84f26c60109369478a6
+SHA512: 8260c89c2eecfa1467ab791b1e07457061b0a449d1f7d2aa9567ef3dbf74698eb55287033f59494a2037c289bf2cdf9e8c8ccc0b508c07d1fa6fa5e26d6ebe24
+Homepage: https://invisible-island.net/ncurses/
+Description: Tools for working with terminals
+
+Package: ncurses
+Architecture: arm
+Version: 6.6.20260307+really6.5.20250830
+Maintainer: @termux
+Installed-Size: 1476
+Breaks: ncurses-dev, ncurses-utils (<< 6.1.20190511-4)
+Replaces: ncurses-dev, ncurses-utils (<< 6.1.20190511-4)
+Filename: pool/ncurses_6.6.20260307+really6.5.20250830_arm.deb
+Size: 544868
+MD5sum: 15f01006f8b08cc41e91086a9f7d7667
+SHA1: 2451ea7787bc6d24d4b6e817accb14e966c1c2b1
+SHA256: 2014a0bccb4a93e67586edd3709c4526c03c253caeeb2f44f12ce67534fbdd84
+SHA512: fef3454be3bf3215f018156cd4154954c72ffa858673489417787b5a4a4d1959e47e37eecf79ceb9d139bb928750ce15dda037838351f1d255b07b6c7c322231
+Homepage: https://invisible-island.net/ncurses/
+Description: Library for text-based user interfaces in a terminal-independent manner
+
+Package: net-tools
+Architecture: arm
+Version: 2.10.0-2
+Maintainer: @termux
+Installed-Size: 428
+Filename: pool/net-tools_2.10.0-2_arm.deb
+Size: 105952
+MD5sum: b9ef047468e2df18b0559022391fe8e9
+SHA1: 0eeb752e9ae552a00ffe85b00d3d6ba78bfc851c
+SHA256: 118fc7523aee92c6a18dd3f8d74d47ba3d2b4fbd76622078ac26fd037a5902a6
+SHA512: cb99c5bcadc622d7f107bfe4d4b8a723ba684babbebbfcf0b2472c978522b985145e8845387a53bb11b79c9dc98edbded74b6369112321ae7f57824fb6f75043
+Homepage: https://net-tools.sourceforge.net/
+Description: Configuration tools for Linux networking
+
+Package: nettle
+Architecture: arm
+Version: 4.0+really3.10.2
+Maintainer: @termux
+Installed-Size: 92
+Depends: libnettle (= 4.0+really3.10.2)
+Filename: pool/nettle_4.0+really3.10.2_arm.deb
+Size: 16324
+MD5sum: 56439b122a5d5e4293f88b262a871d24
+SHA1: 53a8d0586d0bc8ad01cfe115fcab89f8462649dd
+SHA256: 6428ec743c29b5abe7f13c9592713d56c74e721e815f3f186c8342cf4d841753
+SHA512: 6f809a9658202b1fe3dd0d6c6672ec657e51e548a9caaf18baf0c7a3012e491b439e019941c69d416ee76d478aeb5c688854acca9b34fdae6a3f1bee9eab7a64
+Homepage: https://www.lysator.liu.se/~nisse/nettle/
+Description: Low level cryptographic tools
+
+Package: openssl-static
+Architecture: arm
+Version: 1:4.1.1
+Maintainer: @termux
+Installed-Size: 7708
+Depends: openssl (= 1:4.1.1)
+Filename: pool/openssl-static_1:4.1.1_arm.deb
+Size: 2054656
+MD5sum: bbac90ad5b0d6786bd0777e871a27c6e
+SHA1: 83bf798840d4a3c2dcf37ad607f93ab73dc568b5
+SHA256: 6c722a3b2091318b908a4bd2dc2d72a211e76f246bfc2630db26cbcb64b9c203
+SHA512: 68169634982ccf49f60282bf37768b3d1162a41d4ad5bc3b2f268abce06c1b9fc8abde7919afbd73cc563ec53ed44804f1f9affb1a095116048ae09d5d18664e
+Homepage: https://www.openssl.org/
+Description: Static libraries for openssl
+
+Package: openssl-tool
+Architecture: arm
+Version: 1:4.1.1
+Maintainer: @termux
+Installed-Size: 696
+Depends: openssl (= 1:4.1.1)
+Filename: pool/openssl-tool_1:4.1.1_arm.deb
+Size: 271792
+MD5sum: 4392363ac37fb4587d9df3aeba35af78
+SHA1: 8b631d13125c74b33378566c89b2f4ffa47e014e
+SHA256: 8457455942ea07a893513b4e844dad8de24dbaa7ea5c6a2ea20feff781fc0769
+SHA512: f9c42cd5b971e10d185d86b620fcb2fb91d037df9325d8dc58d850364e8176c886157aff7ab1b943da07b3def6de100b753fdfee2f887959568ccf980948f7e9
+Homepage: https://www.openssl.org/
+Description: The openssl command line cryptographic tool
+
+Package: openssl3
+Architecture: arm
+Version: 3.6.5
+Maintainer: @termux
+Installed-Size: 5824
+Depends: ca-certificates, zlib
+Replaces: openssl (<< 1:4.1.1)
+Filename: pool/openssl3_3.6.5_arm.deb
+Size: 1812804
+MD5sum: 54395dc505c8c8c8a0450beb5749b312
+SHA1: 1bda49371de399b695cc5fbb5c4160be79f3a0c1
+SHA256: 6d31b76874eaec6e709627e824aa767cf5005e54c569c789e8e9211a93432975
+SHA512: 1b04d8612e5c6dbe5453f048c5135b10431e90c482f2920fd271921c208740be442921ee1166a35a15edc294e81d63bf4f57ad6db564128729332b6d0bda4d86
+Homepage: https://www.openssl.org/
+Description: OpenSSL 3.x libraries for programs not yet using OpenSSL 4
+
+Package: openssl
+Architecture: arm
+Version: 1:4.1.1
+Maintainer: @termux
+Installed-Size: 6028
+Pre-Depends: openssl3
+Depends: ca-certificates, openssl3, zlib
+Conflicts: libcurl (<< 7.61.0-1)
+Breaks: openssl-tool (<< 1.1.1b-1), openssl-dev
+Replaces: openssl-tool (<< 1.1.1b-1), openssl-dev
+Filename: pool/openssl_1:4.1.1_arm.deb
+Size: 1862412
+MD5sum: a5c149f94a48cfb97868467f7bdfc58e
+SHA1: 343e82ed74a5a7c3d0ce653a9db2b5d2e703302b
+SHA256: 552b46650bfb61c4eead74b4a8056f6a079cdebe6ffa597664985e86cbff0d30
+SHA512: 784cbe0876593d941f58ebdec888f2bd898fefe79c9486b866e76c3580b17d8a2b80b607226d74fd803531a7e60a1a6e121e63f31c1b6f7adadf5921a592ccfc
+Homepage: https://www.openssl.org/
+Description: Library implementing the SSL and TLS protocols as well as general purpose cryptography functions
+
+Package: p11-kit
+Architecture: arm
+Version: 0.26.6
+Maintainer: @termux
+Installed-Size: 2712
+Depends: libffi, libtasn1
+Filename: pool/p11-kit_0.26.6_arm.deb
+Size: 445304
+MD5sum: 2844747b2878afb6efa363545047b8b7
+SHA1: 2afd6a8325e2f99debcd0f8e2cf78e09f9a9d942
+SHA256: 0b6c546063a9e7fc3b80265e3d4df3abc3a9b30b59e2c08f26f72213fd65b951
+SHA512: 44d55315c32fc7f9d53c1de3476f2444a3fb5ae2cb93ca4d0ea793febf62ee8f0d93956c0a60f0a463e8de941e8842e9fedf8241517d5ea2e5d1e220d89b83f6
+Homepage: https://p11-glue.github.io/p11-glue/p11-kit.html
+Description: Provides a way to load and enumerate PKCS#11 modules
+
+Package: patch
+Architecture: arm
+Version: 2.8.1
+Maintainer: @termux
+Installed-Size: 168
+Filename: pool/patch_2.8.1_arm.deb
+Size: 70960
+MD5sum: 3b5ccc4d34f3e303dbd81d1354679f2f
+SHA1: 56817b86b17677b86d26d47e7f75cd986097eb31
+SHA256: f317411e7e089c25c74fdfca8d9cfb43dbf0290601a90be380a2c29b8d88b9ba
+SHA512: 454d13c8c293060ac1463d4310447de4eee4ed1bf3916e6b753b8bb28793ad86d6323292f596f56a399de86f8bd7bf23ebeb5318fd39f3d85c1c56fb5ea26bc0
+Homepage: https://savannah.gnu.org/projects/patch/
+Description: GNU patch which applies diff files to create patched files
+
+Package: pcre2-static
+Architecture: arm
+Version: 10.50
+Maintainer: @termux
+Installed-Size: 1364
+Depends: pcre2 (= 10.50)
+Filename: pool/pcre2-static_10.50_arm.deb
+Size: 356664
+MD5sum: 02dabd9881846cfbe62a531672c028c2
+SHA1: 7588dbeb6f00f60e4d3391b8472527e776126d75
+SHA256: c05cb4fcbf7b006087affc88d90b517ffb1710d97c0f506f57085d31608e1e7d
+SHA512: 1baa04f612c685bfa9494009b922be2764d97700375a6acb281fdbb7eba3e4800a71ceb0f5b0a11df773f61cad122ba5b6f7e0e7da1b624e294bd7065e1e2aba
+Homepage: https://pcre2project.github.io/pcre2/
+Description: Static libraries for pcre2
+
+Package: pcre2
+Architecture: arm
+Version: 10.50
+Maintainer: @termux
+Installed-Size: 5420
+Breaks: pcre2-dev
+Replaces: pcre2-dev
+Filename: pool/pcre2_10.50_arm.deb
+Size: 1087476
+MD5sum: ac302d3ab4c4da280db1ff2ddf7ad1b7
+SHA1: c73a8c7534ad3890f53e5f58b5fd56d59bbc4926
+SHA256: 4bd7913dff86a9417f0199cc5d37573718458112f4b91f67f519966e9eb4c903
+SHA512: 3620507ba094995de8f10fbafc9e0dbae36212611f16d92de220337227e8128de294da5bbfaf82b4c1f06b44c2dfa738eb36c0db5602154a07b5348be6c9d234
+Homepage: https://pcre2project.github.io/pcre2/
+Description: Perl 5 compatible regular expression library
+
+Package: pcre2grep
+Architecture: arm
+Version: 10.50
+Maintainer: @termux
+Installed-Size: 96
+Depends: pcre2 (= 10.50)
+Filename: pool/pcre2grep_10.50_arm.deb
+Size: 34668
+MD5sum: ab2d467035dc7043d15a25b3aaebcfa0
+SHA1: 358e270fef04c928ca5b6833d0c1018c3c8379b8
+SHA256: 15ad1e58f837cabe8c2d8832e696c51202738435d64d0fde64bd2c0258cac992
+SHA512: a6f7f616b9dc5395bb1e8b3a103ce65d1ff24da1c054a14754cf0c86bb12c08bf33fe8d7b50ed36c3e8e447150e41a7820c52f8aa0374083fc15059510849966
+Homepage: https://pcre2project.github.io/pcre2/
+Description: A grep with Perl-compatible regular expressions
+
+Package: perl
+Architecture: arm
+Version: 5.44.0-1
+Maintainer: @termux
+Installed-Size: 62796
+Depends: libandroid-utimes
+Filename: pool/perl_5.44.0-1_arm.deb
+Size: 15222472
+MD5sum: 1949b158bbc6b8ba07f8f397fcf18648
+SHA1: 4a9fee05d70158d7f56131f016448f17d43e18d9
+SHA256: a8a6d6405e652bbb1b731aab1cf70768b2b99038a92f97c5f24b5ba4192d303c
+SHA512: 89538bc0818fd65ea98ebf4c7cbdcab42f5128dd95acf4d8a770211eb9d3ff9fa36600edc4f355ed1a0ade24409fa7c1f78e04f587f682414e6dc641d1a54deb
+Homepage: https://www.perl.org/
+Description: Capable, feature-rich programming language
+
+Package: pinentry
+Architecture: arm
+Version: 1.3.3
+Maintainer: @termux
+Installed-Size: 172
+Depends: libandroid-support, libassuan, libgpg-error, libiconv, ncurses
+Filename: pool/pinentry_1.3.3_arm.deb
+Size: 43208
+MD5sum: 920b584aa04818793828b25f97207901
+SHA1: 0893fc77ed7e82e25692a9afafeecfab3117d9b7
+SHA256: bd65c5619b863b843ac95fe60ce9a28c7f78af3eb2499d649f17f9e624395f6b
+SHA512: 878b40981431d1a25a7da6c69f0da37d79ac6ea9a0090cc9a3fae9f47542a3b358287e9f64a4e0b8a3dc19c0d9c9c4fecdd25925d82d7f5602a3ab40f0b7f974
+Homepage: https://www.gnupg.org/related_software/pinentry/index.html
+Description: Dialog allowing secure password entry
+
+Package: procps-static
+Architecture: arm
+Version: 4.0.7-2
+Maintainer: @termux
+Installed-Size: 232
+Depends: procps (= 4.0.7-2)
+Filename: pool/procps-static_4.0.7-2_arm.deb
+Size: 49576
+MD5sum: 844da87c8235dd7a8bc11d2522fdc1ec
+SHA1: c39d2747694a40850defc09a147ae17cd19128c6
+SHA256: fb382f48d7597220f28c11ab40782bcd317df438059792e235525daf42904029
+SHA512: 1d34026084d00f5ed71f72b5797c519475e641e6a4f0ae592741da29cba6322685f712424ba7fca344d0d3ef110446f01ac4b6317c9b0f72fb1dbd70c772f954
+Homepage: https://gitlab.com/procps-ng/procps
+Description: Static libraries for procps
+
+Package: procps
+Architecture: arm
+Version: 4.0.7-2
+Essential: yes
+Maintainer: @termux
+Installed-Size: 728
+Depends: libandroid-glob, libandroid-support, ncurses
+Breaks: procps-dev
+Replaces: procps-dev
+Filename: pool/procps_4.0.7-2_arm.deb
+Size: 209960
+MD5sum: ca0fd92c73156a42446914809a037f3c
+SHA1: 4561b2deafba2be48d3efba9cd4dfd551cde1fcb
+SHA256: be58067135bd44e71fec202ed8e5cf84f9c920cf20784d5b49b11be0fe6a1f6c
+SHA512: 4f562456e42189969f0a9e60a73c6ef62f390de10c5744087f7fb7ad85cb96b68d3e3e7616fc0cd6ab741282db6882917127c5456bea76f966dc732a24f789cb
+Homepage: https://gitlab.com/procps-ng/procps
+Description: Utilities that give information about processes using the /proc filesystem
+
+Package: proot
+Architecture: arm
+Version: 5.1.107.106
+Maintainer: Michal Bednarski @michalbednarski
+Installed-Size: 280
+Depends: libandroid-shmem, libtalloc
+Suggests: proot-distro
+Filename: pool/proot_5.1.107.106_arm.deb
+Size: 114860
+MD5sum: 94cc2882ebb05c08177a792f8c4b8ebb
+SHA1: 317f908ad013f411954423dd6c89bdd6970743ef
+SHA256: bf8f4caf6b27c338735c58339f681a723e64d082b6621b7e3f5b365724e90352
+SHA512: e741ac04c7b072cbce7bb6fd8dd91aa54faa8a165ab244c8fb7c4f1c7a159ea80bad78d267a6fd5a201df032fff23f4fccf2c0ae28dd67bc39148ddb4063d6fa
+Homepage: https://proot-me.github.io/
+Description: Emulate chroot, bind mount and binfmt_misc for non-root users
+
+Package: psmisc
+Architecture: arm
+Version: 23.7-1
+Essential: yes
+Maintainer: @termux
+Installed-Size: 260
+Depends: ncurses
+Filename: pool/psmisc_23.7-1_arm.deb
+Size: 84964
+MD5sum: 9441d8d7d57f5630e1446a6975ae95f6
+SHA1: 4f3df6956afb41fe6cb9461e4dfc149c626f3e20
+SHA256: c2c8f728ad8e4940cc3ec94f0aa9bce7b341d4058f95cd97fa4fb9761f8fd2a0
+SHA512: 2b50dd6daa54c3226e23b7d5c7f67f0a11987cc9f8d7d8ce497c8b9f2e4441e6513bd62ada390ce772d722b2929bfb60b1218617e8ff5302b94321722608dbd4
+Homepage: https://gitlab.com/psmisc/psmisc
+Description: Some small useful utilities that use the proc filesystem
+
+Package: python-ensurepip-wheels
+Architecture: all
+Version: 3.14.11
+Maintainer: Yaksh Bariya <thunder-coding@termux.dev>
+Installed-Size: 1948
+Depends: python (= 3.14.11)
+Breaks: python (<< 3.11.1-3)
+Replaces: python (<< 3.11.1-3)
+Filename: pool/python-ensurepip-wheels_3.14.11_all.deb
+Size: 1857788
+MD5sum: 06de9ab0eac3ee9dd9df0498dbac5d7c
+SHA1: a8b52a5410f209c06d3495b315b4ebe96d0933b7
+SHA256: 1c7e4b457649e87aaf40f54c616aefc32ca048cff13d0721d59f9e33a465c5ff
+SHA512: 74463980890e7e00c4b8a1f0265a875e407547ee1101c53bdda40102bb8d9eb3469e31c4e524bcc9f85896a470a00165b912d238a9d17d65dd74feb501d7e713
+Homepage: https://python.org/
+Description: Wheels for Python ensurepip
+
+Package: python-static
+Architecture: arm
+Version: 3.14.11
+Maintainer: Yaksh Bariya <thunder-coding@termux.dev>
+Installed-Size: 31544
+Depends: python (= 3.14.11)
+Filename: pool/python-static_3.14.11_arm.deb
+Size: 7219616
+MD5sum: e108bb2773bb3687a4d697732c34b044
+SHA1: 0ffacc2b9399bfaafe83e9ef33f592ccaaf3ceae
+SHA256: bd175211399ded0aae149484a8adafe3f43bf7bf0b0579730f611ced0182a2b0
+SHA512: cffc18463d078ba703b4824d27a2e66953ec368fabe10e588eec7773f19ae0b663fbf2487772ab226883ab276ba37e57860b6919a6bdef0c9f0eb2ab588b942e
+Homepage: https://python.org/
+Description: Static libraries for python
+
+Package: python
+Architecture: arm
+Version: 3.14.11
+Maintainer: Yaksh Bariya <thunder-coding@termux.dev>
+Installed-Size: 23236
+Provides: python3
+Pre-Depends: openssl (>= 1:4.1.1)
+Depends: gdbm, libandroid-posix-semaphore, libandroid-support, libbz2, libcrypt, libexpat, libffi, liblzma, libsqlite, ncurses, ncurses-ui-libs, openssl (>= 1:4.1.1), readline, zlib, zstd
+Recommends: python-ensurepip-wheels, python-pip, python-tkinter
+Breaks: python2 (<= 2.7.15), python-dev
+Replaces: python-dev
+Filename: pool/python_3.14.11_arm.deb
+Size: 4842872
+MD5sum: 97acfb2750fd499f955d56f084ece7fe
+SHA1: bb9e54a4240ffa4e423cdd0f4d75f105225a4735
+SHA256: f701266026a75128ed8d8edf0d9c91b7e0b0704e59cdff87cb51da3cef8e5d8e
+SHA512: 72cd740b9da86708c0a341bbf9a2f21f0932fc91404085fab0bfb123f8bc0d576f21f1ed59157dbe1a78d4d471eccdb7370300a69383dee90b373c5adb360546
+Homepage: https://python.org/
+Description: Python 3 programming language intended to enable clear programs
+
+Package: pyunbound
+Architecture: arm
+Version: 1.26.3-1
+Maintainer: @termux
+Installed-Size: 24
+Depends: python, libunbound (= 1.26.3-1)
+Conflicts: unbound (<< 1.15.0-1)
+Filename: pool/pyunbound_1.26.3-1_arm.deb
+Size: 804
+MD5sum: e9640d12c9262425de9d7bfb68986589
+SHA1: fb48c83e366684d1d657599f994cbc65af28716f
+SHA256: a27541818d825967e55131a64ec35317db7556090e54ffbb7b0b4bbf66270ba6
+SHA512: f232f6b3baa3c694630a406a2437ed35b94b6b2c856e8941b708d8c375a28aae60366aa76176cf30e9473f86c64c40f57a415be211ca0b8a642cb687672562ea
+Homepage: https://unbound.net/
+Description: Python bindings for Unbound
+
+Package: pzstd
+Architecture: arm
+Version: 1.6.0
+Maintainer: @termux
+Installed-Size: 100
+Depends: libc++, zstd (= 1.6.0)
+Filename: pool/pzstd_1.6.0_arm.deb
+Size: 31784
+MD5sum: 63c64cb78dbc0be7a974cc031b90bcb3
+SHA1: 85821b2a556370d9be9e5ce69490599a3c6d4f73
+SHA256: 219d3f37407489804747dcae1fafc1dd68c72410c660bfe76c55c7adcedea7d1
+SHA512: e9cfcee09c2fbcf09fa039805a31beca7d3ab59c89fa5885a0f271c920bd593c9f350c740ac2cfdb9d6d86580503c5f1e84a9eee616483314f00d47155257c10
+Homepage: https://github.com/facebook/zstd
+Description: A Pigz-like tool for Zstandard
+
+Package: readline-static
+Architecture: arm
+Version: 8.3.6
+Maintainer: @termux
+Installed-Size: 424
+Depends: readline (= 8.3.6)
+Filename: pool/readline-static_8.3.6_arm.deb
+Size: 111320
+MD5sum: fbbfcf1c7487225397cc4dc3192a595a
+SHA1: 6d2d3fb71ce104b681181ada873da78fec4bb61b
+SHA256: ee4a3333bbb6b4c662b3488e210315c1be44fb5b9050fc5f1767fddfb343818a
+SHA512: 658b1cd8e3a7ffdf939baf7420552cde823f53806e41853688fd42ba43ef66411eb8b51497d528650d91269049f7805e28a796cd29efde149f4ab0cbba3bd568
+Homepage: https://tiswww.case.edu/php/chet/readline/rltop.html
+Description: Static libraries for readline
+
+Package: readline
+Architecture: arm
+Version: 8.3.6
+Maintainer: @termux
+Installed-Size: 1808
+Depends: libandroid-support, ncurses
+Breaks: bash (<< 5.0), readline-dev
+Replaces: readline-dev
+Filename: pool/readline_8.3.6_arm.deb
+Size: 283884
+MD5sum: df8a81ed5a22c79a0dfbee65593b639e
+SHA1: a074083f390cd14917db5cf88cf541bcb646196e
+SHA256: c703727bb78ef3a016d742bf7b23e0a61540657ead47846ce2597f0cd78eab85
+SHA512: e07f04a550ec35af261bbafbe4e3b16ca61cc5590d0392f2f9b04928803db9032e1ed0b5a68c828d497fdb7e72cadb3b83b278348c25e562e6d747e5e4d47696
+Homepage: https://tiswww.case.edu/php/chet/readline/rltop.html
+Description: Library that allow users to edit command lines as they are typed in
+
+Package: resolv-conf
+Architecture: all
+Version: 1.3-1
+Maintainer: @termux
+Installed-Size: 48
+Filename: pool/resolv-conf_1.3-1_all.deb
+Size: 1032
+MD5sum: 53a4c7f70c2f3176103816d84b8fae1a
+SHA1: 8fc04785247dd98e942b9ac6be92b0ecd53b99ff
+SHA256: 9a8771e593dfc62a1abcb3d13b3daee4c4fa8e4323f541a5864648aa8e481eef
+SHA512: 336e3af267b722498c842b9bff883ae7d5a61564fbee527656d89347f4c1904a2cdd67088759799174d0386091d440ac0e696a0f1017897c502893a78934ba94
+Homepage: https://man7.org/linux/man-pages/man5/resolv.conf.5.html
+Description: Resolver configuration file
+
+Package: scdaemon
+Architecture: arm
+Version: 2.5.25
+Maintainer: @termux
+Installed-Size: 368
+Depends: libgcrypt, libksba, libgpg-error, libassuan, libnpth, libusb, gnupg (= 2.5.25)
+Conflicts: gnupg (<< 2.3.3-2)
+Replaces: gnupg (<< 2.3.3-2)
+Filename: pool/scdaemon_2.5.25_arm.deb
+Size: 172420
+MD5sum: 437d6fc9337ffa2435ff2e5e9550a84a
+SHA1: 690761d75fa69fedd171e27e45de3f26a6e96b50
+SHA256: 8e6466e8355b3d08cb02f6f7290212412ecaf8e0dd49e7862cc06bc1ef45d388
+SHA512: a1cc8dba78ec3ad5b593cfc466e7447efc1d6e3c93dc6fefffac50e8ba30b1da95623feb5ba52716c8f9f23570d92789d9a9118fdf404ff3bf80eb3c1a085add
+Homepage: https://www.gnupg.org/
+Description: Daemon invoked by gpg to manage smartcards
+
+Package: sed
+Architecture: arm
+Version: 4.10
+Essential: yes
+Maintainer: @termux
+Installed-Size: 428
+Filename: pool/sed_4.10_arm.deb
+Size: 119744
+MD5sum: d62b7a6a57fd5a3879d326c6a512bc1c
+SHA1: c2740703aac16dd62a3d68fcb8af0ba461ffe805
+SHA256: de13adc5e18a6c7b480049ed8d271773eeb86af54e46ee9d2fc4465fe338e799
+SHA512: f42d7ed7eeb5a1bbe286241b25a81506fcf5ab282f9772b0d9741b1447612e58a352496fb325eadfa29692b4a04fb15d603eee55c378638066c5856ee3b32d38
+Homepage: https://www.gnu.org/software/sed/
+Description: GNU stream editor for filtering/transforming text
+
+Package: sqlite
+Architecture: arm
+Version: 3.55.0
+Maintainer: @termux
+Installed-Size: 1132
+Depends: readline, zlib
+Filename: pool/sqlite_3.55.0_arm.deb
+Size: 648232
+MD5sum: c536c972e5a99d057a7e582453c99ae8
+SHA1: eb704dbab8b9d2bc2e4685f63eabc5993420f237
+SHA256: b83f0b3020e382b153c3b556c881dd7719fd8780fcfb7f18af292b14f6749f07
+SHA512: 8b1d1042487b8791274bd3803f447f09dc6155f9b1c13868124780501d59ecffa12bce5f8e18a2f368de733cdb0e285d1a91bd0f2e0bedff193ca6dc94b67ed4
+Homepage: https://www.sqlite.org
+Description: Command line shell for SQLite
+
+Package: swig
+Architecture: arm
+Version: 4.5.1
+Maintainer: @termux
+Installed-Size: 6620
+Depends: libc++, pcre2, zlib
+Filename: pool/swig_4.5.1_arm.deb
+Size: 948396
+MD5sum: 7f5a525b70f8fb329d9c2995188102ed
+SHA1: 49a597805a6c6e4ef6d7a0ca1d71605fbe28b3ba
+SHA256: f9ecbee8eba23530e0a23e42993831e1a9c2808cf22601ff60b1636ba81c3f4f
+SHA512: 370f4b200c9f349c17befebe87ce57631a4dd83970a63b9c650abfcf8cbf582707397cfd7c5da437ea693d45b12ba3f39daa636f1c686ee75aca32016f27f1e5
+Homepage: https://swig.org
+Description: Generate scripting interfaces to C/C++ code
+
+Package: tar
+Architecture: arm
+Version: 1.35-3
+Essential: yes
+Maintainer: @termux
+Installed-Size: 1096
+Depends: libacl, libandroid-glob, libandroid-selinux, libiconv
+Filename: pool/tar_1.35-3_arm.deb
+Size: 330100
+MD5sum: 1082696e0aa657dbf567cde83128ab01
+SHA1: 48c0ab87049a67eac0810010a31c27bd60cfb7a6
+SHA256: 182e752d061a0027462db9ccb6979a0f91313f3b8edf4750c2bd5201a130c6fb
+SHA512: d1230baedb5da16c0a0fedf8e0a3ce33688934cda610c8589ad84bddcc28180b215e287d6f0d399d66d1b17c7bc909b5e20c7c9e92e5ac532fbdc2369b9341f1
+Homepage: https://www.gnu.org/software/tar/
+Description: GNU tar for manipulating tar archives
+
+Package: tcl
+Architecture: arm
+Version: 9.1.0
+Maintainer: @termux
+Installed-Size: 7752
+Depends: zlib
+Breaks: tcl-dev, tcl-static
+Replaces: tcl-dev, tcl-static
+Filename: pool/tcl_9.1.0_arm.deb
+Size: 2538140
+MD5sum: 7ccbeed52cfe6cfc3013ed48acf43b89
+SHA1: 504caa1a9d22bde082e39f53d9820926e35dbffc
+SHA256: 7857a3cda770e9d193556222b6050d3e4e4a9611767ce07348a85a55348f0e00
+SHA512: 35b6d6683bf15514780a7b4f414dc42549e9c804a741c8b087a632362c6ab519e1e054680e78b202f86ab24f9c324432e4812eafe00930ab7b34700b1ca04efe
+Homepage: https://www.tcl-lang.org/
+Description: Powerful but easy to learn dynamic programming language
+
+Package: termux-am-socket
+Architecture: arm
+Version: 1.5.0-1
+Maintainer: @termux
+Installed-Size: 60
+Depends: libc++
+Filename: pool/termux-am-socket_1.5.0-1_arm.deb
+Size: 6868
+MD5sum: e2b3025c0bfb74e0c12b830db4dd936f
+SHA1: 429e02a391e982b35830e19444dc1904ba3fc869
+SHA256: 03112822a368106ad4b620048c9d685e6264bca05ab3839a9c8607c706a82b36
+SHA512: 411f424b8fd3b05e0c99c08f4edf9bba427f95a02ef0d7166e96f1f4825a319aec9599cf3958dd4e6032991481fb5cabd9a7f500287c40fd7bbd59eb5986d644
+Homepage: https://github.com/termux/termux-am-socket
+Description: A faster version of am with less features that only works while Termux is running
+
+Package: termux-am
+Architecture: all
+Version: 0.8.1
+Maintainer: Michal Bednarski @michalbednarski
+Installed-Size: 620
+Conflicts: termux-tools (<< 0.51)
+Filename: pool/termux-am_0.8.1_all.deb
+Size: 575868
+MD5sum: 57259ff79d9a62ec407f4315e6d4669f
+SHA1: 66aca1cc0397533bc3d2199e7e6858f70c2e9cae
+SHA256: 0ee581ca4988b943ad444e4cf478b19439b4bb671b917317006b19c741583aa1
+SHA512: 358319e63d4c3eac6268572743ee76095e65e439abc35bb23f3adeb86a2e530a9967c52fbca0744687f8ccc3da845bd21f1d5a0b60f0c5ffa4c71823feb07e10
+Homepage: https://github.com/termux/TermuxAm
+Description: Android Oreo-compatible am command reimplementation
+
+Package: termux-core-static
+Architecture: arm
+Version: 0.4.0-1
+Maintainer: @termux
+Installed-Size: 100
+Depends: termux-core (= 0.4.0-1)
+Filename: pool/termux-core-static_0.4.0-1_arm.deb
+Size: 18836
+MD5sum: 7b6c312154aefc173cbecbed226c9814
+SHA1: 93a3d6025b444f837980f3ba9f824382740b009a
+SHA256: dc78fda40924af404d71a322e7b1d03fababb9d044058493a91e840da39e717a
+SHA512: 26d646ea6eef52fa5a551ca51e878199a273c3bb088992545e36d3b4a486e5f6c878af0f0ec46bd7460fe2b6f19e49cf552390740507f4becf325c045b423161
+Homepage: https://github.com/termux/termux-core-package
+Description: Static libraries for termux-core
+
+Package: termux-core
+Architecture: arm
+Version: 0.4.0-1
+Essential: yes
+Maintainer: @termux
+Installed-Size: 1768
+Filename: pool/termux-core_0.4.0-1_arm.deb
+Size: 223420
+MD5sum: b52ed305d5348c3134f228a1a43a8c11
+SHA1: 390a100bcc9479afea3803213f714133385ffbdc
+SHA256: f54af089ae7bc04fa4189699427a3e8aa665a9da7e444d0e9939a42998474266
+SHA512: 14bfc949f9841892244ea7c07436b4ddf07ff85b914acf3f78f47ca01cf4ae84f48433488409c25f10db091d9ed1b8f938c4c66e6d17cfb44944345196de7ce9
+Homepage: https://github.com/termux/termux-core-package
+Description: Utils and libraries for Termux core
+
+Package: termux-exec-static
+Architecture: arm
+Version: 1:2.5.0-1
+Maintainer: @termux
+Installed-Size: 60
+Depends: termux-exec (= 1:2.5.0-1)
+Filename: pool/termux-exec-static_1:2.5.0-1_arm.deb
+Size: 10396
+MD5sum: 6ea88997c459e1d61334ff55f2c70f2c
+SHA1: c6902620853178873044179f1e60a92c16e1fcc9
+SHA256: ce085cded52239289151394a4f9cb8bffa60bef2d43f4651b18fb9c2acb2cc2c
+SHA512: 2763f0899388884eae38fc64d22c7392da72f2905ede743f157d5de263152789e0a71f189b058f50901ad1888350e7096339c86b3b424169cb8288f16962f00a
+Homepage: https://github.com/termux/termux-exec-package
+Description: Static libraries for termux-exec
+
+Package: termux-exec
+Architecture: arm
+Version: 1:2.5.0-1
+Essential: yes
+Maintainer: @termux
+Installed-Size: 1776
+Filename: pool/termux-exec_1:2.5.0-1_arm.deb
+Size: 362248
+MD5sum: b27e8f2e18b6d2af7cb5808d671308ea
+SHA1: 4d0461f6218c055f7734b54e4bee8cdd028851b6
+SHA256: 6003f04a351292ac949e7f9afecfddc0c7a07f99d59b3b05283eda2f0048ed5e
+SHA512: 00f8f42eb10e481d4b0376f9f96ee9b96429d1e965d3a36ac1fec558321d7ce2cc7ea104b4550045b65a16c9016bacf1de76e7af55337fec9e4472323f16e28d
+Homepage: https://github.com/termux/termux-exec-package
+Description: Utils and libraries for Termux exec including a LD_PRELOAD shared library for proper functioning of the Termux execution environment
+
+Package: termux-keyring
+Architecture: all
+Version: 3.15
+Essential: yes
+Maintainer: @termux
+Installed-Size: 196
+Filename: pool/termux-keyring_3.15_all.deb
+Size: 47728
+MD5sum: 86f8d5aeb40c4ac049cf335bb45df71c
+SHA1: c74843b1d745429a7f838b8934223945711b66f4
+SHA256: 1ed5ecb8659a31b1da302d3a0786cfdb5ff7bec13d1c950c11702203e07778cf
+SHA512: 93ccebf82ddc2b3afa04c56aa074714b838597cb939b4a3e1e2817102299ec5bbc1341774a1175b1eff7e20ad8305d797f6f297a804ddd5c8ad73234946c70ca
+Homepage: https://github.com/termux
+Description: GPG public keys for the official Termux repositories
+
+Package: termux-licenses
+Architecture: all
+Version: 2.2
+Essential: yes
+Maintainer: @termux
+Installed-Size: 372
+Filename: pool/termux-licenses_2.2_all.deb
+Size: 52296
+MD5sum: 08e5eb863c0f0898cd71215296c93e3c
+SHA1: f0ea7ab9978d6f6aa70a41ea2b68e506eccae81e
+SHA256: b84b7097e884e57f8d54b3d21d61b267f864be12928bc40176d6c5528bdd366d
+SHA512: 115818c46dad1babd3d93590ac078439d09b43b902a769237951d84d9d827a484bfe66ab3f69925771daa867031dc9c266c7a67d941aeee6b4a72451a132ee76
+Homepage: https://termux.dev
+Description: Contains LICENSE files for common licenses
+
+Package: termux-tools
+Architecture: arm
+Version: 1.46.0+really1.45.0-1
+Essential: yes
+Maintainer: @termux
+Installed-Size: 552
+Depends: bzip2, coreutils, curl, dash, diffutils, findutils, gawk, grep, gzip, less, procps, psmisc, sed, tar, termux-am (>= 0.8.0), termux-am-socket (>= 1.5.0), termux-core, termux-exec, util-linux, xz-utils, dialog
+Recommends: ed, dos2unix, inetutils, net-tools, patch, unzip
+Suggests: termux-api
+Conflicts: procps (<< 3.3.15-2)
+Breaks: termux-keyring (<< 1.9)
+Filename: pool/termux-tools_1.46.0+really1.45.0-1_arm.deb
+Size: 33492
+MD5sum: 543e404a5deb95a16a732f544a7f6fab
+SHA1: b34f92958b4589535515cdcc83db232fb033bc0c
+SHA256: 4c1822e1655e62d2054f1c48435dbe28c08913fe26091e5fa724bb7495b679ee
+SHA512: ab6cffef607c027ec07527c2245b1a76ae7f27ca12ca147e2954c1560dd61a54a754ae89d92bc59c204df559fd59be563dd4a3ff71238ba71f4e6de118f5a527
+Homepage: https://termux.dev/
+Description: Basic system tools for Termux
+
+Package: tor
+Architecture: arm
+Version: 0.4.9.18-1
+Maintainer: @termux
+Installed-Size: 29908
+Depends: libevent, liblzma, openssl, resolv-conf, zlib
+Filename: pool/tor_0.4.9.18-1_arm.deb
+Size: 3644284
+MD5sum: 891380c6f54fdea5f54f029d4ee4d597
+SHA1: 4ecf0d74ea0a8dda24a35a9481aaed70a8e5a393
+SHA256: f3ee2f2fba5491aa5ea9dcf738cfe90357747e20af69739266c8c9db30510ae2
+SHA512: 893b91d9f7cb390d3a9071f4be629b5068e27a320e8c3237e508204614bfdd680edada96fda0e7f0878d1bfa11f89e8f8c74d00f73e199a0cf7165e7a2d75d53
+Homepage: https://www.torproject.org
+Description: The Onion Router anonymizing overlay network
+
+Package: unbound
+Architecture: arm
+Version: 1.26.3-1
+Maintainer: @termux
+Installed-Size: 2640
+Depends: libexpat, libunbound (= 1.26.3-1)
+Filename: pool/unbound_1.26.3-1_arm.deb
+Size: 602472
+MD5sum: 30c6e172205bc39e683567cccb78b39d
+SHA1: 80fdc1bbf5878fcb6406377068ac430bdf0f535e
+SHA256: 72aa98ae0cd3a9db90b11a9f4c865261e5aededfa8f00bb6ddd3a1521a182770
+SHA512: c909c325f8f577939654ae124251352266eed41a2e6d7b6d3a9baf48610e8b641eb74250fa57ae298aa4661fde8a4123e59442405caf01084306e822bbb956cd
+Homepage: https://unbound.net/
+Description: Unbound command-line tools
+
+Package: unzip
+Architecture: arm
+Version: 6.0-11
+Maintainer: @termux
+Installed-Size: 276
+Depends: libbz2
+Filename: pool/unzip_6.0-11_arm.deb
+Size: 114232
+MD5sum: 0b336cfab52a3a0154345c26d0598d14
+SHA1: dcdebbe631fc0887bed4ade32af5f3b9a9f7b198
+SHA256: 4e0e673b5c7ab634995d6f340f282ef60f5407d204ad405280299508e0aa2284
+SHA512: e2661cfa7735aa7d19a711d8526260dd820cafd685fdbe1c6d93bd939a26bcc04c4029ee62ae5b9655a51ac317be924c9f463db3aa01a2cbdfbf237d3a9ba526
+Homepage: https://sourceforge.net/projects/infozip/
+Description: Tools for working with zip files
+
+Package: util-linux-static
+Architecture: arm
+Version: 2.42.4
+Maintainer: @termux
+Installed-Size: 2280
+Depends: util-linux (= 2.42.4)
+Filename: pool/util-linux-static_2.42.4_arm.deb
+Size: 439092
+MD5sum: c610bfe6e302390ef9e4c58a42500ded
+SHA1: d0d8cf219fa06a5f94a05ee181aee1a0465c77d2
+SHA256: 6133e497dc569f20963ec0e98a16e81777d288b13e58f7eb3b86d2e24104fa3e
+SHA512: 319a81d976bfbf423e309a3ae344f51976b7889d0623834618857e3582f52d13795325e82d77e03964be54072fdf4d5f00b49541d18d0c89a2836a787b75291a
+Homepage: https://en.wikipedia.org/wiki/Util-linux
+Description: Static libraries for util-linux
+
+Package: util-linux
+Architecture: arm
+Version: 2.42.4
+Essential: yes
+Maintainer: @termux
+Installed-Size: 3284
+Depends: libandroid-glob, libandroid-posix-semaphore, libcap-ng, libsmartcols, ncurses, zlib
+Breaks: util-linux-dev
+Replaces: util-linux-dev
+Filename: pool/util-linux_2.42.4_arm.deb
+Size: 714228
+MD5sum: 0417286071bdb16aefe731fbf48b82b0
+SHA1: 67d3ceb8f55cd8ee99cc49775469ffe8be824c63
+SHA256: d5781b89f9b22c4ee568b7b2a47c5a68edf028373be1f96ce950dfc8a81492d0
+SHA512: eed4062305370425d503541da2b617a18bb4b603bfa7805d2be6cfb03ce3404b969c0f8bd91c32fbbd03566dfcc48528b07d5cdd3a84a0c5a5b58deba2724095
+Homepage: https://en.wikipedia.org/wiki/Util-linux
+Description: Miscellaneous system utilities
+
+Package: uuid-utils
+Architecture: arm
+Version: 2.42.4
+Maintainer: @termux
+Installed-Size: 204
+Depends: libsmartcols, libuuid
+Filename: pool/uuid-utils_2.42.4_arm.deb
+Size: 38016
+MD5sum: 63ccbfdc4fc8f40a05c630b277fbae1e
+SHA1: 3d6c1d6beb2b4e9504969257689f0728ed6cb7d5
+SHA256: 8d0ab493b281b658db27dfccc7a17f3a8e3ac0a03f3e2077c066b4f4ac5c9de7
+SHA512: 0606d010acf2d2a5316f67fe1f46e4ab3c62a52f3751b179490862c6fa32208ee1e0563f29cfe986ba06e5a54ec9a765e5ab680294d73b055191d2ab71040845
+Homepage: https://en.wikipedia.org/wiki/Util-linux
+Description: Utilities for handling universally unique identifiers
+
+Package: xsltproc
+Architecture: arm
+Version: 1.1.45-1
+Maintainer: @termux
+Installed-Size: 60
+Depends: libxslt (= 1.1.45-1)
+Filename: pool/xsltproc_1.1.45-1_arm.deb
+Size: 11332
+MD5sum: 479e54cca7591d76a5dff9b7ce016f50
+SHA1: e5341a347a823a052227430eea25e4a8a52b25dc
+SHA256: 6a0f9d019f5a151faf2fcd40839381adcbe523a53ce0c541a9e6164bac82798d
+SHA512: e1273c6cdfbdbba9cb6f5dc60d15bade5fd25e7d3b65eb95d1d7d3a855ff221b24561592fb50e63c699eaf3569257c56414b86c598fb279a2d1a0ac93842e703
+Homepage: http://xmlsoft.org/libxslt/
+Description: XSLT command line processor
+
+Package: xxhash-static
+Architecture: arm
+Version: 0.8.4
+Maintainer: @termux
+Installed-Size: 48
+Depends: xxhash (= 0.8.4)
+Filename: pool/xxhash-static_0.8.4_arm.deb
+Size: 9308
+MD5sum: 52b7deeb9c8fa88e191d4e5148286cc4
+SHA1: dc0c4a881a9d65f5f4679d5cda6935bed3f55b38
+SHA256: 92a86c6eb7a2e630c795a5dc3a7cd36cc2a6d9b8fe8771d8dc736adf67c87808
+SHA512: adfeaf5aaeb061300c35bdd0a31c34a68980d7de576c5c10a2e160d34ea11a4eb391c08952fe1b69d70986707c183cf23d82e67066f207f36c96c14c91dc026a
+Homepage: https://cyan4973.github.io/xxHash/
+Description: Static libraries for xxhash
+
+Package: xxhash
+Architecture: arm
+Version: 0.8.4
+Maintainer: @termux
+Installed-Size: 408
+Filename: pool/xxhash_0.8.4_arm.deb
+Size: 80000
+MD5sum: 2fb3690370abffdcef11ebcdaeb638fb
+SHA1: ca9eb68ba6034ccdac1e818bf74b0cb0f265d96d
+SHA256: 5bc34aa21e44d65bbe2dfccc86969d5532cf402234f002252450bffb1d43126f
+SHA512: 654763bca3a8270cf7ea596acc802945bf70f823a3277bbd1ff91f2e3a24bf8bdd296dbead667c3603fff6503645d7cc46836ccfe3c1add3ad2a147575cdbf1b
+Homepage: https://cyan4973.github.io/xxHash/
+Description: Extremely fast non-cryptographic hash algorithm
+
+Package: xz-utils
+Architecture: arm
+Version: 5.8.5
+Essential: yes
+Maintainer: @termux
+Installed-Size: 204
+Depends: liblzma (= 5.8.5)
+Filename: pool/xz-utils_5.8.5_arm.deb
+Size: 70056
+MD5sum: 55ef23f7908eedfba673ee36960b855a
+SHA1: 8a378ed61e4850f1d366e772e9c2597c62d83ec6
+SHA256: c218338f890611be5d972d517f7d571a39974e5140da51cd4a3de85de493862e
+SHA512: 5505940306222b3036ffb43588f2de800697a9146c3f635d37207a5414c8ef4928185b9d15dcce8e3d6575ebdc42c33a12165d3b94c5160d2fdfa583d30cb9f8
+Homepage: https://tukaani.org/xz/
+Description: XZ-format compression tools
+
+Package: zlib-static
+Architecture: arm
+Version: 1.4
+Maintainer: @termux
+Installed-Size: 108
+Depends: zlib (= 1.4)
+Filename: pool/zlib-static_1.4_arm.deb
+Size: 36212
+MD5sum: 035346412c575f611f17c73b9cd995a6
+SHA1: 4e988452108fbb548eaed98c4753184caa38bf32
+SHA256: 30283b2f80def2869175512d298647a6a6094a264a01ac1e142af8fe68460c27
+SHA512: 79949f5a8a31732b3276f8e158cb5da4674c9d2c67825a6a845172929d256fcec550abaea2fda8ca6a3d83c764d7c9b4f46c14751e3a6246c64684fe3dd96ce3
+Homepage: https://www.zlib.net/
+Description: Static libraries for zlib
+
+Package: zlib
+Architecture: arm
+Version: 1.4
+Maintainer: @termux
+Installed-Size: 248
+Breaks: ndk-sysroot (<< 19b-3), zlib-dev
+Replaces: ndk-sysroot (<< 19b-3), zlib-dev
+Filename: pool/zlib_1.4_arm.deb
+Size: 64232
+MD5sum: 9fd9d4796e8f93d16f8bbb0339500c01
+SHA1: 52a45c1200723eb128de0dba0f62d414bb7177df
+SHA256: 129d9fa4450df73f52adf0e31f6b604e8b2128c23f1a0fc9e3ad5b6f026c1a9b
+SHA512: 0b9710d599bebfe5d7f6cd31f5b1486263a93141f203c9c286e8e169db098cdb10c0bb53cebb6f2eb9a1448f9bb80d70fdf035a58df6d39d6da85e1816085567
+Homepage: https://www.zlib.net/
+Description: Compression library implementing the deflate compression method found in gzip and PKZIP
+
+Package: zstd
+Architecture: arm
+Version: 1.6.0
+Maintainer: @termux
+Installed-Size: 992
+Depends: liblzma, zlib
+Breaks: zstd-dev
+Replaces: zstd-dev
+Filename: pool/zstd_1.6.0_arm.deb
+Size: 376764
+MD5sum: 6780a960846c6d815f2d3d5dc65fbf5a
+SHA1: 96f8bb04ebb7b6223d4eac42f2005557b38ba5aa
+SHA256: d939171b1ccb1c151c53dfeeeeac8dfa6454d6f3dd2db1f388eff37303738e12
+SHA512: 83c046fb241d53f2f8f656f1298e57308bee08907bcdbfe43fe62f99c448ef8f20f0ae2d2276c9a83054ad8e88413f947e824c9cd80a179dad7ff453f28fa372
+Homepage: https://github.com/facebook/zstd
+Description: Zstandard compression
+
