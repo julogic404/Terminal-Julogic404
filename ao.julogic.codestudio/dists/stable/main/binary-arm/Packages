@@ -838,10 +838,10 @@ Installed-Size: 64
 Depends: libandroid-support (= 29-1)
 Filename: pool/libandroid-support-static_29-1_arm.deb
 Size: 8160
-MD5sum: f22050401f6494f5298bbc19cccfcdda
-SHA1: ab9b264eb07342ff88bf0e428015723b64a90c80
-SHA256: f8df4c50d00f560a32a21a622a537254b6b4659ae665d5bbf571b38e75fc9e1f
-SHA512: d32417edd47d35b54f2340197251f794ea55c957c89808117ffbd6d12fc485364e0c24b2d70a7034b9b56069d2d876847312d332fbd24eb92e65203b9ec91e73
+MD5sum: 194299f1341ace0f25aa384c732ede2d
+SHA1: 39a2b715d2e6e6985d10d297b8060dd5509066d6
+SHA256: 7bbc8d26e3493a4f4c87917e8e37473fff3d75ae7a6d2cdea34fad090a144f3f
+SHA512: 24303004084b5cf89445f82a462930dc5a5001cd92e91bd9b13de57600c0da86f66dc18a22e8f00cae27da3e8a714f3bb6dae54d1a454fbe07906a13e89c3d38
 Homepage: https://github.com/termux/libandroid-support
 Description: Static libraries for libandroid-support
 
@@ -852,11 +852,11 @@ Essential: yes
 Maintainer: @termux
 Installed-Size: 72
 Filename: pool/libandroid-support_29-1_arm.deb
-Size: 10424
-MD5sum: 8d1bd2f740a6a19df509411c703b76a7
-SHA1: 629338d30b28e80ca26768ad5f25fe2d88a94d92
-SHA256: f342c1a9e5c5891cab388b95a0437ffc18f5498dab9947dbc3d6d54adbb5cdaf
-SHA512: d4a3844ed6beebeca215ae9fe06541c26d684b6b95deb00e76a6c0785b3bf520f555eb98cfa816e5c7eae8e176d5de400153523b65bbfa7d207d8cb2eb5336d5
+Size: 10408
+MD5sum: 84b216881b4c087b8b6422ce18131ada
+SHA1: 45eaa33d2bc31eedb9252719699a7275bdd61d33
+SHA256: e87a5d5f075bf4c5528e1e160874bd58fbe6f9b46294d9022e6dba8a38de02f9
+SHA512: e43dad949f2aac7a333949376b82858dcb2fe6e48684e9bdb2b01199665985c1e08ebe8336c9ccabb80e34c49c9dd8fabbd12165486868d71c94e2c46d06fc77
 Homepage: https://github.com/termux/libandroid-support
 Description: Library extending the Android C library (Bionic) for additional multibyte, locale and math support
 
@@ -2889,6 +2889,21 @@ SHA256: f3ee2f2fba5491aa5ea9dcf738cfe90357747e20af69739266c8c9db30510ae2
 SHA512: 893b91d9f7cb390d3a9071f4be629b5068e27a320e8c3237e508204614bfdd680edada96fda0e7f0878d1bfa11f89e8f8c74d00f73e199a0cf7165e7a2d75d53
 Homepage: https://www.torproject.org
 Description: The Onion Router anonymizing overlay network
+
+Package: tree
+Architecture: arm
+Version: 2.3.2
+Maintainer: @termux
+Installed-Size: 116
+Depends: libandroid-support
+Filename: pool/tree_2.3.2_arm.deb
+Size: 34208
+MD5sum: 07d9532edc124bc0205c6bb84ea0f419
+SHA1: f89f52e16d13efda45198b2d3bcd59301a50585d
+SHA256: ccd36162e7d05ade1066920f9d71d675a348c0b0b77538d82a994028d73b7285
+SHA512: a2e4175c94378aa18174904a00227878d2d62d295f3d5942cfb7f93b61d02c24643569815fc9284fb593a189e5d97ad1b06dcee16639fce9ea5654a8a23c13af
+Homepage: https://gitlab.com/OldManProgrammer/unix-tree
+Description: Recursive directory lister producing a depth indented listing of files
 
 Package: unbound
 Architecture: arm
