@@ -17,6 +17,7 @@ internal object Bootstrap {
     }
 
     private class Leitor(private val dados: ByteBuffer) : InputStream() {
+        override fun available(): Int = dados.remaining() // usado para medir o progresso
         override fun read(): Int = if (dados.hasRemaining()) dados.get().toInt() and 0xFF else -1
 
         override fun read(b: ByteArray, off: Int, len: Int): Int {

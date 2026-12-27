@@ -23,6 +23,14 @@ internal object Ambiente {
     var falhou = false
         private set
 
+    /** Progresso da instalação em curso (0–100) e o último ficheiro extraído. */
+    @Volatile var percentagem = 0
+        private set
+    @Volatile var passo = ""
+        private set
+
+    val aInstalar get() = pendentes.isNotEmpty()
+
     // O caminho tem de ser /data/data/<pacote> (o compilado), e não /data/user/0/<pacote>.
     fun dados(ctx: Context) = "/data/data/${ctx.packageName}"
     fun ficheiros(ctx: Context) = File(dados(ctx), "files")
@@ -49,6 +57,8 @@ internal object Ambiente {
         val app = ctx.applicationContext
         pendentes.add(aoTerminar)
         if (pendentes.size > 1) return // já há uma instalação a correr
+        percentagem = 0
+        passo = ""
         Thread {
             val erro = try {
                 extrair(app)
@@ -81,10 +91,18 @@ internal object Ambiente {
             return f
         }
 
-        ZipInputStream(Bootstrap.abrir()).use { zip ->
+        val origem = Bootstrap.abrir()
+        val total = origem.available().coerceAtLeast(1)
+        fun medir() {
+            percentagem = ((total - origem.available()) * 100L / total).toInt().coerceIn(0, 99)
+        }
+        val bloco = ByteArray(64 * 1024)
+        ZipInputStream(origem).use { zip ->
             while (true) {
                 val entrada = zip.nextEntry ?: break
                 val nome = entrada.name
+                passo = nome
+                medir()
                 if (nome == "SYMLINKS.txt") {
                     zip.readBytes().toString(Charsets.UTF_8).lineSequence()
                         .filter { it.isNotBlank() }
@@ -97,13 +115,21 @@ internal object Ambiente {
                     destino(nome).mkdirs()
                 } else {
                     val f = destino(nome)
-                    f.outputStream().use { zip.copyTo(it) }
+                    f.outputStream().use { saida ->
+                        while (true) {
+                            val n = zip.read(bloco)
+                            if (n < 0) break
+                            saida.write(bloco, 0, n)
+                            medir()
+                        }
+                    }
                     if (nome.startsWith("bin/") || nome.startsWith("libexec") || nome.startsWith("lib/apt/")) {
                         Os.chmod(f.path, 448) // 0700
                     }
                 }
             }
         }
+        passo = "a criar ligações e a ativar o ambiente"
         check(ligacoes.isNotEmpty()) { "bootstrap incompleto (sem SYMLINKS.txt)" }
         ligacoes.forEach { (alvo, ligacao) -> Os.symlink(alvo, ligacao.path) }
 

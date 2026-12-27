@@ -49,16 +49,70 @@
             android:textSize="20sp" />
     </LinearLayout>
 
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
     <com.termux.view.TerminalView
         android:id="@+id/jlt_vista"
         android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1"
+        android:layout_height="match_parent"
         android:focusable="true"
         android:focusableInTouchMode="true"
         android:importantForAutofill="no"
         android:paddingStart="4dp"
         android:paddingEnd="4dp" />
+
+        <!-- Primeira abertura: progresso da preparação -->
+        <LinearLayout
+            android:id="@+id/jlt_preparacao"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/jlt_fundo"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/jlt_prep_titulo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:textColor="@color/jlt_destaque"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <ProgressBar
+                android:id="@+id/jlt_prep_barra"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:max="100" />
+
+            <TextView
+                android:id="@+id/jlt_prep_detalhe"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="center"
+                android:maxLines="4"
+                android:textColor="@color/jlt_texto_suave"
+                android:textSize="12sp" />
+
+            <Button
+                android:id="@+id/jlt_prep_botao"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textAllCaps="false"
+                android:visibility="gone" />
+        </LinearLayout>
+    </FrameLayout>
 
     <EditText
         android:id="@+id/jlt_texto"

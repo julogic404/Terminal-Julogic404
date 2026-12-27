@@ -25,4 +25,10 @@
     <string name="jlt_a_instalar">A preparar o ambiente do terminal…</string>
     <string name="jlt_instalacao_falhou">Falha ao preparar o ambiente: %1$s</string>
     <string name="jlt_requer_android7">O terminal requer Android 7.0 ou superior.</string>
+    <string name="jlt_progresso">%1$d%% · %2$s</string>
+    <string name="jlt_pronto">✓ Ambiente pronto</string>
+    <string name="jlt_pronto_detalhe">A preparação terminou.</string>
+    <string name="jlt_abrir_terminal">Abrir terminal</string>
+    <string name="jlt_prep_falhou">A preparação falhou</string>
+    <string name="jlt_usar_shell">Usar o shell do Android</string>
 </resources>

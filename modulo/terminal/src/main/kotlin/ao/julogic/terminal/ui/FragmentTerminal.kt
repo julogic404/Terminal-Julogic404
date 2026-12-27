@@ -21,9 +21,11 @@ import android.view.View
 import android.view.ViewGroup
 import android.view.inputmethod.EditorInfo
 import android.view.inputmethod.InputMethodManager
+import android.widget.Button
 import android.widget.EditText
 import android.widget.LinearLayout
 import android.widget.PopupMenu
+import android.widget.ProgressBar
 import android.widget.TextView
 import android.widget.Toast
 import androidx.appcompat.app.AlertDialog
@@ -54,6 +56,8 @@ class FragmentTerminal : Fragment() {
     private var tamanhoTexto = 14f
     private var ctrlVolume = false
     private var avisouFim = false
+    /** O painel de preparação está visível: o ecrã não pode ser dado como terminado. */
+    private var aPreparar = false
 
     private val observador: () -> Unit = { atualizar() }
 
@@ -69,6 +73,7 @@ class FragmentTerminal : Fragment() {
         teclas = t
         sessao = null
         avisouFim = false
+        aPreparar = false
         tamanhoTexto = preferencias().getFloat(PREF_TAMANHO, 14f)
 
         v.setTerminalViewClient(clienteVista)
@@ -93,7 +98,7 @@ class FragmentTerminal : Fragment() {
 
         GestorSessoes.observar(observador)
         if (GestorSessoes.atual(grupo) == null) novaSessao() else atualizar()
-        v.postDelayed({ focar() }, 250)
+        v.postDelayed({ if (!aPreparar) focar() }, 250)
     }
 
     override fun onStart() {
@@ -114,17 +119,9 @@ class FragmentTerminal : Fragment() {
     // ------------------------------------------------------------------ sessões
 
     fun novaSessao() {
-        val ctx = requireContext()
-        if (Ambiente.precisaInstalar(ctx)) {
-            avisar(getString(R.string.jlt_a_instalar))
-            Ambiente.instalar(ctx) { erro ->
-                if (!isAdded || view == null) return@instalar
-                if (erro != null) avisar(getString(R.string.jlt_instalacao_falhou, erro))
-                if (!GestorSessoes.temSessoes(grupo) && !isStateSaved) {
-                    novaSessao()
-                    atualizar()
-                }
-            }
+        if (aPreparar) return
+        if (Ambiente.precisaInstalar(requireContext())) {
+            preparar()
             return
         }
         val args = requireArguments()
@@ -137,12 +134,61 @@ class FragmentTerminal : Fragment() {
         if (criada == null) avisar(getString(R.string.jlt_limite_sessoes))
     }
 
+    // ------------------------------------------------------------------ primeira abertura
+
+    /** Mostra o progresso da preparação e só abre o shell quando o utilizador vir que acabou. */
+    private fun preparar() {
+        val raiz = view ?: return
+        val painel = raiz.findViewById<View>(R.id.jlt_preparacao)
+        val titulo = raiz.findViewById<TextView>(R.id.jlt_prep_titulo)
+        val barra = raiz.findViewById<ProgressBar>(R.id.jlt_prep_barra)
+        val detalhe = raiz.findViewById<TextView>(R.id.jlt_prep_detalhe)
+        val botao = raiz.findViewById<Button>(R.id.jlt_prep_botao)
+        aPreparar = true
+        painel.visibility = View.VISIBLE
+        painel.keepScreenOn = true
+        botao.visibility = View.GONE
+        titulo.setText(R.string.jlt_a_instalar)
+
+        val acompanhar = object : Runnable {
+            override fun run() {
+                if (view !== raiz || !Ambiente.aInstalar) return
+                barra.progress = Ambiente.percentagem
+                detalhe.text = getString(R.string.jlt_progresso, Ambiente.percentagem, Ambiente.passo)
+                painel.postDelayed(this, 200)
+            }
+        }
+        Ambiente.instalar(requireContext()) { erro ->
+            if (view !== raiz) return@instalar
+            painel.keepScreenOn = false
+            if (erro == null) {
+                barra.progress = 100
+                titulo.setText(R.string.jlt_pronto)
+                detalhe.setText(R.string.jlt_pronto_detalhe)
+                botao.setText(R.string.jlt_abrir_terminal)
+            } else {
+                titulo.setText(R.string.jlt_prep_falhou)
+                detalhe.text = getString(R.string.jlt_instalacao_falhou, erro)
+                botao.setText(R.string.jlt_usar_shell)
+            }
+            botao.visibility = View.VISIBLE
+            botao.setOnClickListener {
+                aPreparar = false
+                painel.visibility = View.GONE
+                if (!GestorSessoes.temSessoes(grupo)) novaSessao()
+                atualizar()
+                focar()
+            }
+        }
+        painel.post(acompanhar)
+    }
+
     /** Liga o ecrã à sessão escolhida e redesenha os separadores. */
     private fun atualizar() {
         val v = vista ?: return
         val escolhida = GestorSessoes.atual(grupo)
         if (escolhida == null) {
-            if (!avisouFim && !isStateSaved) {
+            if (!aPreparar && !avisouFim && !isStateSaved) {
                 avisouFim = true
                 v.post { if (isAdded) anfitriao()?.terminalTerminou() }
             }
