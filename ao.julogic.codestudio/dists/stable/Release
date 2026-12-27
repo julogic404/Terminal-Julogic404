@@ -1,19 +1,27 @@
-Architectures: arm 
+Architectures: aarch64 arm 
 Codename: stable
 Components: main
-Date: Sun, 27 Dec 2026 00:20:44 +0000
+Date: Sun, 27 Dec 2026 01:18:58 +0000
 Label: JuLogic Terminal
 Origin: JuLogic
 Suite: stable
 MD5Sum:
- 87a2d35d0e159f708dd4089b46014d05           119609 main/binary-arm/Packages
- e405bca036eabab147c27bad5c808281            46889 main/binary-arm/Packages.gz
+ 45c7c9fe623f302619d69f7e95000be6           121099 main/binary-aarch64/Packages
+ 3f88c3bd154e27c2dda349ce24a4b3ed            46962 main/binary-aarch64/Packages.gz
+ 160d8c52a56c52b623afd5c341087391           119609 main/binary-arm/Packages
+ 3056c50d043ebe721aa8a3d527633388            46892 main/binary-arm/Packages.gz
 SHA1:
- 27508da7e1e104907c33197981710375f970d572           119609 main/binary-arm/Packages
- dc8d2efd775f55ddea4e38b2ce045c6195f961c9            46889 main/binary-arm/Packages.gz
+ d26339df11325b9f661c34ff1b4f47bdb5547f59           121099 main/binary-aarch64/Packages
+ 260788de0d262beb7553fe1ec4b1cb2ff9520729            46962 main/binary-aarch64/Packages.gz
+ 8d7b74c30c368ba2a1e46a45e9d80f6020b05f77           119609 main/binary-arm/Packages
+ b870f80b61b22f989f98e3d25e7fa04e6f25bb79            46892 main/binary-arm/Packages.gz
 SHA256:
- 03e267c1a355fcf3a41ad87b9f780131fb7a4df9c674857798db9d7e37116b5a           119609 main/binary-arm/Packages
- 5c886a200233d7a3c275d3bbf42fd7e017e9ef3422899518e97d162a5f94ec3f            46889 main/binary-arm/Packages.gz
+ 71859217ff2fd71c6cbe601901aa405a455ac7f4d109f68c7de7b5380ad76d81           121099 main/binary-aarch64/Packages
+ b61e0069cd3bc9462a09de206dedf5467385dd420ec47bf19753df7e30c44b55            46962 main/binary-aarch64/Packages.gz
+ b00d86f3174f28888b8eda427d9076d32ffcd550479b815c7f8bc951ca57dcf0           119609 main/binary-arm/Packages
+ 5887fff45898f911575a953f824de649c7d1921ea11a239c9c4d866555a06026            46892 main/binary-arm/Packages.gz
 SHA512:
- 3ed1d992ed711d885425ed8434b1f537c9444fd00eb62554771152aee2859b496d82a8bbf73de3edc527ca2f7e3f91b2b6c05a9e9c37185e3fa8bc20c8a26a6c           119609 main/binary-arm/Packages
- 53c09264ff0f7d12e51f3ec6feffef8308d3b14fb9bfc08bee895f10f58e9910406a12b6589f4e1a2030e9077a4a678f7e51d3d6a18227e9e0eed763a757318b            46889 main/binary-arm/Packages.gz
+ dbd66002d996e8162aea3d2633654a735028cd89ed2c8d5bc7939355423f2adcfc3324489062390369099ae38c84c529fccb95c61a109c57d1a4b718d1be1346           121099 main/binary-aarch64/Packages
+ b8b90e847337961c9c3771e168deb93f2e99301bd3d8395e22e3a80b771c6cc3bf90ebe99c64c3e4701854c194eccd619df09db5f9df282444eadcb7f4bcce91            46962 main/binary-aarch64/Packages.gz
+ 0b2f614f87b95dec83dd778705658c83496cb0b9b22fe165b4887322e32eab6bd54edb80d1b7db6a0c66e31a3e43cd789a057a65b8cfc774e51283575d9d1e7e           119609 main/binary-arm/Packages
+ 630ec40a5d4f935ff5c1b0415d38eb32d99f573a7e6b1c77a00da879c5bf72e8236472dcbfd73c345fd61e4b37a5e56843d1647475a263cc484d55a07e2164be            46892 main/binary-arm/Packages.gz
