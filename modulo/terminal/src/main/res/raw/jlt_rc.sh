@@ -19,7 +19,19 @@ _jl_cwd() {
         *) printf '%s' "$PWD" ;;
     esac
 }
-PS1='$(printf "\033[1;32m")$(_jl_cwd)$(printf "\033[0m") $ '
+# Os códigos de cor têm de ser marcados como "sem largura", senão o shell perde a posição
+# do cursor e escreve por cima do caminho.
+if [ -n "$BASH_VERSION" ]; then
+    PS1='\[\e[1;32m\]$(_jl_cwd)\[\e[0m\] \$ '
+    # O prompt começa sempre numa linha nova, mesmo que a saída não termine com uma.
+    PROMPT_COMMAND='printf "%*s\r" "$((${COLUMNS:-1} - 1))" ""'
+else
+    # mksh: o primeiro carácter seguido de CR passa a delimitar o que não ocupa espaço
+    _jl_d=$(printf '\001')
+    _jl_e=$(printf '\033')
+    PS1="$_jl_d$(printf '\r')$_jl_d$_jl_e[1;32m$_jl_d"'$(_jl_cwd)'"$_jl_d$_jl_e[0m$_jl_d \$ "
+    unset _jl_d _jl_e
+fi
 
 alias ll='ls -la'
 alias la='ls -A'
