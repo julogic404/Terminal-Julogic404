@@ -41,3 +41,9 @@ Secrets `APT_GPG_PRIVATE_KEY` e `APT_GPG_PASSPHRASE`. O módulo usa `[trusted=ye
 
 ## Personalizar
 `TerminalJulogic.config = ConfigTerminal(nome = "...", comandos = listOf(...))`
+
+## Documentos
+[Contribuir](CONTRIBUTING.md) · [Código de Conduta](CODE_OF_CONDUCT.md) · [Privacidade](PRIVACY.md) · [Segurança](SECURITY.md) · [Terceiros](THIRD_PARTY_NOTICES.md)
+
+## Licença
+Copyright 2026 JuLogic 404. Licenciado sob a [Apache License 2.0](LICENSE). Os binários de terceiros mantêm as suas licenças.

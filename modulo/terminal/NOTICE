@@ -1,0 +1,10 @@
+JuLogic Terminal
+Copyright 2026 JuLogic 404
+
+Este produto inclui software desenvolvido por JuLogic 404 (https://github.com/julogic404),
+licenciado ao abrigo da Apache License, Version 2.0.
+
+Utiliza os componentes terminal-view e terminal-emulator do projecto Termux
+(https://github.com/termux/termux-app), sob Apache License 2.0.
+
+Os binários do ambiente Linux mantêm as suas próprias licenças. Ver THIRD_PARTY_NOTICES.md.
