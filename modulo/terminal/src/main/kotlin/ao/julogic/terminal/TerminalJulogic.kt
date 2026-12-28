@@ -26,10 +26,10 @@ data class ComandoApp(val nome: String, val descricao: String)
  * terminal (por exemplo, no início do `onCreate` da atividade principal).
  */
 data class ConfigTerminal(
-    val nome: String = "julogic404",
+    val nome: String = "Julogic404",
     /** Texto do banner. Com letras sem desenho próprio é mostrado em texto simples. */
     val marca: String = "JuLogic404",
-    val repositorio: String = "https://github.com/julogic404",
+    val repositorio: String = "https://github.com/julogic404/Terminal-Julogic404",
     val shell: String = "/system/bin/sh",
     val linhasHistorico: Int = 3000,
     val maxSessoes: Int = 8,
