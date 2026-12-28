@@ -50,6 +50,7 @@ internal object AmbienteShell {
         if (nativo) {
             env.putAll(Ambiente.variaveis(ctx))
             env["JL_RC"] = rc.absolutePath      // carregado por etc/profile.d (bash)
+            env["ENV"] = rc.absolutePath        // se o login cair no sh do Android, mantém o banner
         } else {
             env["ENV"] = rc.absolutePath        // lido pelo shell interativo (mksh)
         }
