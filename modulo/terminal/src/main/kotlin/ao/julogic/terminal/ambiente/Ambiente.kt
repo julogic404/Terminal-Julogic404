@@ -16,6 +16,7 @@ import java.util.zip.ZipInputStream
 internal object Ambiente {
 
     private const val TAG = "Ambiente"
+    private const val PREFIXO_TERMUX = "/data/data/com.termux/"
     private val principal = Handler(Looper.getMainLooper())
     private val pendentes = ArrayList<(String?) -> Unit>()
 
@@ -139,6 +140,49 @@ internal object Ambiente {
         casa(ctx).mkdirs()
         File(prefixo, "tmp").mkdirs()
         File(prefixo, "etc/motd").writeText("") // o texto original fala do Termux
+        corrigirCaminhos(ctx)
+    }
+
+    /**
+     * Alguns scripts do bootstrap (login, pkg…) podem vir com o caminho do Termux. Sem isto o
+     * login cai no shell do Android, sem banner nem cores, e o pkg dá «Permission denied».
+     * Corrige uma vez, também em instalações já existentes.
+     */
+    private fun corrigirCaminhos(ctx: Context) {
+        val prefixo = prefixo(ctx)
+        val marca = File(prefixo, "etc/julogic-caminhos")
+        if (marca.exists()) return
+        val certo = "${dados(ctx)}/"
+        if (certo != PREFIXO_TERMUX) {
+            listOf("bin", "etc", "libexec", "var/lib/dpkg/info").forEach { corrigirPasta(File(prefixo, it), certo) }
+        }
+        marca.parentFile?.mkdirs()
+        marca.writeText("1\n")
+    }
+
+    /** Só ficheiros de texto; não segue ligações. Reescrever mantém as permissões. */
+    private fun corrigirPasta(f: File, certo: String) {
+        val ligacao = try {
+            Os.readlink(f.path); true
+        } catch (e: Exception) {
+            false
+        }
+        if (ligacao) return
+        if (f.isDirectory) {
+            f.listFiles()?.forEach { corrigirPasta(it, certo) }
+            return
+        }
+        if (!f.isFile || f.length() > 512 * 1024) return
+        try {
+            val bytes = f.readBytes()
+            if (bytes.any { it == 0.toByte() }) return // binário
+            val texto = String(bytes, Charsets.ISO_8859_1) // byte a byte: não altera o resto
+            if (PREFIXO_TERMUX in texto) {
+                f.writeBytes(texto.replace(PREFIXO_TERMUX, certo).toByteArray(Charsets.ISO_8859_1))
+            }
+        } catch (e: Exception) {
+            Log.w(TAG, "não corrigi ${f.path}", e)
+        }
     }
 
     /** Apaga sem seguir ligações simbólicas. */
@@ -155,6 +199,7 @@ internal object Ambiente {
     /** Repositório próprio, cache e comandos extra. Repetido a cada sessão: é barato. */
     fun configurar(ctx: Context) {
         val prefixo = prefixo(ctx)
+        corrigirCaminhos(ctx)
 
         val url = lerAsset(ctx, "repositorio.txt").orEmpty()
         val lista = File(prefixo, "etc/apt/sources.list")
