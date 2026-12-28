@@ -11,6 +11,9 @@ corrigir() {
     local t ficheiros
     t=$(mktemp -d)
     dpkg-deb -R "$1" "$t/p"
+    # Há pacotes com scripts em 700; o dpkg-deb só volta a empacotar entre 0555 e 0775
+    chmod 0755 "$t/p/DEBIAN"
+    find "$t/p/DEBIAN" -type f \( -name preinst -o -name postinst -o -name prerm -o -name postrm -o -name config \) -exec chmod 0755 {} +
     ficheiros=$(grep -rIl "/data/data/com.termux/" "$t/p" || true)
     if [ -n "$ficheiros" ]; then
         while IFS= read -r f; do
