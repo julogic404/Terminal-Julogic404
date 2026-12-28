@@ -169,11 +169,11 @@ Maintainer: @termux
 Installed-Size: 168
 Depends: ca-certificates (= 1:2026.12.03)
 Filename: pool/ca-certificates-java_1:2026.12.03_all.deb
-Size: 89288
-MD5sum: 6dcbba0e1c84377b4c2efd0136eb7b9d
-SHA1: 69c012041e7796c44855c5870b2995d1a7d88647
-SHA256: 3a5b741b91c33d299fd8030fdb2044a0e085fadc21754b14d5fd95d59c1e4629
-SHA512: e4331d94e02931dab174104f4b4f84fad47b737f31117b5355dd0febb63c37551b65ed4da7fb7b44c89fd536b73990b3a130078801ae0fae66ef971a8a2803a3
+Size: 89276
+MD5sum: 94b142fed8255d1fe19e5ee93557fdbb
+SHA1: fb6d4ae56301ff06e5c96fc16d3ce69370e8c50b
+SHA256: 48962827172aa2fda2282e6fb1980b7258a080aebe1cfc342824f9c61bdb790f
+SHA512: 45889e89ee10c133b1073d0d92535bc320c8641b0584c47c2039a3dace4f33283758fd59939e65a5a34e68df7f5542d11c6c52d8fbb95f53d425922158a713b0
 Homepage: https://curl.se/docs/caextract.html
 Description: Common CA certificates (java keystore format)
 
@@ -351,14 +351,14 @@ Package: docbook-xsl
 Architecture: all
 Version: 1.79.2-4
 Maintainer: @termux
-Installed-Size: 33404
+Installed-Size: 33408
 Depends: docbook-xml (>= 5.1), libxml2-utils, xsltproc
 Filename: pool/docbook-xsl_1.79.2-4_all.deb
 Size: 1405776
-MD5sum: 1720b6f185db137edb16cd98ca44d4d9
-SHA1: d3ab61f3949ffc0d32ec0eed8932673ff8d61a50
-SHA256: 961998285c42427f44ea0259d175e54f3dee185deb1fa7cb5d26499977541c86
-SHA512: 800c6cd99ccdc54b48b168940b526c24c3e1c42198b184d73c066efb15376c06dde430cfaf2c552c47fb7bcc485552116f91b9d757028147807c0f8c2f8a8795
+MD5sum: 27410641a36c24303802dd6c09ff5ecd
+SHA1: b30daeb5ab0b47de261f7ed627226fad4ea58047
+SHA256: fd46c3e3f688edd5b3984aa20fc77a6e548f9fb2438fd1af1ada47bf16d6dcba
+SHA512: 07b9a13ad56f7a612fcd8915049d8f6ceac8dc43448471d4611ba05e85df6147d33e3651414f6359b0367c461e59e731d91fa1aa42aa7e52acd7885b61855d48
 Homepage: https://docbook.org/
 Description: XML stylesheets for Docbook-xml transformations
 
@@ -837,11 +837,11 @@ Maintainer: @termux
 Installed-Size: 72
 Depends: libandroid-support (= 29-1)
 Filename: pool/libandroid-support-static_29-1_aarch64.deb
-Size: 8644
-MD5sum: c09b7885df60ff1da583a3226dd933be
-SHA1: f9d8ea68b2d2545e5a10edfbb73cc49fe3dc81ec
-SHA256: 5e482566dda19826bb65cfffe43a033ce6567667012c4931650c33923840cda9
-SHA512: 901f9a10596e3858bf1c0c69828d97ec338fb4929ee1a62bc8ed5ffe0a01d48d6c4dd059297c28e2251a210374168c54850d792cc3bc999e580700c9d15fc19b
+Size: 8656
+MD5sum: cc161aedd6b8b7dba1cbd1da37e640c2
+SHA1: 3764ee7aaea5cfe5d520e3842fabc1406d9b61e2
+SHA256: 6f16eae81c57315288e58b6e7e49afe6e9af900d2a3039554f2f947fc326e5b3
+SHA512: 0cfa3a266b87b93ca85094841e5111b9e6ecf92f38946042eed347b7944a2702aef8da60b2172e26951455e64fbf38a74835ac2d20d2e253d4ee44cf4a9da43d
 Homepage: https://github.com/termux/libandroid-support
 Description: Static libraries for libandroid-support
 
@@ -852,11 +852,11 @@ Essential: yes
 Maintainer: @termux
 Installed-Size: 76
 Filename: pool/libandroid-support_29-1_aarch64.deb
-Size: 11008
-MD5sum: 649688839b2fa9e8ca788f297ca344f5
-SHA1: aac1d3ee9036328bb64b875f11f2f086677b1a6c
-SHA256: 3cf88a651ebe28f1a11c12b5e67f5ac146f4a18bf330f69fc8be284e31c9a2fb
-SHA512: 35a7bd50c29f8aaf222ce8f251bdb84e5e0d8d8afe975b34fcbde6edc021af3931534cd4b4aeaec6695cf783f01ec0e72fde163f5e077920aa83d40bf36967c1
+Size: 10992
+MD5sum: 9b7635a3f28b6a662fb6e79ab2e73a37
+SHA1: c7afa69f676ee0e7ce781d7f15615726bd7924d8
+SHA256: 06e1778c3db9911a2f500e36f378d4576cf2b5e23a2d44725eaab119e01c8f67
+SHA512: 62a9f42e9365b3f061ae2b817a01bf3c2808e7cce8ac43e35f690c62efea0403ceb38177ec80d66438cb752b0a580cfc60715d10121b169cbe73d2f1a8027d9b
 Homepage: https://github.com/termux/libandroid-support
 Description: Library extending the Android C library (Bionic) for additional multibyte, locale and math support
 
@@ -2817,11 +2817,11 @@ Essential: yes
 Maintainer: @termux
 Installed-Size: 2092
 Filename: pool/termux-exec_1:2.5.0-1_aarch64.deb
-Size: 287416
-MD5sum: f991b27a3344cb84c5b5215c5b9f3ab9
-SHA1: fffbda945519ba19649884a09bbaf9ea2416e544
-SHA256: 06f931b799d97442fec4a96a4e8b0bc61100bebb096f3e435686392550f7b58e
-SHA512: 79a77441180dc6803547e5e4f2c482099453138cd03d5b7b07529053d97000d5b3ce40e11e14d8573d2ac22d8dbc365fb9ab81d6ded0177994e079e4b8f30ea3
+Size: 286664
+MD5sum: cbebba4f1ed28d19e9d4dcae1e0e6bfe
+SHA1: 542421d30f9beabc1ca1fd3e42ba7533951699ac
+SHA256: c3b99b2fd7b2e21999b7cba6d8b00ac05e2b3dc0224e2e5b77405a41e5ec111b
+SHA512: 7edc0809387c8775a7fdf1242c9e7e16165840641f8c336206d5b345cef980820a1c7bdabb249f17ec23f810fea778ba1c7039f001556413fc54b4df2eda1c4f
 Homepage: https://github.com/termux/termux-exec-package
 Description: Utils and libraries for Termux exec including a LD_PRELOAD shared library for proper functioning of the Termux execution environment
 
@@ -2867,11 +2867,11 @@ Suggests: termux-api
 Conflicts: procps (<< 3.3.15-2)
 Breaks: termux-keyring (<< 1.9)
 Filename: pool/termux-tools_1.46.0+really1.45.0-1_aarch64.deb
-Size: 33736
-MD5sum: 06b4ee1a9e828313cc2d5cb4941108c2
-SHA1: 0a93540a8d3b10ec1d96d5d1c29e288c80e06d74
-SHA256: 6a85c5054ee8672e41666c730e995e0550dc8e53d48d314bfd57c7ece3c6ccb8
-SHA512: 3580cb5a8a2599428cbeec29139d5035cbf6dc0bd36f2a1b5eaed9015b50090e1a8615c0316c6b2921150aea2002fd4cfa732b0ccc6f1177c129cfd4a1c781a5
+Size: 33780
+MD5sum: be5a0142152d75277787fb222195e3b3
+SHA1: dd4b02c92ec2acadf1d134df051cdfea2ad01258
+SHA256: 390f20a99ae3fe26e51bf8944d214fa9caaa708931493000b8242081e368528a
+SHA512: 8f79d76cf5511429c37cdd7abce9c4f5b74308f7533720f63e254f3ce6136e15b9e7eef475fb3ce817947bf04aefbd68e4b6d1c65c0a9eba27f4727581d98ed2
 Homepage: https://termux.dev/
 Description: Basic system tools for Termux
 

@@ -169,11 +169,11 @@ Maintainer: @termux
 Installed-Size: 168
 Depends: ca-certificates (= 1:2026.12.03)
 Filename: pool/ca-certificates-java_1:2026.12.03_all.deb
-Size: 89288
-MD5sum: 6dcbba0e1c84377b4c2efd0136eb7b9d
-SHA1: 69c012041e7796c44855c5870b2995d1a7d88647
-SHA256: 3a5b741b91c33d299fd8030fdb2044a0e085fadc21754b14d5fd95d59c1e4629
-SHA512: e4331d94e02931dab174104f4b4f84fad47b737f31117b5355dd0febb63c37551b65ed4da7fb7b44c89fd536b73990b3a130078801ae0fae66ef971a8a2803a3
+Size: 89276
+MD5sum: 94b142fed8255d1fe19e5ee93557fdbb
+SHA1: fb6d4ae56301ff06e5c96fc16d3ce69370e8c50b
+SHA256: 48962827172aa2fda2282e6fb1980b7258a080aebe1cfc342824f9c61bdb790f
+SHA512: 45889e89ee10c133b1073d0d92535bc320c8641b0584c47c2039a3dace4f33283758fd59939e65a5a34e68df7f5542d11c6c52d8fbb95f53d425922158a713b0
 Homepage: https://curl.se/docs/caextract.html
 Description: Common CA certificates (java keystore format)
 
@@ -351,14 +351,14 @@ Package: docbook-xsl
 Architecture: all
 Version: 1.79.2-4
 Maintainer: @termux
-Installed-Size: 33404
+Installed-Size: 33408
 Depends: docbook-xml (>= 5.1), libxml2-utils, xsltproc
 Filename: pool/docbook-xsl_1.79.2-4_all.deb
 Size: 1405776
-MD5sum: 1720b6f185db137edb16cd98ca44d4d9
-SHA1: d3ab61f3949ffc0d32ec0eed8932673ff8d61a50
-SHA256: 961998285c42427f44ea0259d175e54f3dee185deb1fa7cb5d26499977541c86
-SHA512: 800c6cd99ccdc54b48b168940b526c24c3e1c42198b184d73c066efb15376c06dde430cfaf2c552c47fb7bcc485552116f91b9d757028147807c0f8c2f8a8795
+MD5sum: 27410641a36c24303802dd6c09ff5ecd
+SHA1: b30daeb5ab0b47de261f7ed627226fad4ea58047
+SHA256: fd46c3e3f688edd5b3984aa20fc77a6e548f9fb2438fd1af1ada47bf16d6dcba
+SHA512: 07b9a13ad56f7a612fcd8915049d8f6ceac8dc43448471d4611ba05e85df6147d33e3651414f6359b0367c461e59e731d91fa1aa42aa7e52acd7885b61855d48
 Homepage: https://docbook.org/
 Description: XML stylesheets for Docbook-xml transformations
 
